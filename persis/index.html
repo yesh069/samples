@@ -15,7 +15,7 @@
 @font-face{font-family:Hind;font-weight:500;font-display:swap;src:url(fonts/hind-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:Hind;font-weight:600;font-display:swap;src:url(fonts/hind-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:Hind;font-weight:700;font-display:swap;src:url(fonts/hind-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Rozha One';font-display:swap;src:url(fonts/rozha-one-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Rozha One';font-weight:400;font-display:swap;src:url(fonts/rozha-one-latin-400-normal.woff2) format('woff2')}
 :root{--haldi:#f2cd66;--haldi-deep:#e9b93a;--ink:#2b0d14;--soft:#6a4a4f;--red:#b8201c;--red-deep:#8f1512;--mint:#9fdccb;--paper:#fff;--line:#e8dcd2;--display:"Rozha One",Georgia,serif;--body:Hind,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:150px;-webkit-text-size-adjust:100%}
@@ -54,31 +54,70 @@ button,input{font:inherit;color:inherit}
 .bar .btn{min-height:46px;padding:8px 20px}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 
-.hero{position:relative;background:var(--haldi);overflow:hidden}
-.hero .shot{position:absolute;inset:0 0 0 42%;background:url(img/samosa-wide.webp) right center/cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%)}
-.hero .wrap{position:relative;z-index:1;min-height:min(640px,calc(100vh - 120px));display:grid;align-content:center;justify-items:start;gap:22px;padding-block:56px}
-.hero h1{max-width:9.2em;width:50%}
-.hero .lead{font-size:20px;max-width:22em;width:40%}
+.hero{--c:var(--haldi);position:relative;background:var(--c);overflow:clip;transition:background-color .7s}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:0 clamp(24px,4vw,64px);align-items:center;min-height:min(720px,calc(100vh - 112px));padding-block:44px}
+.hero .say{display:grid;gap:22px;justify-items:start}
+.hero h1{font-size:clamp(42px,5.6vw,78px);line-height:1.01;max-width:8.6em}
+.hero .lead{font-size:20px;max-width:25em}
+.hero .btn:not(.line){background:var(--ink);border-color:var(--ink)}
+.hero .btn:not(.line):hover{background:#4a1a26;border-color:#4a1a26}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:0 22px;align-items:center}
+.plate{position:relative;aspect-ratio:1;border-radius:50%;filter:drop-shadow(0 26px 26px #2b0d1452)}
+.plate img{position:absolute;inset:0;width:100%;height:100%}
+.picks{display:grid;gap:14px}
+.picks button{width:92px;height:92px;padding:5px;border:3px solid transparent;border-radius:50%;background:none;cursor:pointer;transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .2s}
+.picks button:hover{transform:rotate(14deg)}
+.picks button[aria-pressed=true]{border-color:var(--ink)}
+.picks img{width:100%;height:100%;border-radius:50%}
+.cap{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;margin-top:20px;min-height:68px}
+.cap b{font:400 28px/1.15 var(--display)}
+.cap p{width:100%;color:#4a2530}
 .now{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px 7px 14px;font-weight:500;font-size:16px;line-height:1.3}
 .now i{width:11px;height:11px;border-radius:50%;background:var(--haldi);flex:none}
 .now.open i{background:var(--mint)}
-.tag{position:absolute;right:max(20px,calc(50vw - 600px));bottom:22px;background:#fff;border-radius:8px;padding:9px 16px 7px;font-size:16px;line-height:1.3}
-.tag b{font-weight:600}
+@supports(animation-timeline:scroll()){@media(prefers-reduced-motion:no-preference){
+ .plate .spin{animation:spin linear both;animation-timeline:scroll();animation-range:0 900px}
+ .rise{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+ .peek{animation:spin linear both;animation-timeline:view()}
+}}
+.spin{position:absolute;inset:0}
+@keyframes spin{to{transform:rotate(70deg)}}
+@keyframes rise{from{opacity:.25;transform:translateY(46px)}}
 
 section{padding-block:clamp(56px,8vw,104px)}
-.dishes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:44px}
-.dish{text-decoration:none;display:block;text-align:center}
-.dish img{width:100%;max-width:340px;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 auto 22px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.dish:hover img{transform:rotate(9deg)}
-.dish p{color:var(--soft);max-width:17em;margin:8px auto 6px}
 .price{font-weight:600;font-variant-numeric:tabular-nums;font-size:19px}
 .split{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
 
 .find{background:var(--haldi)}
-.find .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;margin-top:30px}
-.find .grid a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;text-decoration:none;border-top:2px solid var(--ink);padding:18px 0 16px;font-family:var(--display);font-size:26px;line-height:1.15}
-.find .grid a span{font:500 17px/1 var(--body);white-space:nowrap}
-.find .grid a:hover{color:var(--red-deep)}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(210px,20vw,270px);gap:14px;margin-top:36px}
+.tiles a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border-radius:10px;padding:20px 22px 16px;color:#fff;text-decoration:none;background:var(--ink);isolation:isolate}
+.tiles a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 35%,#1d070cd9)}
+.tiles img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.tiles a:hover img{transform:scale(1.07)}
+.tiles b{font:400 clamp(23px,2.1vw,29px)/1.1 var(--display)}
+.tiles span{font-weight:500;font-size:16px}
+.tiles .w2{grid-column:span 2}.tiles .h2{grid-row:span 2}
+.tiles .h2 b{font-size:clamp(32px,3.6vw,50px)}
+.tiles .plain::after{display:none}
+.tiles .plain b{font-size:clamp(28px,2.9vw,40px)}
+.tiles .red{background:var(--red)}.tiles .mint{background:var(--mint);color:var(--ink)}
+.tiles .plain{transition:transform .3s cubic-bezier(.2,.8,.2,1)}.tiles .plain:hover{transform:translateY(-4px)}
+
+.bleed{position:relative;padding:0;overflow:clip;background:var(--ink)}
+.bleed>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bleed .wrap{position:relative;display:grid;align-content:center;justify-items:start;gap:20px;min-height:clamp(460px,52vw,640px);padding-block:64px}
+.bleed h2{font-size:clamp(38px,5.4vw,72px)}
+.bleed p{font-size:20px;max-width:23em}
+.samosa{background:#f2cd66}.samosa>img{object-position:right center;-webkit-mask-image:linear-gradient(90deg,transparent 34%,#000 58%);mask-image:linear-gradient(90deg,transparent 34%,#000 58%)}
+.samosa .wrap>*{max-width:min(46%,9.5em)}.samosa .wrap>p{max-width:min(42%,21em)}
+.crowd{color:#fff}.crowd::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#1d070cf2 18%,#1d070cb3 48%,#1d070c1a 82%)}.crowd .wrap{z-index:2}
+.crowd h2,.crowd h1{max-width:8em}
+
+.pour{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:14px}
+.pour figure{margin:0;position:relative;border-radius:10px;overflow:hidden;height:clamp(300px,38vw,500px)}
+.pour img{width:100%;height:100%;object-fit:cover}
+.pourtxt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;margin-bottom:40px;align-items:end}
+.pourtxt p{font-size:19px}
 
 .duo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .duo img{width:100%;border-radius:12px;aspect-ratio:8/5;object-fit:cover}
@@ -86,9 +125,13 @@ section{padding-block:clamp(56px,8vw,104px)}
 .dark{background:var(--ink);color:#fff}
 .dark .soft{color:#e6d3cd}
 .soft{color:var(--soft)}
-.story{padding-block:clamp(56px,7vw,88px);border-top:1px solid var(--line)}
-.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 64px;align-items:start}
-.story p{font-size:20px}
+.story{position:relative;overflow:clip;background:var(--mint)}
+.story .wrap{position:relative;z-index:1;display:grid;gap:22px}
+.story h2{font-size:clamp(38px,5.4vw,72px);max-width:8.5em}
+.story p{font-size:21px;max-width:27em}
+.peek{position:absolute;right:-90px;top:50%;width:min(44vw,560px);margin-top:calc(min(44vw,560px) / -2);filter:drop-shadow(0 20px 22px #2b0d1440)}
+.here{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 64px;align-items:end}
+.here .big{font-size:clamp(36px,5vw,64px);line-height:1.04}
 
 .visit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,6vw,88px);align-items:start}
 .hours{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
@@ -102,7 +145,11 @@ section{padding-block:clamp(56px,8vw,104px)}
 .faq p{margin-top:8px}
 
 .pagehead{background:var(--haldi);padding-block:52px 40px}
-.pagehead p{max-width:36em;margin-top:14px;font-size:19px}.pagehead .now{font-size:16px}
+.pagehead{position:relative;overflow:clip}.pagehead h1{font-size:clamp(46px,6.4vw,84px)}.pagehead p{max-width:34em;margin-top:14px;font-size:19px}
+.trio{position:absolute;right:max(-40px,calc(50vw - 660px));bottom:-120px;display:flex}
+.trio img{width:clamp(180px,20vw,270px);height:auto;margin-left:-54px;filter:drop-shadow(0 14px 16px #2b0d1440)}
+.trio img:nth-child(2){margin-bottom:46px;align-self:start}
+.pagehead .now{font-size:16px}
 .tools{position:sticky;top:var(--toph,112px);z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
 .tools .wrap{display:flex;gap:12px 20px;align-items:center;padding-block:12px}
 .search{flex:0 1 330px}
@@ -118,8 +165,10 @@ section{padding-block:clamp(56px,8vw,104px)}
 .cats a{text-decoration:none;padding:7px 0 6px 14px;border-left:3px solid var(--line);line-height:1.3}
 .cats a:hover{border-color:var(--haldi-deep)}
 .cats a.on{border-color:var(--red);font-weight:600}
-.group{margin-bottom:46px;scroll-margin-top:calc(var(--toph,112px) + 92px)}
-.group h2{font-size:34px;margin-bottom:10px}
+.group{margin-bottom:58px;scroll-margin-top:calc(var(--toph,112px) + 92px)}
+.group h2{font-size:36px}
+.gh{display:flex;align-items:center;gap:18px;margin-bottom:12px;min-height:56px}
+.gh img{width:92px;height:92px;border-radius:50%;object-fit:cover;flex:none}
 .items{columns:2;column-gap:52px;list-style:none;margin:0;padding:0}
 .items li{break-inside:avoid;padding:13px 0 11px;border-bottom:1px solid var(--line)}
 .items .n{display:flex;justify-content:space-between;gap:16px;align-items:baseline;font-weight:600;font-size:18px;line-height:1.3}
@@ -158,32 +207,40 @@ dialog .stack{gap:14px}
  .tools .wrap{flex-direction:column;align-items:stretch;padding-block:10px 6px;gap:6px}
  .search{flex:none}
  .group{scroll-margin-top:calc(var(--toph,112px) + 130px)}
- .find .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero .wrap{grid-template-columns:minmax(0,1fr);gap:30px;padding-block:36px 30px;min-height:0}
+ .hero h1{max-width:9.5em}
+ .stage{max-width:620px;width:100%;justify-self:center}
+ .tiles{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(170px,30vw,260px);gap:12px}
+ .trio{display:none}
 }
 @media(max-width:680px){
  body{padding-bottom:72px}
  .sample{font-size:14px}.sample .wrap{display:block;padding-block:5px}.sample a{padding:0}
  .now{font-size:14.5px}.pagehead .now{font-size:14.5px}
  .search input{height:44px}.pagehead{padding-block:36px 28px}
- .hero .shot{position:relative;inset:auto;height:min(92vw,400px);background:url(img/samosa-tall.webp) center 40%/cover;-webkit-mask-image:linear-gradient(transparent,#000 24%);mask-image:linear-gradient(transparent,#000 24%);margin-top:-46px}
- .hero{display:flex;flex-direction:column}
- .hero .wrap{min-height:0;padding-block:30px 26px;gap:16px;z-index:1}
- .hero h1,.hero .lead{width:auto}.hero .lead{font-size:18px}
+ .hero .wrap{padding-block:26px 22px;gap:22px}
+ .hero .say{gap:16px}.hero .lead{font-size:18px}
  .hero .btn{flex:1 1 130px;padding-inline:14px}.hero .row{width:100%}
- .tag{right:20px;bottom:18px}
- .dishes{grid-template-columns:minmax(0,1fr);gap:34px;margin-top:30px}
- .dish{display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 18px;text-align:left;align-items:center}
- .dish img{margin:0;grid-row:1/4;width:118px}
- .dish h3{font-size:22px;align-self:end}.dish p{margin:0;font-size:16px;line-height:1.4}.dish .price{align-self:start}
- .find .grid{grid-template-columns:minmax(0,1fr)}
- .duo,.story .wrap,.visit,.faq,.steps,footer .wrap{grid-template-columns:minmax(0,1fr)}
+ .stage{grid-template-columns:minmax(0,1fr);gap:18px}
+ .plate{width:min(100%,330px);justify-self:center}
+ .picks{grid-template-columns:repeat(4,66px);justify-content:center;gap:12px}.picks button{width:66px;height:66px;padding:3px}
+ .cap{margin-top:0;justify-content:center;text-align:center;min-height:92px}.cap b{font-size:25px}
+ .tiles a{padding:14px 15px 11px}.tiles .h2{grid-row:auto}.tiles .h2 b{font-size:30px}
+ .tiles b,.tiles .plain b{font-size:23px}
+ .bleed p,.story p{font-size:18px}
+ .samosa>img{height:58%;top:auto;bottom:0;object-position:80% center;-webkit-mask-image:linear-gradient(transparent,#000 26%);mask-image:linear-gradient(transparent,#000 26%)}
+ .samosa .wrap{align-content:start;min-height:590px;padding-block:44px}.samosa .wrap>*,.samosa .wrap>p{max-width:none}
+ .crowd::before{background:linear-gradient(#1d070c66,#1d070ce6 62%)}.crowd .wrap{align-content:end;min-height:560px;padding-block:44px}
+ .pour,.pourtxt,.here{grid-template-columns:minmax(0,1fr)}.pour figure{height:260px}.pour figure+figure{height:340px}
+ .story .wrap{padding-bottom:250px}.peek{width:330px;margin:0;top:auto;bottom:-120px;right:-50px}
+ .gh img{width:76px;height:76px}.group h2{font-size:30px}
+ .duo,.visit,.faq,.steps,footer .wrap{grid-template-columns:minmax(0,1fr)}
  .items,.ideas{columns:1}
  .bar .btn,.links span{display:none}
  .bar .wrap{height:60px;gap:18px}.links{gap:18px}.links a{padding:14px 0 10px}
  .brand{font-size:23px}.brand small{font-size:13px}
  .now{font-size:15px;padding:7px 14px 6px 12px}
  .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
- .story p{font-size:18px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -200,44 +257,59 @@ dialog .stack{gap:14px}
 
 <main id="main">
 <div data-view="home">
- <div class="hero">
+ <div class="hero" data-hero>
   <div class="wrap">
-   <p class="now" data-now><i></i><span>Online ordering hours are on the visit page</span></p>
-   <h1>Biryani, tandoor and a full bar on Corona Drive</h1>
-   <p class="lead">Curries from Andhra and Chettinad, naan from the clay oven, and more than 60 dishes without meat, fish or egg.</p>
-   <div class="row"><button class="btn" type="button" data-order>Order online</button><a class="btn line" href="#menu">See the menu</a></div>
+   <div class="say">
+    <p class="now" data-now><i></i><span>Online ordering hours are on the visit page</span></p>
+    <h1>Biryani, tandoor and a full bar on Corona Drive</h1>
+    <p class="lead">Curries from Andhra and Chettinad, naan from the clay oven, and more than 60 dishes without meat, fish or egg.</p>
+    <div class="row"><button class="btn" type="button" data-order>Order online</button><a class="btn line" href="#menu">See the menu</a></div>
+   </div>
+   <div class="stage">
+    <div class="plate"><div class="spin" data-plate><img src="img/plate-biryani.webp" width="800" height="800" alt="Chicken biryani with tomato, cucumber and red onion on a dark plate"></div></div>
+    <div class="picks" role="group" aria-label="Pick a dish" data-picks></div>
+    <div class="cap" data-cap aria-live="polite"><b>Chicken Dum Biryani</b><span class="price">$17.99</span><p>Slow-cooked bone-in chicken in flavored basmati rice.</p></div>
+   </div>
   </div>
-  <div class="shot" role="img" aria-label="A hand holding two golden samosas against a yellow wall"></div>
-  <p class="tag"><b>Samosa</b>, 2 pieces, $5.99</p>
  </div>
 
  <section><div class="wrap">
-  <div class="split"><h2>New here? Start with these</h2><a href="#menu">See the full menu</a></div>
-  <div class="dishes">
-   <a class="dish" href="#menu-biryani"><img src="img/biryani.webp" width="812" height="812" alt="Chicken biryani with tomato, cucumber and red onion on a dark plate" loading="lazy"><h3>Chicken Dum Biryani</h3><p>Bone-in chicken, slow cooked in spiced basmati rice.</p><span class="price">$17.99</span></a>
-   <a class="dish" href="#menu-chicken"><img src="img/tikka-masala.webp" width="683" height="683" alt="A steaming bowl of chicken tikka masala topped with cilantro" loading="lazy"><h3>Chicken Tikka Masala</h3><p>Char-grilled chicken in a slow-simmered creamy sauce.</p><span class="price">$16.99</span></a>
-   <a class="dish" href="#menu-tandoor"><img src="img/tandoori-plate.webp" width="594" height="594" alt="Charred red roast chicken with salad and lime on a black plate" loading="lazy"><h3>Tandoori Chicken</h3><p>On the bone, marinated in yogurt, cooked in the clay oven.</p><span class="price">$15.99</span></a>
+  <div class="split"><h2>What are you in the mood for?</h2><a href="#menu">See the full menu</a></div>
+  <div class="tiles" data-find></div>
+ </div></section>
+
+ <section class="bleed samosa">
+  <img src="img/samosa-wide.webp" alt="A hand holding two golden samosas against a yellow wall" loading="lazy">
+  <div class="wrap"><h2>Start with a samosa</h2><p>Crisp pastry with potatoes, peas and spices, plus tamarind and mint chutney. Two for $5.99.</p><a class="btn" href="#menu-veg-appetizers">See the starters</a></div>
+ </section>
+
+ <section><div class="wrap">
+  <div class="pourtxt"><h2>A full bar, and mango lassi too</h2><p>The bar serves beer, wine and cocktails. Lassi comes mango, sweet or salted from $4.99, and masala chai is $2.99.</p></div>
+  <div class="pour rise">
+   <figure><img src="img/cocktail.webp" width="1022" height="678" alt="An iced cocktail in a cut glass beside half an orange on a dark bar" loading="lazy"></figure>
+   <figure><img src="img/mango.webp" width="448" height="556" alt="A tall glass of mango drink with cut mangoes" loading="lazy"></figure>
   </div>
  </div></section>
 
- <section class="find"><div class="wrap">
-  <h2>What are you in the mood for?</h2>
-  <div class="grid" data-find></div>
- </div></section>
+ <section class="bleed crowd">
+  <img src="img/spread.webp" alt="A dark table covered with Indian dishes, from tandoori chicken to pani puri" loading="lazy">
+  <div class="wrap"><h2>Feeding a crowd?</h2><p>Persis caters, and hosts birthdays, dinners and celebrations with bar service.</p><a class="btn lite" href="#parties">Plan a party</a></div>
+ </section>
 
- <section class="dark"><div class="wrap duo">
-  <img src="img/table.webp" width="1091" height="683" alt="A shared table with curry, rice, onion salad and flatbread" loading="lazy">
-  <div class="txt"><h2>Feeding a crowd?</h2><p class="soft">Persis caters, and hosts birthdays, dinners and celebrations with bar service. Biryani, tandoor platters and vegetarian curries all share well.</p><a class="btn lite" href="#parties">Plan a party</a></div>
- </div></section>
+ <section class="story">
+  <img class="peek" src="img/plate-puri.webp" width="398" height="398" alt="" loading="lazy">
+  <div class="wrap"><h2>Two school friends from Gujarat</h2>
+  <p>Andy Patel and Vish Patel went to school together in Gujarat, India. Years later they met again and opened Persis in Corpus Christi, as The Bend magazine told its readers in May 2023.</p></div>
+ </section>
 
- <section class="story"><div class="wrap">
-  <h2>Two school friends from Gujarat</h2>
-  <p>Andy Patel and Vish Patel went to school together in Gujarat, India. Years later they met again and opened Persis in Corpus Christi, as The Bend magazine told its readers in May 2023.</p>
+ <section><div class="wrap here">
+  <div class="stack"><p class="now" data-now><i></i><span>Online ordering hours are on the visit page</span></p><p class="big">4650 Corona Drive, Corpus Christi</p></div>
+  <div class="row"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Persis+Indian+Grill+%26+Bar%2C+4650+Corona+Dr%2C+Corpus+Christi%2C+TX+78411" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="tel:+13613341001">Call (361) 334-1001</a><a class="btn line" href="#visit">Hours</a></div>
  </div></section>
 </div>
 
 <div data-view="menu" hidden>
- <div class="pagehead"><div class="wrap"><h1>Menu</h1><p>Every dish on one page. Search for a name or an ingredient, or pick a filter. A green mark means there is no meat, fish or egg in the dish's description.</p></div></div>
+ <div class="pagehead"><div class="wrap"><h1>Menu</h1><p>Every dish on one page. Search for a name or an ingredient, or pick a filter. A green mark means there is no meat, fish or egg in the dish's description.</p></div><div class="trio" aria-hidden="true"><img src="img/plate-palak.webp" alt=""><img src="img/plate-puri.webp" alt=""><img src="img/plate-tandoori.webp" alt=""></div></div>
  <div class="tools"><div class="wrap">
   <div class="search"><input id="menu-search" type="search" placeholder="Search dishes, like naan or cashew" aria-label="Search the menu" autocomplete="off"></div>
   <div class="chips" role="group" aria-label="Filter the menu" data-chips></div>
@@ -252,8 +324,8 @@ dialog .stack{gap:14px}
 </div>
 
 <div data-view="parties" hidden>
- <div class="pagehead"><div class="wrap duo"><div class="txt"><h1>Parties and catering</h1><p style="margin:0">Birthdays, celebrations and big family dinners, in the restaurant or catered for you.</p><a class="btn" href="tel:+13613341001">Call (361) 334-1001</a></div>
-  <img src="img/tandoori-wide.webp" width="925" height="683" alt="Charred roast chicken with salad and a red dip on a dark wooden table"></div></div>
+ <div class="bleed crowd"><img src="img/spread.webp" alt="A dark table covered with Indian dishes, from tandoori chicken to pani puri">
+  <div class="wrap"><h1>Parties and catering</h1><p>Birthdays, celebrations and big family dinners, in the restaurant or catered for you.</p><a class="btn lite" href="tel:+13613341001">Call (361) 334-1001</a></div></div>
  <section><div class="wrap">
   <h2>One phone call sets it up</h2>
   <ol class="steps">
@@ -270,7 +342,7 @@ dialog .stack{gap:14px}
 </div>
 
 <div data-view="visit" hidden>
- <div class="pagehead"><div class="wrap"><h1>Visit</h1><p class="now" data-now><i></i><span>Online ordering hours are below</span></p></div></div>
+ <div class="pagehead"><div class="trio" aria-hidden="true"><img src="img/plate-paneer.webp" alt=""><img src="img/plate-biryani.webp" alt=""></div><div class="wrap"><h1>Visit</h1><p class="now" data-now><i></i><span>Online ordering hours are below</span></p></div></div>
  <section><div class="wrap">
   <div class="visit">
    <div class="stack">
@@ -302,7 +374,7 @@ dialog .stack{gap:14px}
   <div><h2>What is a stand-in</h2><ul><li>The food photos are free stock photos, not the restaurant's dishes. Its own photos would replace them.</li><li>The name is set in plain type. The restaurant's logo is not used here.</li></ul></div>
   <div><h2>What the restaurant would confirm</h2><ul><li>Opening hours for the dining room. The hours here are for online ordering.</li><li>Catering, private parties and how it takes bookings.</li><li>The story of how it opened.</li></ul></div>
   <div><h2>Nothing is collected</h2><p>This sample has no forms. It takes no orders, bookings or payments.</p></div>
-  <div><h2>Photo credits</h2><p>From Unsplash: Sanju M Gurung (samosas), Nosh Caterers (biryani), Perspective Studio (tikka masala), Allan Lainez (roast chicken), Zoshua Colah (shared table).</p></div>
+  <div><h2>Photo credits</h2><p>From Unsplash: Nosh Caterers (biryani), Kalyani Akella (paneer butter masala), Kanwardeep Kaur (palak paneer), Allan Lainez (roast chicken), Takashi Yamada (table of dishes and pani puri), Viktor Forgacs (paneer tikka), Sanju M Gurung (samosas), Sweetyoga Justine (flatbread), Milan Trninic (cocktail), Julia Zyablova (mango drink), Perspective Studio (tikka masala). We cropped them, and cut the plates out of their backgrounds.</p></div>
   <div><h2>Talk to CYR Technologies</h2><p>Yeshwanth, <a href="tel:+918498984066">+91 84989 84066</a>, or <a href="https://cyrtechnologies.com" target="_blank" rel="noopener">cyrtechnologies.com</a>.</p></div>
  </div></section>
 </div>
@@ -488,6 +560,8 @@ const FILTERS=[['all','Everything'],['v','Vegetarian'],['c','Chicken'],['l','Lam
 const HOURS=[[[11,14],[17,20.5]],[],[[11,14],[17,21.5]],[[11,14],[17,21.5]],[[11,14],[17,21.5]],[[11,14],[17,21.5]],[[11,14],[17,21.5]]];
 const DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const TITLES={home:'Home',menu:'Menu',parties:'Parties and catering',visit:'Visit',sample:'About this sample'};
+const PICS={'veg-appetizers':'samosa-tall',chaats:'plate-puri','tandoor-veg':'paneer-tikka',tandoor:'plate-tandoori',paneer:'plate-palak',chicken:'tikka-masala',biryani:'plate-biryani',breads:'naan',drinks:'mango'};
+const PLATES=[['Chicken Dum Biryani','plate-biryani','#f2cd66','Chicken biryani with tomato, cucumber and red onion on a dark plate'],['Paneer Butter Masala','plate-paneer','#9fdccb','Paneer in a creamy orange sauce in a steel bowl'],['Palak Paneer','plate-palak','#f6b48f','Browned paneer cubes in green spinach sauce'],['Tandoori Chicken','plate-tandoori','#f2cd66','Charred red roast chicken with salad and lime on a black plate']];
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const money=n=>'$'+n.toFixed(2);
 const clock=h=>{const m=Math.round(h%1*60),t=Math.floor(h);return((t+11)%12+1)+(m?':'+String(m).padStart(2,'0'):'')+(t<12?' AM':' PM')};
@@ -497,8 +571,19 @@ const passes=(i,f)=>f==='all'||(f==='ten'?i.p<10:i.k.includes(f));
 /* static lists */
 $('[data-chips]').innerHTML=FILTERS.map(([k,t])=>`<button type="button" data-f="${k}" aria-pressed="${k==='all'}">${t}</button>`).join('');
 $('[data-cats]').innerHTML=MENU.map(g=>`<a href="#menu-${g.id}" data-cat="${g.id}">${g.t}</a>`).join('');
-$('[data-groups]').innerHTML=MENU.map(g=>`<div class="group" id="g-${g.id}"><h2>${g.t}</h2><ul class="items">${g.items.map(i=>`<li><div class="n"><span>${i.n}${i.k==='v'?'<i class="veg" role="img" aria-label="Vegetarian"></i>':''}</span><span>${money(i.p)}</span></div>${i.d?`<p>${i.d}</p>`:''}</li>`).join('')}</ul></div>`).join('');
-$('[data-find]').innerHTML=[['Vegetarian','only-veg',all.filter(i=>i.k==='v').length],['From the tandoor','tandoor',MENU.filter(g=>/^tandoor/.test(g.id)).flatMap(g=>g.items).length],['Lamb and goat','only-lamb',all.filter(i=>i.k.includes('l')).length],['Seafood','only-seafood',all.filter(i=>i.k.includes('s')).length],['Rice and biryani','biryani',MENU.find(g=>g.id==='biryani').items.length],['Naan and roti','breads',MENU.find(g=>g.id==='breads').items.length]].map(([t,h,n])=>`<a href="#menu-${h}">${t}<span>${n} dishes</span></a>`).join('');
+$('[data-groups]').innerHTML=MENU.map(g=>`<div class="group" id="g-${g.id}"><div class="gh">${PICS[g.id]?`<img src="img/${PICS[g.id]}.webp" alt="" loading="lazy">`:''}<h2>${g.t}</h2></div><ul class="items">${g.items.map(i=>`<li><div class="n"><span>${i.n}${i.k==='v'?'<i class="veg" role="img" aria-label="Vegetarian"></i>':''}</span><span>${money(i.p)}</span></div>${i.d?`<p>${i.d}</p>`:''}</li>`).join('')}</ul></div>`).join('');
+const tally=h=>{const f={'only-veg':'v','only-lamb':'l','only-seafood':'s'}[h];return f?all.filter(i=>f==='v'?i.k==='v':i.k.includes(f)).length:MENU.find(g=>g.id===h).items.length};
+$('[data-find]').innerHTML=[['Vegetarian','only-veg','paneer-tikka','w2 h2'],['From the tandoor','tandoor','tandoori-wide','w2'],['Naan and roti','breads','naan',''],['Rice and biryani','biryani','biryani',''],['Chaats','chaats','plate-puri',''],['Lamb and goat','only-lamb','','plain red'],['Chicken curries','chicken','tikka-masala',''],['Seafood','only-seafood','','plain mint']].map(([t,h,p,c])=>`<a class="${c}" href="#menu-${h}">${p?`<img src="img/${p}.webp" alt="" loading="lazy">`:''}<b>${t}</b><span>${tally(h)} dishes</span></a>`).join('');
+/* the plate you pick rolls in, and the page takes its color */
+const stage=$('[data-plate]'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+$('[data-picks]').innerHTML=PLATES.map(([n,p],k)=>`<button type="button" data-k="${k}" aria-pressed="${!k}" aria-label="${n}"><img src="img/${p}.webp" alt="" width="80" height="80"></button>`).join('');
+$('[data-picks]').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.getAttribute('aria-pressed')==='true')return;
+ const[n,p,c,alt]=PLATES[b.dataset.k],i=all.find(x=>x.n===n),old=[...stage.children],im=new Image(800,800);im.src=`img/${p}.webp`;im.alt=alt;
+ $$('[data-picks] button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('[data-hero]').style.setProperty('--c',c);
+ $('[data-cap]').innerHTML=`<b>${n}</b><span class="price">${money(i.p)}</span><p>${i.d}</p>`;stage.append(im);
+ if(!im.animate||calm.matches){old.forEach(o=>o.remove());return}
+ const ease='cubic-bezier(.2,.8,.2,1)';im.animate([{transform:'translateX(115%) rotate(200deg)'},{transform:'none'}],{duration:850,easing:ease});
+ old.forEach(o=>o.animate([{transform:'none',opacity:1},{transform:'translateX(-45%) rotate(-120deg) scale(.7)',opacity:0}],{duration:520,easing:'ease-in',fill:'forwards'}).finished.then(()=>o.remove(),()=>o.remove()))});
 $('[data-ideas]').innerHTML=['Tandoori Assorted Sampler','Persis Special Chicken Biryani','Butter Chicken Masala','Vegetable Dum Biryani','Daal Makhani','Samosa (2 pcs)','Garlic Naan','Gulab Jamun'].map(n=>{const i=all.find(x=>x.n===n);return`<li><span>${i.n}</span><span>${money(i.p)}</span></li>`}).join('');
 
 /* ordering hours, always in Corpus Christi time */
