@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design sample for The Mariner at Harrison&#x27;s Landing, by CYR Technologies</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="A website design sample by CYR Technologies. Not the official website of The Mariner at Harrison&#x27;s Landing.">
+<meta property="og:title" content="Design sample for The Mariner at Harrison&#x27;s Landing, by CYR Technologies">
+<meta property="og:description" content="A website design sample. Not the official website of The Mariner at Harrison&#x27;s Landing.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d1138'/%3E%3Ccircle cx='16' cy='17' r='8' fill='%23ffb25e'/%3E%3Cpath d='M3 18h26v11H3z' fill='%231d1138'/%3E%3Cpath d='M5 20h22M8 24h16M12 28h8' stroke='%23ffb25e' stroke-width='1.800'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1d1138">
+<style>
+@font-face{font-family:'Lime';font-weight:400;font-display:swap;src:url(fonts/limelight-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-weight:400;font-display:swap;src:url(fonts/jost-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-weight:500;font-display:swap;src:url(fonts/jost-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-weight:700;font-display:swap;src:url(fonts/jost-latin-700-normal.woff2) format('woff2')}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+img,svg{display:block;max-width:100%}img{height:auto}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit}[hidden]{display:none!important}
+.sbar{font-size:14px;line-height:1.3;text-align:center;padding:8px 16px}
+.sbar a{white-space:nowrap;margin-left:8px}
+.dock{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[data-view]:focus{outline:0}
+@media(max-width:720px){body{padding-bottom:76px}.sbar{font-size:12.5px;padding:6px 12px}
+.dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.btn{white-space:nowrap}
+@media(max-width:720px){.row .btn{flex:1 1 auto!important}}
+
+:root{--night:#1d1138;--deep:#120a26;--sun:#ffb25e;--coral:#ff7a66;--ink:#fff5ea;--soft:#cdbfe0;--line:#4a3a70}
+body{background:var(--night);color:var(--ink);font:400 19px/1.55 Jost,"Century Gothic",sans-serif}
+h1,h2{font-family:Lime,Georgia,serif;font-weight:400;line-height:1.05}
+h1{font-size:clamp(42px,6vw,92px)}h2{font-size:clamp(32px,4.2vw,62px)}h3{font-size:23px;font-weight:500;line-height:1.2}
+.wrap{width:min(1260px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--sun);outline-offset:4px;border-radius:4px}
+.sbar{background:var(--deep);color:#fff}
+header{position:sticky;top:0;z-index:30}.bar{background:var(--night);border-bottom:1px solid var(--line)}.bar .wrap{display:flex;align-items:center;gap:30px;height:72px}
+.brand{font:400 27px/1 Lime;color:var(--sun);text-decoration:none;margin-right:auto}
+nav{display:flex;gap:28px}nav a{text-decoration:none;font-weight:500;padding:10px 0;border-bottom:2px solid transparent}nav a:hover,nav a[aria-current]{border-color:var(--sun)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 30px;border-radius:99px;background:var(--sun);color:var(--night);font-weight:700;text-decoration:none;border:1.500px solid var(--sun);line-height:1.2;transition:transform .12s,background-color .2s}
+.btn:hover{background:#ffc684}.btn:active{transform:scale(.97)}.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.line:hover{background:#ffffff1c}.bar .btn{min-height:46px;padding:6px 22px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero{overflow:clip;background:radial-gradient(60% 80% at 76% 46%,#5a2c6a,#4b2a5d 40%,var(--night))}.hero .wrap{position:relative;min-height:min(730px,calc(100vh - 106px));display:grid;align-content:center;justify-items:start;gap:24px;padding-block:48px}
+.hero h1{max-width:7.5em;position:relative;z-index:1}.hero p{font-size:21px;max-width:23em;color:#eadcf0;position:relative;z-index:1}.hero .row{position:relative;z-index:1}
+.hero img{position:absolute;right:-20px;top:0;height:100%;width:auto;max-width:none;-webkit-mask:linear-gradient(90deg,#0000,#000 26%,#000 74%,#0000),linear-gradient(#0000,#000 12%,#000 80%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 26%,#000 74%,#0000),linear-gradient(#0000,#000 12%,#000 80%,#0000);mask-composite:intersect}
+.plan{padding-block:86px 0}.plan .top{display:flex;flex-wrap:wrap;gap:20px 60px;justify-content:space-between;align-items:end;margin-bottom:28px}
+.days{display:flex;flex-wrap:wrap;gap:8px}.days button{min-height:48px;min-width:58px;border-radius:99px;border:1.500px solid var(--line);background:none;padding:4px 16px;font-weight:500}.days button:hover{border-color:var(--sun)}.days [aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--night);font-weight:700}
+.sky{position:relative;height:min(560px,70vh);overflow:clip;isolation:isolate}
+.sky .l{position:absolute;inset:0;z-index:-1}.sky .day{background:linear-gradient(#4fa9d8,#bfe4ec 72%)}.sky .dusk{background:linear-gradient(#4b2a6d,#d65a78 48%,#ff9f5a 70%,#ffd58c 74%)}.sky .nite{background:radial-gradient(circle,#fff 0 1.200px,#0000 1.800px) 12px 20px/140px 110px,radial-gradient(circle,#ffffffb0 0 1px,#0000 1.600px) 70px 60px/190px 150px,linear-gradient(#0f0823,#2c1a55 72%)}
+.sun{position:absolute;width:96px;height:96px;border-radius:50%;background:#fff1c9;box-shadow:0 0 70px 20px #ffd58c99;translate:-50% -50%;z-index:-1}
+.bay{position:absolute;inset:auto 0 0;height:27%;background:linear-gradient(var(--b1,#2d6f92),var(--b2,#123a56));transition:.2s}.bay i{position:absolute;top:0;bottom:0;width:130px;translate:-50% 0;background:repeating-linear-gradient(#ffe2a6cc 0 3px,#0000 3px 13px);-webkit-mask:linear-gradient(90deg,#0000,#000,#0000);mask:linear-gradient(90deg,#0000,#000,#0000)}
+.sky svg.m{position:absolute;bottom:25%;left:0;width:100%;height:auto;min-width:900px}
+.now{position:absolute;left:0;right:0;top:34px}.now .wrap{display:grid;gap:2px}.now b{font:400 clamp(40px,5.600vw,84px)/1 Lime}.now span{font-size:22px;font-weight:500}.now{text-shadow:0 2px 18px #1d113899}
+.time{background:var(--deep);padding-block:26px 70px}.time input{width:100%;accent-color:var(--sun);height:44px;margin:0;cursor:pointer}
+.tl{position:relative;height:88px;margin-inline:8px}.tl div{position:absolute;top:0;height:42px;border-radius:7px;padding:0 12px;font-weight:500;font-size:16.500px;line-height:42px;white-space:nowrap;overflow:hidden}.tl .a{background:#4f8fb3;color:#07182a}.tl .h{background:var(--sun);color:var(--night);font-weight:700}.tl .s{overflow:visible;padding:0;top:48px;color:var(--soft);height:auto;line-height:1.3;translate:-50% 0;text-align:center}
+.off{padding:30px 0 6px;font-size:22px}
+.eat{padding-block:80px}.eat .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 60px;margin-top:36px}.eat h3{color:var(--sun);font:400 27px/1.1 Lime;margin-bottom:12px}.eat li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-top:1px solid var(--line)}.eat li b{font-weight:500}.eat .n{color:var(--soft);font-size:17px;margin-top:26px}
+.room{background:var(--sun);color:var(--night);padding-block:78px}.room .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:26px 80px;align-items:center}.room li{padding:13px 0;border-top:1.500px solid #1d113855;font-weight:500;font-size:20px}
+.ahead{padding-block:64px 44px;border-bottom:1px solid var(--line)}.ahead h1{font-size:clamp(38px,5vw,72px)}.ahead p{font-size:20px;max-width:36em;margin-top:14px;color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 80px;padding-block:60px 90px}.two h2{font-size:35px;margin-bottom:16px}.two li{padding:12px 0;border-top:1px solid var(--line)}
+.prose{display:grid;gap:38px;padding-block:56px 84px}.prose section{max-width:42em}.prose h2{font-size:32px;margin-bottom:12px}.prose li{padding:10px 0;border-top:1px solid var(--line)}
+footer{background:var(--deep);color:var(--soft);padding-block:56px}footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}footer a{display:inline-block;padding:4px 0}footer .fine{grid-column:1/-1;border-top:1px solid var(--line);padding-top:22px;font-size:16px}
+.dock{background:var(--deep);border-top:1px solid var(--line)}
+@media(max-width:980px){.eat .g,.room .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.bar .wrap{height:62px;gap:18px}.bar .btn{display:none}.brand{font-size:22px}nav{gap:18px;font-size:17px}
+.hero .wrap{min-height:0;padding-block:34px 0;gap:16px}.hero img{position:static;height:auto;width:calc(100% + 40px);margin:-60px -20px -30px}.hero p{font-size:19px}.plan{padding-top:54px}.days{flex-wrap:nowrap;overflow-x:auto;width:calc(100% + 40px);margin-inline:-20px;padding-inline:20px;scrollbar-width:none}.sky{height:430px}.sun{width:74px;height:74px}.now span{font-size:18px}.tl div{font-size:13px;padding:0 6px}.eat,.room{padding-block:56px}.two,footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="sbar">Design sample by CYR Technologies, not The Mariner at Harrison&#x27;s Landing's official website.<a href="#sample">About this sample</a></div>
+ <div class="bar"><div class="wrap"><a class="brand" href="#home">The Mariner</a>
+  <nav aria-label="Main"><a href="#home/tonight">Tonight</a><a href="#home/menu">Menu</a><a href="#visit">Visit</a></nav>
+  <a class="btn" href="tel:+13618818503,3">(361) 881-8503, ext. 3</a></div></div>
+</header>
+<main>
+<div data-view="home">
+ <section class="hero"><div class="wrap"><h1>Come up for the sunset</h1><p data-hero>Seafood, cocktails and two patios, upstairs over the marina at Harrison's Landing.</p><div class="row"><a class="btn" href="#home/tonight">Plan your evening</a><a class="btn line" href="tel:+13618818503,3">Call for a table</a></div><img src="img/glass.webp" width="1100" height="1300" alt="An amber cocktail in a coupe glass with an orange wheel and a cherry, against a purple evening"></div></section>
+ <section class="plan" id="tonight" style="scroll-margin-top:60px"><div class="wrap top"><h2>Pick your hour</h2><div class="days" role="group" aria-label="Day" data-days></div></div>
+  <div class="sky"><div class="l day"></div><div class="l dusk" data-dusk></div><div class="l nite" data-nite></div><div class="sun" data-sun></div>
+   <div class="bay" data-bay><i data-glint></i></div>
+   <svg class="m" viewBox="0 0 1400 210" aria-hidden="true"><g fill="#120a26"><path d="M0 196h1400v14H0z"/><path d="M880 196v-74h26V96h210v26h26v74z"/><path d="M894 96h234l-26-22H920z"/><path d="M900 122h222v5H900z"/><path d="M160 196l-30-22h170l-26 22zM214 174V26h5v148zM224 40l62 122h-62zM208 60l-48 102h48z"/><path d="M470 196l-34-26h210l-30 26zM536 170V6h6v164zM548 20l78 140h-78zM530 40l-62 120h62z"/><path d="M720 196l-20-16h110l-18 16zM752 180V88h4v92zM760 98l36 74h-36z"/><path d="M1230 196V120h4v76zM1290 196V120h4v76zM1350 196V120h4v76z"/></g><g fill="#ffcf82" data-win><path d="M920 134h26v30h-26zM960 134h26v30h-26zM1000 134h26v30h-26zM1040 134h26v30h-26zM1080 134h26v30h-26z"/><circle cx="930" cy="108" r="3"/><circle cx="960" cy="112" r="3"/><circle cx="990" cy="113" r="3"/><circle cx="1020" cy="113" r="3"/><circle cx="1050" cy="112" r="3"/><circle cx="1080" cy="108" r="3"/></g></svg>
+   <div class="now" aria-live="polite"><div class="wrap"><b data-t></b><span data-s></span></div></div></div>
+  <div class="time"><div class="wrap"><div data-open><label class="sr" for="hr">Time of day</label><input id="hr" type="range" step="0.25"><div class="tl" data-tl></div></div><p class="off" data-off hidden></p></div></div></section>
+ <section class="eat" id="menu" style="scroll-margin-top:60px"><div class="wrap"><h2>Order this</h2><div class="g">
+  <div><h3>Small plates</h3><ul><li><b>Smoked snapper dip</b>$14</li><li><b>Garlic truffle fries</b>$10</li><li><b>Crab cakes</b>$18</li><li><b>Oysters</b>$18 or $36</li></ul></div>
+  <div><h3>Happiest hour, plates</h3><ul><li><b>Smoked snapper dip</b>$12</li><li><b>Garlic truffle fries</b>$8</li></ul></div>
+  <div><h3>Happiest hour, drinks</h3><ul><li><b>Mai Tai</b>$12</li><li><b>Blue Hawaii</b>$10</li><li><b>Paloma</b>$10</li><li><b>House wine</b>$7</li><li><b>Prosecco or draft beer</b>$5</li></ul></div></div><p class="n">A short pick from the menus on December 31, 2026. Happiest hour runs Wednesday and Thursday 3 to 10 PM, Friday and Saturday 3 to 6 PM.</p></div></section>
+ <section class="room"><div class="wrap"><h2>Upstairs, a little hidden</h2><ul><li>A speakeasy-style room, open since 2023</li><li>Two patios with city and sunset views</li><li>Sunday brunch, 11 AM to 3 PM</li></ul></div></section>
+</div>
+<div data-view="visit" data-title="Visit" hidden><div class="ahead"><div class="wrap"><h1>On the T-Head</h1><p data-live></p></div></div><div class="wrap two"><section><h2>Find us</h2><ul><li>108 Peoples St T-Head<br>Corpus Christi, TX 78401</li><li><a href="tel:+13618818503,3">(361) 881-8503, ext. 3</a></li><li><a href="mailto:info@harrisonslanding.net">info@harrisonslanding.net</a></li></ul><p class="row" style="margin-top:22px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Harrison%27s%20Landing%20108%20Peoples%20St%20T-Head%20Corpus%20Christi%20TX" target="_blank" rel="noopener">Get directions</a></p></section><section><h2>Hours</h2><ul><li>Wednesday and Thursday, 11 AM to 10 PM</li><li>Friday and Saturday, 11 AM to 11 PM. Kitchen closes at 10.</li><li>Sunday brunch, 11 AM to 3 PM</li><li>Monday and Tuesday, closed</li></ul></section></div></div>
+<div data-view="sample" data-title="About this sample" hidden>
+ <div class="ahead"><div class="wrap"><h1>About this sample</h1><p>CYR Technologies, a web and software team in Hyderabad, India, made this to show The Mariner at Harrison&#x27;s Landing what a new website could look like. The Mariner at Harrison&#x27;s Landing did not order it and has not approved it. This is not its official website.</p></div></div>
+ <div class="wrap prose">
+  <section><h2>What is real</h2><ul><li>Hours, happiest hour, dishes, drinks and prices come from the restaurant's own website, read on December 31, 2026.</li><li>The sunset time is worked out for Corpus Christi for the day you pick.</li></ul></section>
+  <section><h2>What is a stand-in</h2><ul><li>The drink and the evening sky are original pictures by CYR Technologies. Photos of the rooms, the patios and the view would join them.</li><li>The name is set in plain type. The restaurant's logo is not used here.</li></ul></section>
+  <section><h2>What the restaurant would confirm</h2><ul><li>The hours. The Mariner's page says 11 PM on Friday and Saturday, but the bottom of several pages says "11AM- 11AM".</li><li>Current menus and prices.</li><li>Holiday hours. The planner knows only the normal week.</li></ul></section>
+  <section><h2>Nothing is collected</h2><p>The planner works on your own screen. This sample sends nothing, takes no bookings or payments, and sets no cookies.</p></section>
+  <section><h2>Talk to CYR Technologies</h2><p>Yeshwanth, <a href="tel:+918498984066">+91 84989 84066</a>, or <a href="https://cyrtechnologies.com" target="_blank" rel="noopener">cyrtechnologies.com</a>.</p></section>
+ </div>
+</div>
+</main>
+<footer><div class="wrap"><div><p class="brand">The Mariner</p><p style="margin-top:12px">Upstairs at Harrison's Landing<br>108 Peoples St T-Head, Corpus Christi, TX 78401</p></div><ul><li><a href="tel:+13618818503,3">(361) 881-8503, ext. 3</a></li><li><a href="mailto:info@harrisonslanding.net">info@harrisonslanding.net</a></li></ul><ul><li><a href="#home/tonight">Tonight</a></li><li><a href="#home/menu">Menu</a></li><li><a href="#visit">Visit</a></li></ul><p class="fine">Design sample by CYR Technologies. Not the restaurant's official website. <a href="#sample">About this sample</a></p></div></footer>
+<div class="dock"><a class="btn" href="tel:+13618818503,3">Call</a><a class="btn line" href="#home/tonight">Tonight</a></div>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const T=document.title;
+function show(first){
+  let [v,id]=(location.hash.slice(1)||'home').split('/');
+  let el=$(`[data-view="${v}"]`);if(!el){v='home';el=$('[data-view="home"]')}
+  $$('[data-view]').forEach(x=>x.hidden=x!==el);
+  $$('nav a').forEach(a=>{(a.getAttribute('href')||'')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  document.title=(el.dataset.title?el.dataset.title+' | ':'')+T;
+  document.body.dataset.at=v;
+  if(window.onview)onview(v,id);
+  const t=id&&document.getElementById(id);
+  if(t)t.scrollIntoView();else if(!first){scrollTo({top:0,behavior:'instant'});el.tabIndex=-1;el.focus({preventScroll:true})}
+}
+addEventListener('hashchange',()=>show());
+/* Corpus Christi clock. hours: {day:[[open,close],...]} in decimal hours */
+const DAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const ct=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+const clock=h=>{h=(h+24)%24;const m=Math.round(h%1*60),H=Math.floor(h);return (H%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(H<12?' AM':' PM')};
+function state(hours,d=ct()){
+  const n=d.getHours()+d.getMinutes()/60,w=d.getDay();
+  for(const [a,b] of hours[w]||[])if(n>=a&&n<b)return{open:true,text:'Open until '+clock(b)};
+  for(let i=0;i<8;i++){const k=(w+i)%7;for(const [a] of hours[k]||[])if(i||n<a)return{open:false,text:'Closed now. Opens '+(i==0?'today':i==1?'tomorrow':DAY[k])+' at '+clock(a)}}
+  return{open:false,text:'Closed now'}
+}
+
+const H={0:[[11,15]],3:[[11,22]],4:[[11,22]],5:[[11,23]],6:[[11,23]]},HH={3:[15,22],4:[15,22],5:[15,18],6:[15,18]};
+/* sunset for Corpus Christi, in decimal hours on the local clock */
+function sunset(d){
+  const r=Math.PI/180,la=27.7955,lo=-97.3890,doy=Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(d.getFullYear(),0,0))/864e5);
+  const g=2*Math.PI/365*(doy-1+.75),eq=229.18*(.000075+.001868*Math.cos(g)-.032077*Math.sin(g)-.014615*Math.cos(2*g)-.040849*Math.sin(2*g));
+  const de=.006918-.399912*Math.cos(g)+.070257*Math.sin(g)-.006758*Math.cos(2*g)+.000907*Math.sin(2*g)-.002697*Math.cos(3*g)+.00148*Math.sin(3*g);
+  const ha=Math.acos(Math.cos(90.833*r)/(Math.cos(la*r)*Math.cos(de))-Math.tan(la*r)*Math.tan(de))/r;
+  const noon=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate(),18));
+  const off=(new Date(noon.toLocaleString('en-US',{timeZone:'America/Chicago'}))-new Date(noon.toLocaleString('en-US',{timeZone:'UTC'})))/36e5;
+  return (720-4*(lo-ha)-eq)/60+off;
+}
+const clip=x=>Math.max(0,Math.min(1,x)),now=ct(),list=Array.from({length:7},(_,i)=>new Date(now.getFullYear(),now.getMonth(),now.getDate()+i));
+let di=0,ss=18;while(!H[list[di].getDay()])di++;
+if(di==0){const h=H[now.getDay()][0];if(now.getHours()+now.getMinutes()/60>=h[1]){di=1;while(!H[list[di].getDay()])di++}}
+$('[data-days]').innerHTML=list.map((d,i)=>`<button type="button" data-i="${i}">${i?DAY[d.getDay()].slice(0,3):'Today'}</button>`).join('');
+const R=$('#hr');
+function day(i,t){di=i;const d=list[i],w=d.getDay(),h=H[w];$$('[data-days] button').forEach((b,k)=>b.setAttribute('aria-pressed',k==i));ss=sunset(d);
+  $('[data-open]').hidden=!h;$('[data-off]').hidden=!!h;
+  if(!h){$('[data-off]').textContent=`Closed on ${DAY[w]}s. The sun still sets at ${clock(ss)}.`;R.min=11;R.max=22;R.value=ss;return paint()}
+  const [a,b]=h[0];R.min=a;R.max=b;R.value=t??Math.min(b,Math.max(a,Math.round((ss-.4)*4)/4));
+  const p=x=>(x-a)/(b-a)*100,z=HH[w],box=(c,x,y,l)=>`<div class="${c}" style="left:${p(x)}%;width:${p(y)-p(x)}%">${l}</div>`;
+  $('[data-tl]').innerHTML=(w?box('a',a,14,'Lunch'):box('a',a,b,'Sunday brunch'))+(z?box('h',z[0],z[1],'Happiest hour'):'')+(ss<b?`<div class="s" style="left:${Math.min(94,Math.max(6,p(ss)))}%">Sunset ${clock(ss)}</div>`:'');
+  paint()}
+function paint(){const t=+R.value,d=list[di],w=d.getDay(),h=H[w],z=HH[w],k=ss-t;
+  $('[data-dusk]').style.opacity=clip((2.2-k)/1.7);$('[data-nite]').style.opacity=clip((-k-.1)/.9);
+  const x=22+clip((t-11)/(ss-11))*44,y=73-clip(k/7.2)*58+(k<0?clip(-k/.4)*24:0);const s=$('[data-sun]').style;s.left=x+'%';s.top=y+'%';s.background=k<1.5?'#ff9a4d':'#fff1c9';
+  $('[data-glint]').style.left=x+'%';$('[data-glint]').style.opacity=k>-.1?1:0;$('[data-win]').style.opacity=clip((1.4-k)/1.2);
+  const b=$('[data-bay]').style,m=k>2?['#3d8bb0','#1c5676']:k>.2?['#a5597e','#3d2a5e']:k>-.6?['#6d3a72','#251748']:['#24164a','#0e0720'];b.setProperty('--b1',m[0]);b.setProperty('--b2',m[1]);
+  $('[data-t]').textContent=clock(t);let q='';
+  if(!h)q='We are closed, but the view is free.';
+  else{const L=[];if(!w)L.push('Brunch is on');else if(t<14)L.push('Lunch is on');if(z&&t>=z[0]&&t<z[1])L.push('Happiest hour');if((w==5||w==6)&&t>=22)L.push('Bar only, the kitchen has closed');
+    const n=Math.round(k*60);if(n>0&&n<=90)L.push(`${n} minutes to sunset`);else if(n<=0&&n>-25)L.push('The sun is on the water line');else if(n<=-25&&n>-70)L.push('Afterglow');
+    if(t>=h[0][1])L.length=0,L.push('Closing time');q=L.join('. ')||(t>=ss?'City lights':'Quiet on the patio')}
+  $('[data-s]').textContent=q;R.setAttribute('aria-valuetext',clock(t)+', '+q)}
+R.oninput=paint;$('[data-days]').onclick=e=>{const b=e.target.closest('button');if(b)day(+b.dataset.i)};day(di);
+$('[data-hero]').textContent=`Seafood, cocktails and two patios, upstairs over the marina. ${di==0?'Today':DAY[list[di].getDay()]}, the sun sets at ${clock(sunset(list[di]))}.`;
+$('[data-live]').textContent=state(H).text+'. Holiday hours can differ, so call first.';
+show(1);
+</script>
+</body>
+</html>
