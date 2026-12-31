@@ -153,7 +153,7 @@ function show(first){
   let [v,id]=(location.hash.slice(1)||'home').split('/');
   let el=$(`[data-view="${v}"]`);if(!el){v='home';el=$('[data-view="home"]')}
   $$('[data-view]').forEach(x=>x.hidden=x!==el);
-  $$('nav a').forEach(a=>{const h=(a.getAttribute('href')||'').slice(1).split('/')[0];h===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  $$('nav a').forEach(a=>{(a.getAttribute('href')||'')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
   document.title=(el.dataset.title?el.dataset.title+' | ':'')+T;
   document.body.dataset.at=v;
   if(window.onview)onview(v,id);
