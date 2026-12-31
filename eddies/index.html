@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design sample for Eddie&#x27;s Bakery and Restaurant, by CYR Technologies</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="A website design sample by CYR Technologies. Not the official website of Eddie&#x27;s Bakery and Restaurant.">
+<meta property="og:title" content="Design sample for Eddie&#x27;s Bakery and Restaurant, by CYR Technologies">
+<meta property="og:description" content="A website design sample. Not the official website of Eddie&#x27;s Bakery and Restaurant.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ff9ec4'/%3E%3Cpath d='M16 30V3M16 30C6 24 4 14 6 7M16 30c10-6 12-16 10-23' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#d81b70">
+<style>
+@font-face{font-family:'Shrik';font-weight:400;font-display:swap;src:url(fonts/shrikhand-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Fig';font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Fig';font-weight:500;font-display:swap;src:url(fonts/figtree-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Fig';font-weight:700;font-display:swap;src:url(fonts/figtree-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Fig';font-weight:900;font-display:swap;src:url(fonts/figtree-latin-900-normal.woff2) format('woff2')}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+img,svg{display:block;max-width:100%}img{height:auto}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit}[hidden]{display:none!important}
+.sbar{font-size:14px;line-height:1.3;text-align:center;padding:8px 16px}
+.sbar a{white-space:nowrap;margin-left:8px}
+.dock{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[data-view]:focus{outline:0}
+@media(max-width:720px){body{padding-bottom:76px}.sbar{font-size:12.5px;padding:6px 12px}
+.dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.btn{white-space:nowrap}
+@media(max-width:720px){.row .btn{flex:1 1 auto!important}}
+
+:root{--rosa:#d81b70;--deep:#4a0d2c;--teal:#0b7f86;--masa:#fff6e6;--maiz:#ffc53d;--soft:#74475a}
+body{background:var(--masa);color:var(--deep);font:500 18px/1.55 Fig,"Segoe UI",sans-serif}
+h1,h2{font-family:Shrik,Georgia,serif;font-weight:400;line-height:1.04}
+h1{font-size:clamp(44px,6.6vw,104px)}h2{font-size:clamp(32px,4.2vw,58px)}h3{font-size:20px;font-weight:900}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+.sbar{background:var(--deep);color:#fff}
+header{position:sticky;top:0;z-index:30}
+.bar{background:var(--masa);border-bottom:4px solid var(--maiz)}.bar .wrap{display:flex;align-items:center;gap:26px;height:70px}
+.brand{font:400 29px/1 Shrik;color:var(--rosa);text-decoration:none;margin-right:auto}
+nav{display:flex;gap:24px}nav a{text-decoration:none;font-weight:700;padding:10px 0;border-bottom:3px solid transparent}nav a:hover,nav a[aria-current]{border-color:var(--rosa)}
+.lang{display:flex;border:2px solid var(--deep);border-radius:99px;overflow:clip}.lang button{border:0;background:none;padding:0 14px;min-height:42px;font-weight:700}.lang [aria-pressed=true]{background:var(--deep);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 28px;border-radius:14px;background:var(--maiz);color:var(--deep);font-weight:900;text-decoration:none;border:2px solid var(--maiz);line-height:1.2;transition:transform .12s,background-color .2s}
+.btn:hover{background:#ffd56e}.btn:active{transform:scale(.97)}.btn.line{background:transparent;color:inherit;border-color:currentColor}.btn.line:hover{background:#ffffff26}.btn.pink{background:var(--rosa);border-color:var(--rosa);color:#fff}.btn.pink:hover{background:#b9125d}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero{background:var(--rosa);color:#fff;overflow:clip}
+.hero .wrap{position:relative;min-height:min(720px,calc(100vh - 108px));display:grid;align-content:center;justify-items:start;gap:22px;padding-block:44px}
+.hero h1{max-width:6.6em;position:relative;z-index:1}.hero p{font-size:20px;max-width:23em;position:relative;z-index:1}.hero .row{position:relative;z-index:1}
+.hero img{position:absolute;right:-150px;top:50%;translate:0 -50%;width:min(960px,66%);max-width:none}
+.live{font-weight:900}
+.scal{height:34px;background:radial-gradient(circle at 50% 0,var(--c) 0 68%,#0000 70%) 50% 0/52px 52px repeat-x;margin-bottom:-8px;position:relative;z-index:2}
+.pad{padding-block:70px 90px}.pad>.wrap{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:30px 70px;align-items:start}
+.pad .top{grid-column:1/-1;display:grid;gap:12px}.pad .top p{max-width:38em;color:var(--soft)}
+.sec{margin-bottom:38px}.sec h3{font:400 28px/1.1 Shrik;color:var(--teal);margin-bottom:12px}
+.items{display:flex;flex-wrap:wrap;gap:10px}.items button{border:2px solid var(--deep);background:#fff;border-radius:12px;min-height:50px;padding:6px 16px;font-weight:700;transition:transform .12s,background-color .15s}.items button:hover{background:#ffe9b5}.items button:active{transform:scale(.96)}.items button.on{background:var(--maiz)}.items b{display:inline-block;margin-left:8px;font-weight:900;color:var(--rosa)}.items .on b{color:var(--deep)}
+.tick{position:sticky;top:130px;background:#fffdf4;color:#2a3a52;padding:22px 24px 26px;box-shadow:0 18px 44px -20px #4a0d2c80;transform:rotate(1.2deg);background-image:linear-gradient(#bcd7e2 1px,#0000 1px);background-size:100% 40px;background-position:0 97px;border-top:14px solid var(--teal)}
+.tick h3{font:400 27px/1.1 Shrik;color:var(--rosa)}.tick small{font-size:15px;display:block;color:#5a6780;height:34px}.tick ul{min-height:200px}.tick li{height:40px;display:grid;grid-template-columns:34px 1fr 44px;align-items:center;font-weight:700}.tick li button{width:44px;height:40px;border:0;background:none;font-size:22px;color:var(--rosa)}.tick .btn{width:100%;margin-top:18px}.tick .empty{line-height:40px;height:auto;display:block;color:#5a6780;font-weight:500}
+.bake{background:var(--teal);color:#fff;padding-block:80px}.bake .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 60px}.bake h2{grid-column:1/-1;max-width:13em}.bake p{color:#e3f6f5}.bake h3{font-size:23px;margin-bottom:6px}
+.come{padding-block:80px}.come .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px 80px}.come li{padding:12px 0;border-top:2px solid #f0dcbc}.come h2{margin-bottom:20px}.hrs li{display:flex;justify-content:space-between}.hrs .now{font-weight:900;color:var(--rosa)}
+.ahead{background:var(--rosa);color:#fff;padding-block:54px 44px}.ahead h1{font-size:clamp(38px,5vw,70px)}.ahead p{font-size:19px;max-width:38em;margin-top:14px}
+.prose{display:grid;gap:36px;padding-block:58px 84px}.prose section{max-width:44em}.prose h2{font-size:32px;margin-bottom:12px}.prose li{padding:10px 0;border-top:2px solid #f0dcbc}
+footer{background:var(--deep);color:#f7dfe9;padding-block:56px}footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}footer a{display:inline-block;padding:4px 0}footer .fine{grid-column:1/-1;border-top:1px solid #7a3557;padding-top:22px;font-size:15.5px}
+.dock{background:var(--masa);border-top:3px solid var(--maiz)}
+@media(max-width:980px){.pad>.wrap,.come .wrap{grid-template-columns:minmax(0,1fr)}.tick{position:static;transform:none}.bake .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.bar .wrap{height:62px;gap:14px}.brand{font-size:25px}nav a:nth-child(n+2){display:none}.lang button{padding:0 11px;min-height:40px}
+.hero .wrap{min-height:0;padding-block:34px 0;gap:16px}.hero img{position:static;translate:none;width:calc(100% + 70px);margin:-8px -40px -20px -20px}.hero p{font-size:18px}.pad{padding-block:50px 60px}.bake,.come{padding-block:56px}footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="sbar">Design sample by CYR Technologies, not Eddie&#x27;s Bakery and Restaurant's official website.<a href="#sample">About this sample</a></div>
+ <div class="bar"><div class="wrap"><a class="brand" href="#home">Eddie's</a>
+  <nav aria-label="Main"><a href="#home/menu" data-t="menu">Menu</a><a href="#home/visit" data-t="visit">Visit</a></nav>
+  <div class="lang" role="group" aria-label="Language, idioma"><button type="button" data-l="en" aria-pressed="true" lang="en">English</button><button type="button" data-l="es" aria-pressed="false" lang="es">Español</button></div>
+ </div></div>
+</header>
+<main>
+<div data-view="home">
+ <section class="hero"><div class="wrap">
+  <h1 data-t="h1">Pan dulce before sunrise</h1>
+  <p data-t="lead">Tex-Mex home cooking and a bakery on Kostoryz Road, since 1975. Doors open at 4 in the morning.</p>
+  <p class="live" data-live></p>
+  <div class="row"><a class="btn" href="tel:+13618527281"><span data-t="call">Call</span>&nbsp;(361) 852-7281</a><a class="btn line" href="#home/menu" data-t="start">Start an order pad</a></div>
+  <img src="img/pan.webp" width="1500" height="1125" alt="Conchas in pink, yellow, chocolate and white, a cup of coffee, two breakfast tacos and a dish of salsa">
+ </div></section>
+ <div class="scal" style="--c:var(--rosa)"></div>
+ <section class="pad" id="menu" style="scroll-margin-top:70px"><div class="wrap">
+  <div class="top"><h2 data-t="mh">What are you having?</h2><p data-t="mp">Tap what you want and it goes on the pad. Then call and read it out. Ask for today's prices when you call.</p></div>
+  <div data-menu></div>
+  <aside class="tick" aria-live="polite"><h3 data-t="pad">Your order</h3><small data-t="padn">Nothing is sent. This is for your call.</small><ul data-pad></ul><a class="btn pink" href="tel:+13618527281" data-t="read">Call and read it out</a></aside>
+ </div></section>
+ <section class="bake"><div class="wrap"><h2 data-t="bh">The old with the new, for half a century</h2>
+  <div><h3 data-t="b1">Eat in or outside</h3><p data-t="b1p">Tables inside, and seats outdoors.</p></div>
+  <div><h3 data-t="b2">Pick up at the curb</h3><p data-t="b2p">Call ahead and stay in the car.</p></div>
+  <div><h3 data-t="b3">Easy to get in</h3><p data-t="b3p">Wheelchair accessible entrance, parking, seating and restroom.</p></div>
+ </div></section>
+ <div class="scal" style="--c:var(--teal)"></div>
+ <section class="come" id="visit" style="scroll-margin-top:80px"><div class="wrap">
+  <div><h2 data-t="vh">Come early</h2><ul><li>4810 Kostoryz Rd<br>Corpus Christi, TX 78415</li><li><a href="tel:+13618527281">(361) 852-7281</a></li></ul><p class="row" style="margin-top:22px"><a class="btn pink" href="https://www.google.com/maps/search/?api=1&query=Eddie%27s%20Bakery%20and%20Restaurant%204810%20Kostoryz%20Rd%20Corpus%20Christi%20TX" target="_blank" rel="noopener" data-t="dir">Get directions</a></p></div>
+  <div><h2 data-t="hh">Hours</h2><ul class="hrs" data-hrs></ul></div>
+ </div></section>
+</div>
+<div data-view="sample" data-title="About this sample" hidden>
+ <div class="ahead"><div class="wrap"><h1>About this sample</h1><p>CYR Technologies, a web and software team in Hyderabad, India, made this to show Eddie&#x27;s Bakery and Restaurant what a new website could look like. Eddie&#x27;s Bakery and Restaurant did not order it and has not approved it. This is not its official website.</p></div></div>
+ <div class="wrap prose">
+  <section><h2>What is real</h2><ul><li>The address, phone number, opening hours and access details come from the restaurant's Google Maps listing, read on December 31, 2026.</li><li>"Since 1975", Tex-Mex home cooking, outdoor seating and curbside pickup come from its own Facebook page.</li><li>The dish names come from a menu published on Allmenus, which is a few years old.</li></ul></section>
+  <section><h2>What is a stand-in</h2><ul><li>The picture is an original computer drawing by CYR Technologies. Photos of the restaurant's own bread and plates would replace it.</li><li>The Spanish text is our translation.</li><li>The name is set in plain type. The restaurant's logo is not used here.</li></ul></section>
+  <section><h2>What the restaurant would confirm</h2><ul><li>Which dishes are on the menu today, and their prices. We left prices out because the ones we found are old.</li><li>Opening hours. Google Maps says 4 AM to 2 PM every day, and other listings differ.</li><li>Whether it takes call-in orders, and how curbside pickup works.</li></ul></section>
+  <section><h2>Nothing is collected</h2><p>The order pad stays on your own screen and is gone when you close the page. This sample sends nothing, takes no orders or payments, and sets no cookies.</p></section>
+  <section><h2>Talk to CYR Technologies</h2><p>Yeshwanth, <a href="tel:+918498984066">+91 84989 84066</a>, or <a href="https://cyrtechnologies.com" target="_blank" rel="noopener">cyrtechnologies.com</a>.</p></section>
+ </div>
+</div>
+</main>
+<footer><div class="wrap">
+ <div><p class="brand" style="color:#fff">Eddie's</p><p style="margin-top:12px">Eddie's Bakery and Restaurant<br>4810 Kostoryz Rd, Corpus Christi, TX 78415</p></div>
+ <ul><li><a href="tel:+13618527281">(361) 852-7281</a></li></ul>
+ <ul><li><a href="#home/menu" data-t="menu">Menu</a></li><li><a href="#home/visit" data-t="visit">Visit</a></li></ul>
+ <p class="fine">Design sample by CYR Technologies. Not the restaurant's official website. <a href="#sample">About this sample</a></p>
+</div></footer>
+<div class="dock"><a class="btn pink" href="tel:+13618527281" data-t="call">Call</a><a class="btn" href="#home/menu" data-t="menu">Menu</a></div>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const T=document.title;
+function show(first){
+  let [v,id]=(location.hash.slice(1)||'home').split('/');
+  let el=$(`[data-view="${v}"]`);if(!el){v='home';el=$('[data-view="home"]')}
+  $$('[data-view]').forEach(x=>x.hidden=x!==el);
+  $$('nav a').forEach(a=>{const h=(a.getAttribute('href')||'').slice(1).split('/')[0];h===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  document.title=(el.dataset.title?el.dataset.title+' | ':'')+T;
+  document.body.dataset.at=v;
+  if(window.onview)onview(v,id);
+  const t=id&&document.getElementById(id);
+  if(t)t.scrollIntoView();else if(!first){scrollTo({top:0,behavior:'instant'});el.tabIndex=-1;el.focus({preventScroll:true})}
+}
+addEventListener('hashchange',()=>show());
+/* Corpus Christi clock. hours: {day:[[open,close],...]} in decimal hours */
+const DAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const ct=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+const clock=h=>{h=(h+24)%24;const m=Math.round(h%1*60),H=Math.floor(h);return (H%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(H<12?' AM':' PM')};
+function state(hours,d=ct()){
+  const n=d.getHours()+d.getMinutes()/60,w=d.getDay();
+  for(const [a,b] of hours[w]||[])if(n>=a&&n<b)return{open:true,text:'Open until '+clock(b)};
+  for(let i=0;i<8;i++){const k=(w+i)%7;for(const [a] of hours[k]||[])if(i||n<a)return{open:false,text:'Closed now. Opens '+(i==0?'today':i==1?'tomorrow':DAY[k])+' at '+clock(a)}}
+  return{open:false,text:'Closed now'}
+}
+
+const ES={menu:'Menú',visit:'Visítanos',h1:'Pan dulce antes del amanecer',lead:'Cocina casera Tex-Mex y panadería en Kostoryz Road, desde 1975. Abrimos a las 4 de la mañana.',call:'Llama',start:'Haz tu lista',mh:'¿Qué vas a querer?',mp:'Toca lo que quieras y se apunta en la libreta. Luego llama y léela. Pregunta los precios de hoy cuando llames.',pad:'Tu orden',padn:'No se envía nada. Es para tu llamada.',read:'Llama y léela',bh:'Lo de antes y lo de ahora, por medio siglo',b1:'Come adentro o afuera',b1p:'Hay mesas adentro y asientos al aire libre.',b2:'Recoge en tu carro',b2p:'Llama antes y espera en el carro.',b3:'Fácil de entrar',b3p:'Entrada, estacionamiento, asientos y baño accesibles para silla de ruedas.',vh:'Ven temprano',dir:'Cómo llegar',hh:'Horario'},EN={};
+$$('[data-t]').forEach(e=>EN[e.dataset.t]=e.innerHTML);
+const M=[[['Taquitos','Taquitos'],['Bean|Frijol','Potato and egg|Papa con huevo','Bacon and egg|Tocino con huevo','Chorizo and egg|Chorizo con huevo','Nopalito and egg|Nopalitos con huevo','Carne guisada|Carne guisada','Barbacoa|Barbacoa','Picadillo|Picadillo','Fajita|Fajita','Chicharrones|Chicharrones','Tripas|Tripas']],
+[['Breakfast plates','Desayunos'],['Huevos rancheros|Huevos rancheros','Migas|Migas','Huevos a la mexicana|Huevos a la mexicana','Omelette|Omelette','Pancakes|Pancakes','Chicken fried steak|Bistec empanizado']],
+[['Plates','Platillos'],["Eddie's Plate|Platillo Eddie's",'Cheese enchiladas|Enchiladas de queso','Beef enchiladas|Enchiladas de res','Green enchiladas|Enchiladas verdes','Creamy poblano enchiladas|Enchiladas de poblano','Puffy tacos|Tacos inflados','Flautas|Flautas','Chalupas|Chalupas','Parrilla|Parrilla']],
+[['Bakery and drinks','Panadería y bebidas'],['Pan dulce|Pan dulce','Sopapillas|Sopapillas','Horchata|Horchata','Barbacoa by the pound|Barbacoa por libra']]];
+const D={es:['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'],en:DAY};
+let L='en';const N=new Map;
+const nm=s=>s.split('|')[+(L=='es')];
+function pad(){
+  $('[data-pad]').innerHTML=N.size?[...N].map(([k,n])=>`<li><span>${n}</span><span>${nm(k)}</span><button type="button" data-x="${k}" aria-label="${L=='es'?'Quitar':'Remove'} ${nm(k)}">&times;</button></li>`).join(''):`<li class="empty">${L=='es'?'Toca algo del menú':'Tap something on the menu'}</li>`;
+  $$('[data-k]').forEach(b=>{const n=N.get(b.dataset.k);b.classList.toggle('on',!!n);b.innerHTML=nm(b.dataset.k)+(n?`<b>${n}</b>`:'')});
+}
+function draw(){
+  document.documentElement.lang=L;$$('[data-t]').forEach(e=>e.innerHTML=L=='es'?ES[e.dataset.t]:EN[e.dataset.t]);
+  $$('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==L));
+  $('[data-menu]').innerHTML=M.map(m=>`<div class="sec"><h3>${m[0][+(L=='es')]}</h3><div class="items">${m[1].map(k=>`<button type="button" data-k="${k}"></button>`).join('')}</div></div>`).join('');
+  const H={};for(let i=0;i<7;i++)H[i]=[[4,14]];const s=state(H),w=ct().getDay();
+  $('[data-live]').textContent=L=='es'?(s.open?'Abierto hoy hasta las 2 PM':'Cerrado ahora. Abrimos a las 4 AM'):s.text;
+  $('[data-hrs]').innerHTML=[1,2,3,4,5,6,0].map(i=>`<li class="${i==w?'now':''}"><span>${D[L][i]}</span><span>4 AM ${L=='es'?'a':'to'} 2 PM</span></li>`).join('');
+  pad();
+}
+$('.lang').onclick=e=>{const b=e.target.closest('button');if(b){L=b.dataset.l;draw()}};
+$('[data-menu]').onclick=e=>{const b=e.target.closest('button');if(b){N.set(b.dataset.k,(N.get(b.dataset.k)||0)+1);pad()}};
+$('[data-pad]').onclick=e=>{const b=e.target.closest('button');if(b){const k=b.dataset.x,n=N.get(k)-1;n?N.set(k,n):N.delete(k);pad()}};
+draw();show(1);
+</script>
+</body>
+</html>
