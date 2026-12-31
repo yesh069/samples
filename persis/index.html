@@ -9,6 +9,7 @@
 <meta name="description" content="A design sample by CYR Technologies. This is not the restaurant's official website.">
 <meta property="og:title" content="Design sample for Persis Indian Grill, by CYR Technologies">
 <meta property="og:description" content="A website design sample. Not the restaurant's official website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232b0d14'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23f2cd66'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#2b0d14">
 <style>
 @font-face{font-family:Hind;font-weight:400;font-display:swap;src:url(fonts/hind-latin-400-normal.woff2) format('woff2')}
@@ -18,7 +19,7 @@
 @font-face{font-family:'Rozha One';font-weight:400;font-display:swap;src:url(fonts/rozha-one-latin-400-normal.woff2) format('woff2')}
 :root{--haldi:#f2cd66;--haldi-deep:#e9b93a;--ink:#2b0d14;--soft:#6a4a4f;--red:#b8201c;--red-deep:#8f1512;--mint:#9fdccb;--paper:#fff;--line:#e8dcd2;--display:"Rozha One",Georgia,serif;--body:Hind,"Segoe UI",Roboto,sans-serif}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:150px;-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--body);color-scheme:light;overflow-x:clip}
 h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
 h1{font-size:clamp(39px,5.2vw,66px)}
@@ -64,7 +65,7 @@ button,input{font:inherit;color:inherit}
 .stage{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:0 22px;align-items:center}
 .plate{position:relative;aspect-ratio:1;border-radius:50%;filter:drop-shadow(0 26px 26px #2b0d1452)}
 .plate img{position:absolute;inset:0;width:100%;height:100%}
-.picks{display:grid;gap:14px}
+.picks{position:relative;z-index:1;display:grid;gap:14px}
 .picks button{width:92px;height:92px;padding:5px;border:3px solid transparent;border-radius:50%;background:none;cursor:pointer;transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .2s}
 .picks button:hover{transform:rotate(14deg)}
 .picks button[aria-pressed=true]{border-color:var(--ink)}
@@ -91,7 +92,7 @@ section{padding-block:clamp(56px,8vw,104px)}
 .find{background:var(--haldi)}
 .tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(210px,20vw,270px);gap:14px;margin-top:36px}
 .tiles a{position:relative;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border-radius:10px;padding:20px 22px 16px;color:#fff;text-decoration:none;background:var(--ink);isolation:isolate}
-.tiles a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 35%,#1d070cd9)}
+.tiles a::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 22%,#1d070c8c 62%,#1d070ce6)}
 .tiles img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 .tiles a:hover img{transform:scale(1.07)}
 .tiles b{font:400 clamp(23px,2.1vw,29px)/1.1 var(--display)}
@@ -109,7 +110,7 @@ section{padding-block:clamp(56px,8vw,104px)}
 .bleed h2{font-size:clamp(38px,5.4vw,72px)}
 .bleed p{font-size:20px;max-width:23em}
 .samosa{background:#f2cd66}.samosa>img{object-position:right center;-webkit-mask-image:linear-gradient(90deg,transparent 34%,#000 58%);mask-image:linear-gradient(90deg,transparent 34%,#000 58%)}
-.samosa .wrap>*{max-width:min(46%,9.5em)}.samosa .wrap>p{max-width:min(42%,21em)}
+.samosa h2{max-width:min(46%,7em)}.samosa .wrap>p{max-width:min(42%,21em)}
 .crowd{color:#fff}.crowd::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#1d070cf2 18%,#1d070cb3 48%,#1d070c1a 82%)}.crowd .wrap{z-index:2}
 .crowd h2,.crowd h1{max-width:8em}
 
@@ -146,8 +147,9 @@ section{padding-block:clamp(56px,8vw,104px)}
 
 .pagehead{background:var(--haldi);padding-block:52px 40px}
 .pagehead{position:relative;overflow:clip}.pagehead h1{font-size:clamp(46px,6.4vw,84px)}.pagehead p{max-width:34em;margin-top:14px;font-size:19px}
-.trio{position:absolute;right:max(-40px,calc(50vw - 660px));bottom:-120px;display:flex}
-.trio img{width:clamp(180px,20vw,270px);height:auto;margin-left:-54px;filter:drop-shadow(0 14px 16px #2b0d1440)}
+.pagehead .wrap{position:relative;z-index:1}.trio~.wrap p,.wrap:has(~.trio) p{max-width:min(34em,56%)}
+.trio{position:absolute;right:max(-60px,calc(50vw - 690px));bottom:-120px;display:flex}
+.trio img{width:clamp(180px,17.5vw,250px);height:auto;margin-left:-64px;filter:drop-shadow(0 14px 16px #2b0d1440)}
 .trio img:nth-child(2){margin-bottom:46px;align-self:start}
 .pagehead .now{font-size:16px}
 .tools{position:sticky;top:var(--toph,112px);z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
@@ -211,7 +213,7 @@ dialog .stack{gap:14px}
  .hero h1{max-width:9.5em}
  .stage{max-width:620px;width:100%;justify-self:center}
  .tiles{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(170px,30vw,260px);gap:12px}
- .trio{display:none}
+ .trio{display:none}.trio~.wrap p,.wrap:has(~.trio) p{max-width:34em}
 }
 @media(max-width:680px){
  body{padding-bottom:72px}
@@ -229,10 +231,10 @@ dialog .stack{gap:14px}
  .tiles b,.tiles .plain b{font-size:23px}
  .bleed p,.story p{font-size:18px}
  .samosa>img{height:58%;top:auto;bottom:0;object-position:80% center;-webkit-mask-image:linear-gradient(transparent,#000 26%);mask-image:linear-gradient(transparent,#000 26%)}
- .samosa .wrap{align-content:start;min-height:590px;padding-block:44px}.samosa .wrap>*,.samosa .wrap>p{max-width:none}
+ .samosa .wrap{align-content:start;min-height:590px;padding-block:44px}.samosa h2,.samosa .wrap>p{max-width:none}
  .crowd::before{background:linear-gradient(#1d070c66,#1d070ce6 62%)}.crowd .wrap{align-content:end;min-height:560px;padding-block:44px}
  .pour,.pourtxt,.here{grid-template-columns:minmax(0,1fr)}.pour figure{height:260px}.pour figure+figure{height:340px}
- .story .wrap{padding-bottom:250px}.peek{width:330px;margin:0;top:auto;bottom:-120px;right:-50px}
+ .story .wrap{padding-bottom:215px}.peek{width:330px;margin:0;top:auto;bottom:-120px;right:-50px}
  .gh img{width:76px;height:76px}.group h2{font-size:30px}
  .duo,.visit,.faq,.steps,footer .wrap{grid-template-columns:minmax(0,1fr)}
  .items,.ideas{columns:1}
@@ -383,7 +385,7 @@ dialog .stack{gap:14px}
 <footer><div class="wrap">
  <div><a class="brand" href="#home">Persis<small>Indian Grill &amp; Bar</small></a><p style="margin-top:18px">4650 Corona Drive<br>Corpus Christi, TX 78411<br><a href="tel:+13613341001">(361) 334-1001</a></p></div>
  <nav aria-label="Footer"><a href="#menu">Menu</a><a href="#parties">Parties and catering</a><a href="#visit">Visit and hours</a></nav>
- <nav aria-label="Popular sections"><a href="#menu-biryani">Rice and biryani</a><a href="#menu-only-veg">Vegetarian dishes</a><a href="#menu-kids">Kids menu</a></nav>
+ <nav aria-label="Menu shortcuts"><a href="#menu-biryani">Rice and biryani</a><a href="#menu-only-veg">Vegetarian dishes</a><a href="#menu-kids">Kids menu</a></nav>
  <p class="fine">This is a design sample by CYR Technologies, not the restaurant's official website. <a href="#sample">About this sample</a></p>
 </div></footer>
 
