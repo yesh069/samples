@@ -605,8 +605,10 @@ function apply(){const q=box.value.trim().toLowerCase().split(/\s+/).filter(Bool
  $$('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));
  $('[data-count]').textContent=filter==='all'&&!q.length?`${shown} dishes and drinks`:`${shown} ${shown===1?'match':'matches'}`;
  $('[data-none]').hidden=shown>0}
-box.addEventListener('input',apply);
-$('[data-chips]').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){filter=b.dataset.f;apply()}});
+/* a search made far down the page starts at its first result */
+function lift(){const y=$('.wrap.menu').getBoundingClientRect().top-$('.tools').getBoundingClientRect().bottom;if(y<0)scrollBy(0,y)}
+box.addEventListener('input',()=>{apply();lift()});
+$('[data-chips]').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){filter=b.dataset.f;apply();lift()}});
 $('[data-clear]').addEventListener('click',()=>{filter='all';box.value='';apply();box.focus()});
 
 /* pages */
