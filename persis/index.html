@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design sample for Persis Indian Grill, by CYR Technologies</title>
+<meta name="claude:search" content="Design sample of a restaurant website, made by a web team to show an Indian restaurant what its site could look like. Has a searchable menu with filters, a parties page and a visit page. Bright turmeric yellow with samosa and biryani photos. Not the restaurant's official site.">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="A design sample by CYR Technologies. This is not the restaurant's official website.">
+<meta property="og:title" content="Design sample for Persis Indian Grill, by CYR Technologies">
+<meta property="og:description" content="A website design sample. Not the restaurant's official website.">
+<meta name="theme-color" content="#2b0d14">
+<style>
+@font-face{font-family:Hind;font-weight:400;font-display:swap;src:url(fonts/hind-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Hind;font-weight:500;font-display:swap;src:url(fonts/hind-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Hind;font-weight:600;font-display:swap;src:url(fonts/hind-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Hind;font-weight:700;font-display:swap;src:url(fonts/hind-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Rozha One';font-display:swap;src:url(fonts/rozha-one-latin-400-normal.woff2) format('woff2')}
+:root{--haldi:#f2cd66;--haldi-deep:#e9b93a;--ink:#2b0d14;--soft:#6a4a4f;--red:#b8201c;--red-deep:#8f1512;--mint:#9fdccb;--paper:#fff;--line:#e8dcd2;--display:"Rozha One",Georgia,serif;--body:Hind,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:150px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--body);color-scheme:light;overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+h1{font-size:clamp(39px,5.2vw,66px)}
+h2{font-size:clamp(31px,4vw,50px)}
+h3{font-size:25px;line-height:1.15}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+[hidden]{display:none!important}
+
+.sample{background:var(--ink);color:#fff;font-size:15px;line-height:1.35}
+.sample .wrap{display:flex;gap:6px 18px;justify-content:center;align-items:center;padding-block:8px;text-align:center}
+.sample a{white-space:nowrap;padding-block:4px}
+.top{position:sticky;top:0;z-index:20}
+.bar{background:var(--paper);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.brand{font-family:var(--display);font-size:25px;line-height:1;text-decoration:none;margin-right:auto;white-space:nowrap}
+.brand small{display:block;font:500 13px/1.2 var(--body);color:var(--soft);margin-top:3px}
+.links{display:flex;gap:26px}
+.links a{text-decoration:none;font-weight:500;padding:12px 0;border-bottom:3px solid transparent;white-space:nowrap}
+.links a:hover{border-color:var(--haldi-deep)}
+.links a[aria-current=page]{border-color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:8px;border:2px solid var(--red);background:var(--red);color:#fff;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;transition:background .18s,transform .12s}
+.btn:hover{background:var(--red-deep);border-color:var(--red-deep)}
+.btn:active{transform:scale(.98)}
+.btn.line{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+.btn.lite{background:#fff;border-color:#fff;color:var(--ink)}
+.btn.lite:hover{background:var(--haldi);border-color:var(--haldi)}
+.bar .btn{min-height:46px;padding:8px 20px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.hero{position:relative;background:var(--haldi);overflow:hidden}
+.hero .shot{position:absolute;inset:0 0 0 42%;background:url(img/samosa-wide.webp) right center/cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%);mask-image:linear-gradient(90deg,transparent,#000 26%)}
+.hero .wrap{position:relative;z-index:1;min-height:min(640px,calc(100vh - 120px));display:grid;align-content:center;justify-items:start;gap:22px;padding-block:56px}
+.hero h1{max-width:9.2em;width:50%}
+.hero .lead{font-size:20px;max-width:22em;width:40%}
+.now{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:999px;padding:8px 18px 7px 14px;font-weight:500;font-size:16px;line-height:1.3}
+.now i{width:11px;height:11px;border-radius:50%;background:var(--haldi);flex:none}
+.now.open i{background:var(--mint)}
+.tag{position:absolute;right:max(20px,calc(50vw - 600px));bottom:22px;background:#fff;border-radius:8px;padding:9px 16px 7px;font-size:16px;line-height:1.3}
+.tag b{font-weight:600}
+
+section{padding-block:clamp(56px,8vw,104px)}
+.dishes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:44px}
+.dish{text-decoration:none;display:block;text-align:center}
+.dish img{width:100%;max-width:340px;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 auto 22px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.dish:hover img{transform:rotate(9deg)}
+.dish p{color:var(--soft);max-width:17em;margin:8px auto 6px}
+.price{font-weight:600;font-variant-numeric:tabular-nums;font-size:19px}
+.split{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+
+.find{background:var(--haldi)}
+.find .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;margin-top:30px}
+.find .grid a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;text-decoration:none;border-top:2px solid var(--ink);padding:18px 0 16px;font-family:var(--display);font-size:26px;line-height:1.15}
+.find .grid a span{font:500 17px/1 var(--body);white-space:nowrap}
+.find .grid a:hover{color:var(--red-deep)}
+
+.duo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.duo img{width:100%;border-radius:12px;aspect-ratio:8/5;object-fit:cover}
+.duo .txt{display:grid;gap:18px;justify-items:start}
+.dark{background:var(--ink);color:#fff}
+.dark .soft{color:#e6d3cd}
+.soft{color:var(--soft)}
+.story{padding-block:clamp(56px,7vw,88px);border-top:1px solid var(--line)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 64px;align-items:start}
+.story p{font-size:20px}
+
+.visit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,6vw,88px);align-items:start}
+.hours{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.hours th,.hours td{text-align:left;padding:11px 0 9px;border-bottom:1px solid var(--line);font-weight:400;vertical-align:top}
+.hours td{text-align:right}
+.hours tr.today th,.hours tr.today td{font-weight:600}
+.hours tr.today th::after{content:" (today)";font-weight:400;color:var(--soft)}
+.big{font-family:var(--display);font-size:clamp(27px,3vw,36px);line-height:1.15}
+.stack{display:grid;gap:18px;justify-items:start}
+.faq{border-top:1px solid var(--line);margin-top:56px;padding-top:44px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px clamp(32px,6vw,88px)}
+.faq p{margin-top:8px}
+
+.pagehead{background:var(--haldi);padding-block:52px 40px}
+.pagehead p{max-width:36em;margin-top:14px;font-size:19px}.pagehead .now{font-size:16px}
+.tools{position:sticky;top:var(--toph,112px);z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.tools .wrap{display:flex;gap:12px 20px;align-items:center;padding-block:12px}
+.search{flex:0 1 330px}
+.search input{width:100%;height:48px;border:2px solid var(--ink);border-radius:8px;padding:2px 14px 0;background:#fff;font-size:17px}
+.search input::placeholder{color:#7a5c60}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:4px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;min-height:44px;padding:8px 16px 6px;border:1px solid #bba59f;border-radius:999px;background:#fff;cursor:pointer;font-weight:500;line-height:1.2}
+.chips button:hover{border-color:var(--ink)}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.menu{display:grid;grid-template-columns:210px minmax(0,1fr);gap:56px;padding-block:36px 80px}
+.cats{position:sticky;top:calc(var(--toph,112px) + 92px);align-self:start;max-height:calc(100vh - 230px);overflow-y:auto;display:grid;font-size:16px;scrollbar-width:thin}
+.cats a{text-decoration:none;padding:7px 0 6px 14px;border-left:3px solid var(--line);line-height:1.3}
+.cats a:hover{border-color:var(--haldi-deep)}
+.cats a.on{border-color:var(--red);font-weight:600}
+.group{margin-bottom:46px;scroll-margin-top:calc(var(--toph,112px) + 92px)}
+.group h2{font-size:34px;margin-bottom:10px}
+.items{columns:2;column-gap:52px;list-style:none;margin:0;padding:0}
+.items li{break-inside:avoid;padding:13px 0 11px;border-bottom:1px solid var(--line)}
+.items .n{display:flex;justify-content:space-between;gap:16px;align-items:baseline;font-weight:600;font-size:18px;line-height:1.3}
+.items .n span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
+.items p{color:var(--soft);font-size:16px;line-height:1.42;margin-top:3px}
+.veg{display:inline-block;width:14px;height:14px;border:2px solid #1f7a3a;margin-left:8px;position:relative;top:1px;border-radius:2px}
+.veg::after{content:"";position:absolute;inset:2px;border-radius:50%;background:#1f7a3a}
+.count{margin-bottom:22px;color:var(--soft)}
+.none{padding:40px 0;display:grid;gap:16px;justify-items:start}
+
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin:36px 0 0;padding:0;list-style:none}
+.steps li{border-top:3px solid var(--red);padding-top:18px}
+.steps p{margin-top:8px;color:var(--soft)}
+.ideas{columns:2;column-gap:52px;list-style:none;padding:0;margin:26px 0 0}
+.ideas li{display:flex;justify-content:space-between;gap:16px;break-inside:avoid;padding:12px 0 10px;border-bottom:1px solid var(--line);font-weight:500}
+.prose{max-width:44em;display:grid;gap:34px}
+.prose ul{margin:10px 0 0;padding-left:20px}.prose li{margin-bottom:7px}
+
+footer{background:var(--ink);color:#fff;padding-block:56px 40px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+footer nav{display:grid;gap:4px;align-content:start}
+footer nav a{padding-block:6px}
+footer .brand small{color:#e6d3cd}
+.fine{grid-column:1/-1;border-top:1px solid #5b373e;padding-top:22px;color:#e6d3cd;font-size:15px}
+
+.dock{display:none}
+dialog{border:0;border-radius:12px;padding:30px;width:min(460px,calc(100% - 32px));color:var(--ink)}
+dialog::backdrop{background:#2b0d14b3}
+dialog .stack{gap:14px}
+
+@media(max-width:900px){
+ .menu{grid-template-columns:minmax(0,1fr);gap:0;padding-top:24px}
+ .cats{position:static;max-height:none;display:flex;overflow-x:auto;gap:8px;margin:0 -20px 22px;padding:0 20px 6px;scrollbar-width:none}
+ .cats a{flex:none;border:0;background:#f8efe3;border-radius:8px;padding:11px 14px 9px}
+ .cats a.on{background:var(--haldi)}
+ .tools .wrap{flex-direction:column;align-items:stretch;padding-block:10px 6px;gap:6px}
+ .search{flex:none}
+ .group{scroll-margin-top:calc(var(--toph,112px) + 130px)}
+ .find .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+ body{padding-bottom:72px}
+ .sample{font-size:14px}.sample .wrap{display:block;padding-block:5px}.sample a{padding:0}
+ .now{font-size:14.5px}.pagehead .now{font-size:14.5px}
+ .search input{height:44px}.pagehead{padding-block:36px 28px}
+ .hero .shot{position:relative;inset:auto;height:min(92vw,400px);background:url(img/samosa-tall.webp) center 40%/cover;-webkit-mask-image:linear-gradient(transparent,#000 24%);mask-image:linear-gradient(transparent,#000 24%);margin-top:-46px}
+ .hero{display:flex;flex-direction:column}
+ .hero .wrap{min-height:0;padding-block:30px 26px;gap:16px;z-index:1}
+ .hero h1,.hero .lead{width:auto}.hero .lead{font-size:18px}
+ .hero .btn{flex:1 1 130px;padding-inline:14px}.hero .row{width:100%}
+ .tag{right:20px;bottom:18px}
+ .dishes{grid-template-columns:minmax(0,1fr);gap:34px;margin-top:30px}
+ .dish{display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 18px;text-align:left;align-items:center}
+ .dish img{margin:0;grid-row:1/4;width:118px}
+ .dish h3{font-size:22px;align-self:end}.dish p{margin:0;font-size:16px;line-height:1.4}.dish .price{align-self:start}
+ .find .grid{grid-template-columns:minmax(0,1fr)}
+ .duo,.story .wrap,.visit,.faq,.steps,footer .wrap{grid-template-columns:minmax(0,1fr)}
+ .items,.ideas{columns:1}
+ .bar .btn,.links span{display:none}
+ .bar .wrap{height:60px;gap:18px}.links{gap:18px}.links a{padding:14px 0 10px}
+ .brand{font-size:23px}.brand small{font-size:13px}
+ .now{font-size:15px;padding:7px 14px 6px 12px}
+ .dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+ .story p{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+ <div class="sample"><div class="wrap"><span>Design sample by CYR Technologies, not the restaurant's official website.</span> <a href="#sample">About this sample</a></div></div>
+ <div class="bar"><div class="wrap">
+  <a class="brand" href="#home">Persis<small>Indian Grill &amp; Bar</small></a>
+  <nav class="links" aria-label="Main"><a href="#menu">Menu</a><a href="#parties">Parties<span> and catering</span></a><a href="#visit">Visit</a></nav>
+  <button class="btn" type="button" data-order>Order online</button>
+ </div></div>
+</header>
+
+<main id="main">
+<div data-view="home">
+ <div class="hero">
+  <div class="wrap">
+   <p class="now" data-now><i></i><span>Online ordering hours are on the visit page</span></p>
+   <h1>Biryani, tandoor and a full bar on Corona Drive</h1>
+   <p class="lead">Curries from Andhra and Chettinad, naan from the clay oven, and more than 60 dishes without meat, fish or egg.</p>
+   <div class="row"><button class="btn" type="button" data-order>Order online</button><a class="btn line" href="#menu">See the menu</a></div>
+  </div>
+  <div class="shot" role="img" aria-label="A hand holding two golden samosas against a yellow wall"></div>
+  <p class="tag"><b>Samosa</b>, 2 pieces, $5.99</p>
+ </div>
+
+ <section><div class="wrap">
+  <div class="split"><h2>New here? Start with these</h2><a href="#menu">See the full menu</a></div>
+  <div class="dishes">
+   <a class="dish" href="#menu-biryani"><img src="img/biryani.webp" width="812" height="812" alt="Chicken biryani with tomato, cucumber and red onion on a dark plate" loading="lazy"><h3>Chicken Dum Biryani</h3><p>Bone-in chicken, slow cooked in spiced basmati rice.</p><span class="price">$17.99</span></a>
+   <a class="dish" href="#menu-chicken"><img src="img/tikka-masala.webp" width="683" height="683" alt="A steaming bowl of chicken tikka masala topped with cilantro" loading="lazy"><h3>Chicken Tikka Masala</h3><p>Char-grilled chicken in a slow-simmered creamy sauce.</p><span class="price">$16.99</span></a>
+   <a class="dish" href="#menu-tandoor"><img src="img/tandoori-plate.webp" width="594" height="594" alt="Charred red roast chicken with salad and lime on a black plate" loading="lazy"><h3>Tandoori Chicken</h3><p>On the bone, marinated in yogurt, cooked in the clay oven.</p><span class="price">$15.99</span></a>
+  </div>
+ </div></section>
+
+ <section class="find"><div class="wrap">
+  <h2>What are you in the mood for?</h2>
+  <div class="grid" data-find></div>
+ </div></section>
+
+ <section class="dark"><div class="wrap duo">
+  <img src="img/table.webp" width="1091" height="683" alt="A shared table with curry, rice, onion salad and flatbread" loading="lazy">
+  <div class="txt"><h2>Feeding a crowd?</h2><p class="soft">Persis caters, and hosts birthdays, dinners and celebrations with bar service. Biryani, tandoor platters and vegetarian curries all share well.</p><a class="btn lite" href="#parties">Plan a party</a></div>
+ </div></section>
+
+ <section class="story"><div class="wrap">
+  <h2>Two school friends from Gujarat</h2>
+  <p>Andy Patel and Vish Patel went to school together in Gujarat, India. Years later they met again and opened Persis in Corpus Christi, as The Bend magazine told its readers in May 2023.</p>
+ </div></section>
+</div>
+
+<div data-view="menu" hidden>
+ <div class="pagehead"><div class="wrap"><h1>Menu</h1><p>Every dish on one page. Search for a name or an ingredient, or pick a filter. A green mark means there is no meat, fish or egg in the dish's description.</p></div></div>
+ <div class="tools"><div class="wrap">
+  <div class="search"><input id="menu-search" type="search" placeholder="Search dishes, like naan or cashew" aria-label="Search the menu" autocomplete="off"></div>
+  <div class="chips" role="group" aria-label="Filter the menu" data-chips></div>
+ </div></div>
+ <div class="wrap menu">
+  <nav class="cats" aria-label="Menu sections" data-cats></nav>
+  <div><p class="count" role="status" data-count></p><div data-groups></div>
+   <div class="none" data-none hidden><p class="big">No dish matches that search.</p><button class="btn line" type="button" data-clear>Show the whole menu</button></div>
+   <p class="soft">Prices are from the restaurant's online ordering page on December 31, 2026. Tell the kitchen about any allergy before you order.</p>
+  </div>
+ </div>
+</div>
+
+<div data-view="parties" hidden>
+ <div class="pagehead"><div class="wrap duo"><div class="txt"><h1>Parties and catering</h1><p style="margin:0">Birthdays, celebrations and big family dinners, in the restaurant or catered for you.</p><a class="btn" href="tel:+13613341001">Call (361) 334-1001</a></div>
+  <img src="img/tandoori-wide.webp" width="925" height="683" alt="Charred roast chicken with salad and a red dip on a dark wooden table"></div></div>
+ <section><div class="wrap">
+  <h2>One phone call sets it up</h2>
+  <ol class="steps">
+   <li><h3>Your date and head count</h3><p>Have the day, the time and a rough number of guests ready.</p></li>
+   <li><h3>Your dishes</h3><p>Say how many guests are vegetarian, and whether to go mild or hot.</p></li>
+   <li><h3>Where you'll eat</h3><p>In the restaurant with bar service, or food made for you to serve elsewhere.</p></li>
+  </ol>
+ </div></section>
+ <section class="find"><div class="wrap">
+  <h2>Dishes that share well</h2>
+  <ul class="ideas" data-ideas></ul>
+  <p style="margin-top:22px">These are the regular menu prices. The restaurant quotes catering for each order.</p>
+ </div></section>
+</div>
+
+<div data-view="visit" hidden>
+ <div class="pagehead"><div class="wrap"><h1>Visit</h1><p class="now" data-now><i></i><span>Online ordering hours are below</span></p></div></div>
+ <section><div class="wrap">
+  <div class="visit">
+   <div class="stack">
+    <h2>Find us</h2>
+    <p class="big">4650 Corona Drive<br>Corpus Christi, TX 78411</p>
+    <div class="row"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Persis+Indian+Grill+%26+Bar%2C+4650+Corona+Dr%2C+Corpus+Christi%2C+TX+78411" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="tel:+13613341001">Call (361) 334-1001</a></div>
+    <h3 style="margin-top:22px">Booking a table</h3>
+    <p style="margin-top:-8px">Call to book. On the finished site, the restaurant's own booking form goes here.</p>
+   </div>
+   <div>
+    <h2 style="margin-bottom:16px">Online ordering hours</h2>
+    <table class="hours"><tbody data-hours></tbody></table>
+    <p class="soft" style="margin-top:14px">From the restaurant's ordering page on December 31, 2026. Dining room and holiday hours can differ, so call before a special trip.</p>
+   </div>
+  </div>
+  <div class="faq">
+   <div><h3>Is there a bar?</h3><p>Yes. The bar serves beer, wine and cocktails.</p></div>
+   <div><h3>Can I get delivery?</h3><p>Yes. Order online or by phone.</p></div>
+   <div><h3>Is it good for vegetarians?</h3><p>Yes. Paneer, daal, vegetable curries and chaats each have their own section. <a href="#menu-only-veg">See the vegetarian dishes</a>.</p></div>
+   <div><h3>Is there a kids menu?</h3><p>Yes, from $5.99, with mild butter chicken and chicken fingers. <a href="#menu-kids">See the kids menu</a>.</p></div>
+  </div>
+ </div></section>
+</div>
+
+<div data-view="sample" hidden>
+ <div class="pagehead"><div class="wrap"><h1>About this sample</h1><p>CYR Technologies, a web and software team in Hyderabad, India, made this to show Persis Indian Grill &amp; Bar what a new website could look like. The restaurant did not order it and has not approved it.</p></div></div>
+ <section><div class="wrap prose">
+  <div><h2>What is real</h2><ul><li>Dish names and prices match the restaurant's online ordering page on December 31, 2026. Three dishes were sold out there that day, so their prices come from the restaurant's website: Chicken Seekh Kabab, Tandoori Whole Pomfret and Falooda.</li><li>The address, phone number, bar and delivery answers come from the restaurant's website.</li><li>We shortened the dish descriptions and fixed their spelling.</li></ul></div>
+  <div><h2>What is a stand-in</h2><ul><li>The food photos are free stock photos, not the restaurant's dishes. Its own photos would replace them.</li><li>The name is set in plain type. The restaurant's logo is not used here.</li></ul></div>
+  <div><h2>What the restaurant would confirm</h2><ul><li>Opening hours for the dining room. The hours here are for online ordering.</li><li>Catering, private parties and how it takes bookings.</li><li>The story of how it opened.</li></ul></div>
+  <div><h2>Nothing is collected</h2><p>This sample has no forms. It takes no orders, bookings or payments.</p></div>
+  <div><h2>Photo credits</h2><p>From Unsplash: Sanju M Gurung (samosas), Nosh Caterers (biryani), Perspective Studio (tikka masala), Allan Lainez (roast chicken), Zoshua Colah (shared table).</p></div>
+  <div><h2>Talk to CYR Technologies</h2><p>Yeshwanth, <a href="tel:+918498984066">+91 84989 84066</a>, or <a href="https://cyrtechnologies.com" target="_blank" rel="noopener">cyrtechnologies.com</a>.</p></div>
+ </div></section>
+</div>
+</main>
+
+<footer><div class="wrap">
+ <div><a class="brand" href="#home">Persis<small>Indian Grill &amp; Bar</small></a><p style="margin-top:18px">4650 Corona Drive<br>Corpus Christi, TX 78411<br><a href="tel:+13613341001">(361) 334-1001</a></p></div>
+ <nav aria-label="Footer"><a href="#menu">Menu</a><a href="#parties">Parties and catering</a><a href="#visit">Visit and hours</a></nav>
+ <nav aria-label="Popular sections"><a href="#menu-biryani">Rice and biryani</a><a href="#menu-only-veg">Vegetarian dishes</a><a href="#menu-kids">Kids menu</a></nav>
+ <p class="fine">This is a design sample by CYR Technologies, not the restaurant's official website. <a href="#sample">About this sample</a></p>
+</div></footer>
+
+<div class="dock"><a class="btn line" href="tel:+13613341001">Call</a><button class="btn" type="button" data-order>Order online</button></div>
+
+<dialog id="order" aria-labelledby="order-title"><div class="stack">
+ <h2 id="order-title" style="font-size:30px">This is a design sample</h2>
+ <p>On the finished site, this button opens the restaurant's own ordering page on Clover. The sample takes no orders.</p>
+ <div class="row"><button class="btn" type="button" data-close>Back to the sample</button></div>
+ <p><a href="https://www.clover.com/online-ordering/persiss-indian-grill-corpus-christi" target="_blank" rel="noopener">Open the real ordering page</a></p>
+</div></dialog>
+
+<script>
+{
+const MENU=[
+{id:"soups",t:"Soups",items:[
+ {n:"Cream of Tomato Soup",p:5.99,d:"Ripe red tomatoes braised with butter and garlic, finished with cream and croutons.",k:"v"},
+ {n:"Chicken Lentil Soup",p:6.99,d:"Lentils with turmeric, cumin and shredded chicken.",k:"c"}]},
+{id:"veg-appetizers",t:"Vegetarian appetizers",items:[
+ {n:"Samosa (2 pcs)",p:5.99,d:"Crisp pastry filled with potatoes, peas, spices and herbs, with tamarind and mint chutney.",k:"v"},
+ {n:"Papad, fried or roasted (2 pcs)",p:2.99,d:"White lentil crisps with mint and tamarind chutney.",k:"v"},
+ {n:"Masala Papad (2 pcs)",p:5.99,d:"Papad topped with a tangy mix of onions, tomatoes, lemon juice, cilantro and herbs.",k:"v"},
+ {n:"Mix Veg Pakoda",p:9.99,d:"Crisp mixed vegetable fritters with mint and tamarind chutney.",k:"v"},
+ {n:"Crispy Spring Roll",p:7.99,d:"Golden fried vegetable rolls with sweet chili sauce.",k:"v"},
+ {n:"Cut Mirchi",p:7.99,d:"Banana peppers in spiced gram flour, deep fried, with tamarind and mint chutney.",k:"v"},
+ {n:"Mushroom Pepper Fry",p:14.99,d:"Battered mushrooms sautéed with onions, black pepper and curry leaves.",k:"v"},
+ {n:"Cauliflower Manchurian",p:14.99,d:"Batter-fried florets tossed with celery, ginger and soy sauce.",k:"v"},
+ {n:"Baby Corn Manchurian",p:12.99,d:"Crisp battered baby corn sautéed with spices and dark soy sauce.",k:"v"},
+ {n:"Paneer Chilli",p:14.99,d:"Fried paneer sautéed with onions, bell peppers, hot chilies and soy sauce.",k:"v"}]},
+{id:"appetizers",t:"Meat and fish appetizers",items:[
+ {n:"Chicken 65",p:15.99,d:"Crisp battered chicken with garlic, red chilies and curry leaves.",k:"c"},
+ {n:"Chicken Manchurian",p:15.99,d:"Golden fried chicken in a hot and sweet sauce with celery and scallions.",k:"c"},
+ {n:"Chicken Pepper Fry",p:16.99,d:"Boneless chicken with a southern blend of spices and curry leaves.",k:"c"},
+ {n:"Chicken Lollipop",p:16.99,d:"Deep-fried chicken drums with the chef's secret spice.",k:"c"},
+ {n:"Goat Sukka",p:21.99,d:"Bone-in goat with caramelized onion, black pepper and curry leaves.",k:"l"},
+ {n:"Fish Amritsari",p:15.99,d:"Fish fingers marinated with chili, turmeric and cilantro, fried crisp.",k:"s"},
+ {n:"Lamb Bhuna",p:19.99,d:"Chunks of lamb cooked down with aromatic spices.",k:"l"}]},
+{id:"chaats",t:"Chaats",items:[
+ {n:"Bombay Bhel",p:7.99,d:"Mumbai street snack of puffed rice, puri, potatoes, onions and chutneys.",k:"v"},
+ {n:"Papdi Chaat",p:7.99,d:"Crisp wafers with potatoes, onions, tomatoes and chutney.",k:"v"},
+ {n:"Samosa Chaat",p:7.99,d:"Samosa topped with spicy chickpeas and a sweet and tangy sauce.",k:"v"},
+ {n:"Pani Puri",p:8.99,d:"Crisp hollow puris stuffed with seasoned potato, served with spiced water.",k:"v"},
+ {n:"Dahi Puri",p:8.99,d:"Crisp hollow puris with seasoned potato and sweet, tangy yogurt.",k:"v"}]},
+{id:"tandoor-veg",t:"Tandoor, vegetarian",items:[
+ {n:"Paneer Tikka",p:16.99,d:"Char-grilled paneer in tandoori spices with grilled onion and bell pepper.",k:"v"},
+ {n:"Tandoori Broccoli",p:13.99,d:"Florets in a creamy spiced marinade, slow baked in the tandoor.",k:"v"},
+ {n:"Achari Paneer Tikka",p:17.99,d:"Paneer marinated overnight in a tangy masala with onion and tomatoes.",k:"v"}]},
+{id:"tandoor",t:"Tandoor, meat and fish",items:[
+ {n:"Tandoori Chicken",p:15.99,d:"Chicken on the bone in yogurt and spices, cooked in the clay oven.",k:"c"},
+ {n:"Chicken Tikka Kabab",p:17.99,d:"Boneless chicken marinated overnight and char-grilled.",k:"c"},
+ {n:"Malai Chicken Tikka Kabab",p:17.99,d:"Chicken breast marinated in curd, cream and spices.",k:"c"},
+ {n:"Chicken Seekh Kabab",p:18.99,d:"Ground chicken with ginger, garlic and spices, cooked on skewers.",k:"c"},
+ {n:"Lamb Seekh Kabab",p:24.99,d:"Minced lamb with aromatic spices and herbs.",k:"l"},
+ {n:"Tandoori Shrimp",p:19.99,d:"Shrimp in coastal spices, char-grilled in the clay oven.",k:"s"},
+ {n:"Tandoori Whole Pomfret",p:24.99,d:"Whole pomfret in a classic tandoori marinade.",k:"s"},
+ {n:"Persis Royal Lamb Chops",p:24.99,d:"Lamb chops in Persis's royal spices with mint chutney.",k:"l"},
+ {n:"Tandoori Assorted Sampler",p:30.99,d:"Tandoori chicken, lamb seekh kabab, tandoori shrimp and chicken tikka kabab.",k:"cls"}]},
+{id:"veg-curries",t:"Vegetable curries",items:[
+ {n:"Okra Tawa Fry",p:13.99,d:"Fresh okra with onions, tomatoes and dry spices.",k:"v"},
+ {n:"Aloo Matar Gobi",p:13.99,d:"Stir-fried potatoes, cauliflower and green peas with house spices.",k:"v"},
+ {n:"Veg Jalfrezi",p:13.99,d:"Mixed vegetables in tomato sauce with bell peppers, onions and paneer.",k:"v"},
+ {n:"Navratna Korma",p:14.99,d:"Seasonal vegetables with paneer and cashews in a mild, creamy gravy.",k:"v"},
+ {n:"Kaju (Cashew) Curry",p:16.99,d:"Cashews in a slow-simmered yellow sauce with delicate spices.",k:"v"},
+ {n:"Mushroom Masala",p:15.99,d:"Mushrooms in the house curry sauce with whole garam masala.",k:"v"},
+ {n:"Cheese Butter Masala Special",p:17.99,d:"House yellow curry with butter, kasoori methi and Amul cheese.",k:"v"},
+ {n:"Veg Chettinadu",p:13.99,d:"South Indian curry with 24 slow-roasted spices, curry leaves and coconut cream.",k:"v"},
+ {n:"Andhra Veg Curry",p:13.99,d:"Spicy curry with fresh coconut, whole red chilies and curry leaves.",k:"v"}]},
+{id:"daal",t:"Daal",items:[
+ {n:"Tadka Daal",p:12.99,d:"Yellow lentils tempered with ghee and spices.",k:"v"},
+ {n:"Mix Veg Kootu Daal",p:13.99,d:"Vegetables and lentils with delicate spices and coconut milk.",k:"v"},
+ {n:"Daal Makhani",p:13.99,d:"Slow-cooked black lentils and kidney beans in a buttery tomato cream.",k:"v"}]},
+{id:"paneer",t:"Paneer",items:[
+ {n:"Palak Paneer",p:15.99,d:"Paneer in blended spinach and spices.",k:"v"},
+ {n:"Paneer Butter Masala",p:15.99,d:"Paneer in tomato butter sauce with double cream.",k:"v"},
+ {n:"Paneer Tikka Masala",p:15.99,d:"Char-grilled paneer, onion and bell pepper in a creamy sauce.",k:"v"},
+ {n:"Kadai Paneer",p:15.99,d:"Paneer with onions, tomatoes, ginger, garlic and fresh ground spices.",k:"v"},
+ {n:"Paneer Makhni",p:15.99,d:"Paneer slow cooked in an aromatic tomato sauce.",k:"v"},
+ {n:"Shahi Paneer",p:15.99,d:"Paneer in a yellow, nutty sauce with cumin.",k:"v"},
+ {n:"Mughlai Malai Kofta",p:15.99,d:"Vegetable and paneer croquettes in a rich cashew sauce.",k:"v"}]},
+{id:"egg",t:"Egg",items:[
+ {n:"Egg Curry",p:12.99,d:"Hard-boiled eggs simmered in brown curry.",k:"e"},
+ {n:"Egg Bhurji",p:13.99,d:"Scrambled eggs with spices, onions and tomatoes.",k:"e"}]},
+{id:"chicken",t:"Chicken curries",items:[
+ {n:"Butter Chicken Masala",p:16.99,d:"Tender chicken in tomato butter sauce with double cream.",k:"c"},
+ {n:"Chicken Tikka Masala",p:16.99,d:"Char-grilled chicken, onion and bell pepper in a slow-simmered creamy sauce.",k:"c"},
+ {n:"Mango Chicken",p:17.99,d:"Juicy chicken and spices in a mango curry.",k:"c"},
+ {n:"Chicken Do Pyaza",p:15.99,d:"Marinated chicken with spices, yogurt and kasoori methi.",k:"c"},
+ {n:"Kadai Chicken",p:15.99,d:"Chicken with onions, tomatoes, ginger, garlic and fresh ground spices.",k:"c"},
+ {n:"Chicken Rogan Josh",p:15.99,d:"Caramelized onion and tomato broth with the chef's spice mix.",k:"c"},
+ {n:"Chicken Vindaloo",p:15.99,d:"Cinnamon, clove, vinegar and garlic in a hot red chili sauce with potatoes.",k:"c"},
+ {n:"Chettinadu Chicken",p:15.99,d:"South Indian curry with 24 slow-roasted spices, curry leaves and coconut cream.",k:"c"},
+ {n:"Chicken Korma",p:15.99,d:"Mild and creamy with cashews, onion and turmeric.",k:"c"},
+ {n:"Andhra Chicken Curry",p:15.99,d:"Spicy curry with fresh coconut, whole red chilies and curry leaves.",k:"c"},
+ {n:"Palak (Spinach) Chicken",p:15.99,d:"Chicken in blended spinach and spices.",k:"c"}]},
+{id:"lamb",t:"Lamb curries",items:[
+ {n:"Lamb Boti Masala",p:19.99,d:"Lamb cubes in a thick gravy of spices and herbs.",k:"l"},
+ {n:"Lamb Tikka Masala",p:18.99,d:"Lamb, bell pepper and onion in a slow-simmered creamy sauce.",k:"l"},
+ {n:"Lamb Butter Masala",p:18.99,d:"Lamb in tomato butter sauce with double cream.",k:"l"},
+ {n:"Kadai Lamb",p:18.99,d:"Lamb with onions, tomatoes, ginger, garlic and fresh ground spices.",k:"l"},
+ {n:"Lamb Rogan Josh",p:18.99,d:"Braised lamb in caramelized onion and tomato broth.",k:"l"},
+ {n:"Lamb Vindaloo",p:18.99,d:"Cinnamon, clove, vinegar and garlic in a hot red chili sauce with potatoes.",k:"l"},
+ {n:"Chettinadu Lamb",p:18.99,d:"South Indian curry with 24 slow-roasted spices, curry leaves and coconut cream.",k:"l"},
+ {n:"Lamb Korma",p:18.99,d:"Mild and creamy with cashews, onion and turmeric.",k:"l"},
+ {n:"Andhra Lamb Curry",p:18.99,d:"Fresh coconut, whole red chilies and curry leaves.",k:"l"},
+ {n:"Palak (Spinach) Lamb",p:18.99,d:"Lamb in blended spinach and spices.",k:"l"}]},
+{id:"goat",t:"Goat curries",items:[
+ {n:"Handi Goat",p:21.99,d:"Bone-in goat in a caramelized onion curry with the chef's spices.",k:"l"},
+ {n:"Kadai Goat",p:20.99,d:"Goat with onions, tomatoes, ginger, garlic and fresh ground spices.",k:"l"},
+ {n:"Goat Rogan Josh",p:19.99,d:"Caramelized onion and tomato broth with the chef's spice mix.",k:"l"},
+ {n:"Vindaloo Goat",p:19.99,d:"Cinnamon, clove, vinegar and garlic in a hot red chili sauce with potatoes.",k:"l"},
+ {n:"Goat Chettinadu",p:19.99,d:"South Indian curry with 24 slow-roasted spices, curry leaves and coconut cream.",k:"l"},
+ {n:"Goat Korma",p:19.99,d:"Mild and creamy with cashews, onion and turmeric.",k:"l"},
+ {n:"Andhra Goat",p:19.99,d:"Spicy curry with fresh coconut, whole red chilies and curry leaves.",k:"l"}]},
+{id:"shrimp",t:"Shrimp",items:[
+ {n:"Shrimp Tikka Masala",p:18.99,d:"Char-grilled shrimp, onion and bell pepper in a creamy sauce.",k:"s"},
+ {n:"Shrimp Butter Masala",p:18.99,d:"Shrimp in tomato butter sauce with double cream.",k:"s"},
+ {n:"Shrimp Rogan Josh",p:17.99,d:"Sautéed shrimp in tomato broth with caramelized onion.",k:"s"},
+ {n:"Shrimp Vindaloo",p:17.99,d:"Cinnamon, clove, vinegar and garlic in a hot red chili sauce with potatoes.",k:"s"},
+ {n:"Shrimp Andhra Curry",p:17.99,d:"Spicy curry with fresh coconut, whole red chilies and curry leaves.",k:"s"}]},
+{id:"fish",t:"Fish",items:[
+ {n:"Salmon Tikka Masala",p:22.99,d:"Char-grilled salmon with onion and bell pepper in a creamy curry.",k:"s"},
+ {n:"Goan Fish Curry",p:17.99,d:"Tangy sauce with ginger, garlic, coconut milk and curry leaves.",k:"s"},
+ {n:"Fish Butter Masala",p:17.99,d:"Fish fillet in tomato butter sauce with double cream.",k:"s"},
+ {n:"Fish Rogan Josh",p:16.99,d:"Caramelized onion and tomato broth with the chef's spice mix.",k:"s"},
+ {n:"Vindaloo Fish",p:16.99,d:"Cinnamon, clove, vinegar and garlic in a hot red chili sauce with potatoes.",k:"s"},
+ {n:"Andhra Fish Curry",p:16.99,d:"Spicy curry with fresh coconut, whole red chilies and curry leaves.",k:"s"}]},
+{id:"biryani",t:"Rice and biryani",items:[
+ {n:"Chicken Dum Biryani",p:17.99,d:"Slow-cooked bone-in chicken in flavored basmati rice.",k:"c"},
+ {n:"Persis Special Chicken Biryani",p:18.99,d:"Basmati rice with boneless chicken and Persis's own blend of flavors.",k:"c"},
+ {n:"Goat Biryani",p:21.99,d:"Marinated baby goat layered with basmati rice.",k:"l"},
+ {n:"Lamb Biryani",p:20.99,d:"Lamb in the chef's special sauce, layered with long grain rice.",k:"l"},
+ {n:"Shrimp Biryani",p:18.99,d:"Aromatic basmati rice layered with prawns, spices and herbs.",k:"s"},
+ {n:"Eggs Biryani",p:15.99,d:"Basmati rice layered with spiced hard-boiled eggs and ghee.",k:"e"},
+ {n:"Vegetable Dum Biryani",p:15.99,d:"Flavored rice layered with spices and vegetables.",k:"v"},
+ {n:"Jeera Rice",p:5.99,d:"Basmati rice with cumin seeds, ghee and cilantro.",k:"v"},
+ {n:"White Rice",p:3.99,d:"Steamed long grain basmati rice.",k:"v"}]},
+{id:"breads",t:"Breads from the tandoor",items:[
+ {n:"Garlic Naan",p:4.99,d:"Topped with chopped garlic, cilantro and butter.",k:"v"},
+ {n:"Butter Naan",p:3.99,d:"Plain flatbread spread with butter.",k:"v"},
+ {n:"Plain Naan",p:2.99,d:"Flatbread baked in the clay oven.",k:"v"},
+ {n:"Bullet Naan",p:4.99,d:"Topped with chopped green chilies and butter.",k:"v"},
+ {n:"Mixed Herbs Naan",p:4.99,d:"Topped with mixed herbs and butter.",k:"v"},
+ {n:"Cheese Naan (Kulcha)",p:5.99,d:"Stuffed with mozzarella cheese.",k:"v"},
+ {n:"Onion Naan (Kulcha)",p:5.99,d:"Stuffed with chopped onion, cilantro and spice.",k:"v"},
+ {n:"Afghani Naan",p:5.99,d:"Stuffed with dried fruits and nuts.",k:"v"},
+ {n:"Laccha Paratha",p:5.99,d:"Flaky, layered whole wheat bread with butter.",k:"v"},
+ {n:"Butter Roti",p:3.99,d:"Whole wheat flatbread with butter.",k:"v"},
+ {n:"Plain Roti",p:2.99,d:"Whole wheat flatbread.",k:"v"}]},
+{id:"sides",t:"Sides",items:[
+ {n:"Raita",p:2.99,d:"Yogurt sauce with carrots and onions.",k:"v"},
+ {n:"Mint Chutney, to go",p:2.99,d:"Mint, cilantro, yogurt and green chilies.",k:"v"},
+ {n:"Tamarind Chutney, to go",p:2.99,d:"Sweet and tangy, with tamarind, jaggery and ginger.",k:"v"}]},
+{id:"kids",t:"Kids",items:[
+ {n:"Butter Chicken, kids",p:11.99,d:"A small portion of mild tomato butter sauce with chicken and rice.",k:"c"},
+ {n:"Paneer Butter Masala, kids",p:11.99,d:"A small portion of mild tomato butter sauce with paneer and rice.",k:"v"},
+ {n:"Chicken Fingers",p:8.99,d:"Hand-breaded, mildly seasoned chicken strips.",k:"c"},
+ {n:"French Fries",p:5.99,d:"Crunchy potato fries.",k:"v"}]},
+{id:"desserts",t:"Desserts",items:[
+ {n:"Gulab Jamun",p:5.99,d:"Fried milk dumplings in rose-scented sugar syrup.",k:"v"},
+ {n:"Rasmalai",p:6.99,d:"Milk patty in sweetened milk with saffron, pistachio and cardamom.",k:"v"},
+ {n:"Rice Kheer",p:5.99,d:"Basmati rice pudding with nuts and saffron.",k:"v"},
+ {n:"Carrot Halwa",p:5.99,d:"Shredded carrot cooked in sweetened milk and ghee with dried fruits.",k:"v"},
+ {n:"Falooda",p:8.99,d:"Rose milk with vermicelli and basil seeds, topped with ice cream and dried fruit.",k:"v"}]},
+{id:"drinks",t:"Drinks",items:[
+ {n:"Mango Lassi",p:5.99,d:"Yogurt smoothie with sweet mangoes.",k:""},
+ {n:"Sweet Lassi",p:4.99,d:"Sweet yogurt smoothie.",k:""},
+ {n:"Salt Lassi",p:4.99,d:"Savory yogurt smoothie with lemon, cilantro and ginger.",k:""},
+ {n:"Masala Chai",p:2.99,d:"Hot milk brewed with tea leaves and spices.",k:""},
+ {n:"Indian Coffee",p:3.99,d:"Hot milk brewed with an Indian coffee mix.",k:""},
+ {n:"Sweet Tea",p:2.99,d:"",k:""},
+ {n:"Unsweet Tea",p:2.99,d:"",k:""},
+ {n:"Coke, Diet Coke, Sprite or Dr Pepper",p:2.99,d:"",k:""}]}];
+const FILTERS=[['all','Everything'],['v','Vegetarian'],['c','Chicken'],['l','Lamb and goat'],['s','Seafood'],['ten','Under $10']];
+const HOURS=[[[11,14],[17,20.5]],[],[[11,14],[17,21.5]],[[11,14],[17,21.5]],[[11,14],[17,21.5]],[[11,14],[17,21.5]],[[11,14],[17,21.5]]];
+const DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const TITLES={home:'Home',menu:'Menu',parties:'Parties and catering',visit:'Visit',sample:'About this sample'};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const money=n=>'$'+n.toFixed(2);
+const clock=h=>{const m=Math.round(h%1*60),t=Math.floor(h);return((t+11)%12+1)+(m?':'+String(m).padStart(2,'0'):'')+(t<12?' AM':' PM')};
+const all=MENU.flatMap(g=>g.items.map(i=>({...i,g})));
+const passes=(i,f)=>f==='all'||(f==='ten'?i.p<10:i.k.includes(f));
+
+/* static lists */
+$('[data-chips]').innerHTML=FILTERS.map(([k,t])=>`<button type="button" data-f="${k}" aria-pressed="${k==='all'}">${t}</button>`).join('');
+$('[data-cats]').innerHTML=MENU.map(g=>`<a href="#menu-${g.id}" data-cat="${g.id}">${g.t}</a>`).join('');
+$('[data-groups]').innerHTML=MENU.map(g=>`<div class="group" id="g-${g.id}"><h2>${g.t}</h2><ul class="items">${g.items.map(i=>`<li><div class="n"><span>${i.n}${i.k==='v'?'<i class="veg" role="img" aria-label="Vegetarian"></i>':''}</span><span>${money(i.p)}</span></div>${i.d?`<p>${i.d}</p>`:''}</li>`).join('')}</ul></div>`).join('');
+$('[data-find]').innerHTML=[['Vegetarian','only-veg',all.filter(i=>i.k==='v').length],['From the tandoor','tandoor',MENU.filter(g=>/^tandoor/.test(g.id)).flatMap(g=>g.items).length],['Lamb and goat','only-lamb',all.filter(i=>i.k.includes('l')).length],['Seafood','only-seafood',all.filter(i=>i.k.includes('s')).length],['Rice and biryani','biryani',MENU.find(g=>g.id==='biryani').items.length],['Naan and roti','breads',MENU.find(g=>g.id==='breads').items.length]].map(([t,h,n])=>`<a href="#menu-${h}">${t}<span>${n} dishes</span></a>`).join('');
+$('[data-ideas]').innerHTML=['Tandoori Assorted Sampler','Persis Special Chicken Biryani','Butter Chicken Masala','Vegetable Dum Biryani','Daal Makhani','Samosa (2 pcs)','Garlic Naan','Gulab Jamun'].map(n=>{const i=all.find(x=>x.n===n);return`<li><span>${i.n}</span><span>${money(i.p)}</span></li>`}).join('');
+
+/* ordering hours, always in Corpus Christi time */
+function local(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'long',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));return{d:DAYS.indexOf(p.weekday),h:+p.hour+ +p.minute/60}}
+function status({d,h}){for(const[a,b]of HOURS[d]){if(h>=a&&h<b)return{open:true,t:`Online orders usually run until ${clock(b)}`};if(h<a)return{t:`Online orders usually open at ${clock(a)} today`}}
+ for(let n=1;n<8;n++){const x=(d+n)%7;if(HOURS[x].length)return{t:`Online orders usually open ${n===1?'tomorrow':DAYS[x]} at ${clock(HOURS[x][0][0])}`}}}
+function tick(){const now=local(),s=status(now);$$('[data-now]').forEach(e=>{e.classList.toggle('open',!!s.open);e.querySelector('span').textContent=s.t});
+ $('[data-hours]').innerHTML=[1,2,3,4,5,6,0].map(d=>`<tr${d===now.d?' class="today"':''}><th scope="row">${DAYS[d]}</th><td>${HOURS[d].map(([a,b])=>clock(a)+' to '+clock(b)).join('<br>')||'Closed'}</td></tr>`).join('')}
+tick();setInterval(tick,60000);
+
+/* menu search and filters */
+let filter='all';
+const box=$('#menu-search');
+function apply(){const q=box.value.trim().toLowerCase().split(/\s+/).filter(Boolean);let shown=0;
+ MENU.forEach(g=>{const el=$('#g-'+g.id);let n=0;[...el.querySelectorAll('li')].forEach((li,k)=>{const i=g.items[k],hay=(i.n+' '+i.d+' '+g.t).toLowerCase(),ok=passes(i,filter)&&q.every(w=>hay.includes(w));li.hidden=!ok;n+=ok});
+  el.hidden=!n;$(`[data-cat="${g.id}"]`).hidden=!n;shown+=n});
+ $$('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));
+ $('[data-count]').textContent=filter==='all'&&!q.length?`${shown} dishes and drinks`:`${shown} ${shown===1?'match':'matches'}`;
+ $('[data-none]').hidden=shown>0}
+box.addEventListener('input',apply);
+$('[data-chips]').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(b){filter=b.dataset.f;apply()}});
+$('[data-clear]').addEventListener('click',()=>{filter='all';box.value='';apply();box.focus()});
+
+/* pages */
+const ONLY={'only-veg':'v','only-lamb':'l','only-seafood':'s'};
+const top_=$('#top');
+function measure(){document.documentElement.style.setProperty('--toph',top_.offsetHeight+'px')}
+measure();addEventListener('resize',measure);
+function route(){let h=decodeURIComponent(location.hash.slice(1))||'home',sub='';
+ if(h.startsWith('menu-')){sub=h.slice(5);h='menu'}
+ if(!TITLES[h])h='home';
+ $$('[data-view]').forEach(v=>v.hidden=v.dataset.view!==h);
+ $$('.links a').forEach(a=>a.getAttribute('href')==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ document.title=`${TITLES[h]} | Design sample for Persis Indian Grill, by CYR Technologies`;
+ if(h==='menu'){filter=ONLY[sub]||'all';box.value='';apply();const g=$('#g-'+sub);if(g){requestAnimationFrame(()=>g.scrollIntoView());return}}
+ scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+/* the same link pressed twice still scrolls */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){e.preventDefault();route()}
+ if(e.target.closest('[data-order]'))$('#order').showModal();
+ if(e.target.closest('[data-close]')||e.target.id==='order')$('#order').close()});
+
+/* mark the section in view */
+if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('[data-cat]').forEach(a=>a.classList.toggle('on',a.dataset.cat===e.target.id.slice(2)))}),{rootMargin:'-30% 0px -60%'});$$('.group').forEach(g=>io.observe(g))}
+}
+</script>
+</body>
+</html>
