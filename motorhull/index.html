@@ -72,7 +72,7 @@ footer{background:#000;color:#c8d0d8;padding-block:56px}footer .wrap{display:gri
 .dock{background:var(--bg);border-top:1px solid var(--line)}
 @media(max-width:980px){.hero .t,.war .wrap,.who .wrap,.dash,.svc section{grid-template-columns:minmax(0,1fr)}.say{min-height:300px}}
 @media(max-width:760px){.bar .wrap{height:60px;gap:18px}.bar .btn{display:none}.brand{font-size:26px}nav{gap:18px;font-size:16.5px}.hero .wrap{padding-block:30px 24px}.hero .t p{font-size:18px}.car{width:calc(100% + 60px);margin:4px -30px 0}.car span{display:none}.car [aria-pressed=true] span{display:block;font-size:18px;bottom:38px}.part{grid-template-columns:minmax(0,1fr);padding:18px 20px}
-.light,.war{padding-block:60px}.dash .g{grid-template-columns:repeat(3,minmax(0,1fr))}.dash .g button{padding:18px 6px 14px;font-size:14.5px}.dash .g svg{width:42px;height:42px}.say{padding:26px 24px 30px}.svc ul{columns:1}.two,footer .wrap{grid-template-columns:minmax(0,1fr)}}
+.light,.war{padding-block:60px}.dash .g button{padding:18px 4px 14px;font-size:14px}.dash .g svg{width:42px;height:42px}.say{padding:26px 24px 30px}.svc ul{columns:1}.two,footer .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -144,7 +144,7 @@ function state(hours,d=ct()){
 }
 
 const P=[['Wheel',19.7,63,'Alignment','If the car pulls to one side or the steering wheel sits crooked, the alignment is worth checking.','steering'],['Tire',42,20,'Tire wear','Wear on one edge often points to alignment or worn suspension, not just an old tire.','steering'],['Brake disc',57,42,'Brakes','A squeal, a grind or a shake when you slow down means the pads or discs need a look.','brakes'],['Caliper',65,10,'Brake caliper','It squeezes the pads onto the disc. If it sticks, the car can pull to one side as you brake.','brakes'],['Hub',74,38,'Hub and suspension','A hum that grows with speed, or a clunk over bumps, often starts in here.','steering']];
-let on=2;$('[data-spots]').innerHTML=P.map((p,i)=>`<button type="button" style="left:${p[1]}%;top:${p[2]}%" data-i="${i}"><span>${p[0]}</span></button>`).join('');
+let on=2;$('[data-spots]').innerHTML=P.map((p,i)=>`<button type="button" style="left:${p[1]}%;top:${p[2]}%" data-i="${i}" aria-label="${p[0]}"><span aria-hidden="true">${p[0]}</span></button>`).join('');
 const part=i=>{const p=P[i];$$('[data-spots] button').forEach((b,k)=>b.setAttribute('aria-pressed',k==i));$('[data-pn]').textContent=p[3];$('[data-pp]').textContent=p[4];const a=$('[data-pl]');a.href='#services/'+p[5];a.textContent='See the services'};
 $('[data-spots]').onclick=e=>{const b=e.target.closest('button');if(b)part(+b.dataset.i)};part(on);
 const L=[['Oil pressure','r','<path d="M6 26h22l10-8 6 2-14 16H12V26M12 26l-6-4M18 26v-5M14 21h8"/>','Stop now','The engine may not be getting oil. Pull over, switch it off and do not drive on it.','Oil change, engine diagnostics'],
