@@ -51,7 +51,7 @@ nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:700;padding:10p
 .row{display:flex;flex-wrap:wrap;gap:12px}
 .hero{background:#ece8e1;overflow:clip}
 .hero .wrap{position:relative;min-height:min(700px,calc(100vh - 104px));display:grid;align-content:center;justify-items:start;gap:22px;padding-block:50px}
-.hero img{position:absolute;right:-90px;top:50%;translate:0 -50%;width:min(860px,64%);max-width:none}
+.hero img{position:absolute;right:-90px;top:50%;translate:0 -50%;width:min(860px,64%);max-width:none;-webkit-mask:linear-gradient(90deg,#0000,#000 14%),linear-gradient(#0000,#000 8%,#000 86%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 14%),linear-gradient(#0000,#000 8%,#000 86%,#0000);mask-composite:intersect}
 .hero h1,.hero p,.hero .row{position:relative;z-index:1}.hero h1{max-width:8em}.hero p{font-size:20px;max-width:21em}
 .live{font-weight:700;display:flex;gap:10px;align-items:center;font-size:17px!important}.live::before{content:"";width:12px;height:12px;border-radius:50%;background:#2f9e54}.live.off::before{background:#c0442a}
 .guide{padding-block:84px 96px}.guide .top{display:grid;gap:14px;margin-bottom:30px}.guide .top p{max-width:42em;color:var(--soft)}
@@ -82,7 +82,7 @@ footer{background:var(--ink);color:#d8daec;padding-block:54px}footer .wrap{displ
 body[data-at=home] .dock{display:none}body[data-at=home]{padding-bottom:0}
 @media(max-width:1020px){.rolls{grid-template-columns:repeat(3,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.bar .wrap{height:58px;gap:18px}.bar .btn{display:none}nav{gap:18px;font-size:16px}.brand{font-size:21px}
-.hero .wrap{min-height:0;padding-block:30px 0;gap:16px}.hero img{position:static;translate:none;width:calc(100% + 40px);margin:-14px -20px -10px}.hero p{font-size:18px}
+.hero .wrap{min-height:0;padding-block:30px 0;gap:16px}.hero img{-webkit-mask:none;mask:none;position:static;translate:none;width:calc(100% + 40px);margin:-14px -20px -10px}.hero p{font-size:18px}
 .guide{padding-block:52px 40px}.filt{grid-template-columns:minmax(0,1fr);gap:8px}.chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:4px 20px 10px;scrollbar-width:none}.chips button{white-space:nowrap;flex:none}.filt b+.chips{margin-bottom:6px}
 .rolls{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.roll h4{margin:10px 12px 2px;font-size:17px}.roll p{margin:0 12px;font-size:14.5px}.roll i{right:6px;top:6px}.roll{border-radius:14px;padding-bottom:12px}
 .steps,.menu,.two,footer .wrap{grid-template-columns:minmax(0,1fr)}.jump{top:92px}.tray .wrap{gap:12px;min-height:76px}.tray p b{font-size:21px}.tray p{font-size:14px}.tray .btn{padding:8px 18px}.tray li button{width:48px;height:46px}}
@@ -150,7 +150,7 @@ function show(first){
   let [v,id]=(location.hash.slice(1)||'home').split('/');
   let el=$(`[data-view="${v}"]`);if(!el){v='home';el=$('[data-view="home"]')}
   $$('[data-view]').forEach(x=>x.hidden=x!==el);
-  $$('nav a').forEach(a=>{const h=(a.getAttribute('href')||'').slice(1).split('/')[0];h===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  $$('nav a').forEach(a=>{(a.getAttribute('href')||'')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
   document.title=(el.dataset.title?el.dataset.title+' | ':'')+T;
   document.body.dataset.at=v;
   if(window.onview)onview(v,id);
@@ -170,7 +170,7 @@ function state(hours,d=ct()){
 }
 
 const R=[
-['california','California','Crab, cucumber, avocado',0,'crab cucumber avocado'],['chicken','Teriyaki Chicken','Teriyaki chicken, avocado',0,'chicken avocado'],['vegetable','Vegetable','Rice inside. Avocado, cucumber, carrot, daikon, lettuce',0,'avocado cucumber'],['philadelphia','Philadelphia','Salmon, cream cheese, cucumber',0,'salmon cheese cucumber'],['alaska','Alaska','Salmon, avocado',0,'salmon avocado'],['spicytuna','Spicy Tuna','Spicy tuna, crunch flakes',0,'tuna spicy crunch'],['spicysalmon','Spicy Salmon','Spicy salmon, crunch flakes',0,'salmon spicy crunch'],['eel','Eel Cucumber','Eel, cucumber',0,'eel cucumber'],
+['california','California','Crab, cucumber, avocado',0,'crab cucumber avocado'],['chicken','Teriyaki Chicken','Teriyaki chicken, avocado',0,'chicken avocado'],['vegetable','Vegetable','Avocado, cucumber, carrot, daikon, lettuce',0,'avocado cucumber'],['philadelphia','Philadelphia','Salmon, cream cheese, cucumber',0,'salmon cheese cucumber'],['alaska','Alaska','Salmon, avocado',0,'salmon avocado'],['spicytuna','Spicy Tuna','Spicy tuna, crunch flakes',0,'tuna spicy crunch'],['spicysalmon','Spicy Salmon','Spicy salmon, crunch flakes',0,'salmon spicy crunch'],['eel','Eel Cucumber','Eel, cucumber',0,'eel cucumber'],
 ['rainbow','Rainbow','Crab, cucumber and avocado inside. Salmon, tuna and avocado on top',1,'crab cucumber avocado salmon tuna'],['dragon','Dragon','Shrimp tempura and cucumber inside. Eel and avocado on top, eel sauce',1,'shrimp cucumber eel avocado'],['crunchy','Crunchy','Crab, salmon and cream cheese, deep fried. Eel sauce, spicy mayo',1,'crab salmon cheese spicy crunch'],['lover','Salmon Lover','Spicy salmon and cucumber inside. Salmon on top, spicy mayo',1,'salmon cucumber spicy'],['titanic','Titanic','Salmon, avocado and cream cheese inside. Spicy salmon on top, eel sauce, spicy mayo',1,'salmon avocado cheese spicy'],['manhattan','Manhattan','Shrimp tempura, avocado, crab. Spicy mayo, eel sauce',1,'shrimp avocado crab spicy'],['yummy','Yummy','Shrimp tempura, avocado and cucumber inside. Spicy crab on top, eel sauce, spicy mayo, crunch',1,'shrimp avocado cucumber crab spicy crunch'],['volcano','Volcano','Spicy crab inside. Spicy tuna on top, spicy mayo, crunch',1,'crab tuna spicy crunch']];
 const F=[['salmon','Salmon'],['tuna','Tuna'],['shrimp','Shrimp tempura'],['crab','Crab'],['eel','Eel'],['chicken','Chicken'],['avocado','Avocado'],['cucumber','Cucumber'],['cheese','Cream cheese'],['spicy','Spicy'],['crunch','Crunch']];
 const P=[[7.99,12.99,19.99],[11.99,19.99,29.99]],D=n=>'$'+n.toFixed(2);
