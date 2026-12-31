@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design sample for Day &amp; Night Plumbing, by CYR Technologies</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="A website design sample by CYR Technologies. Not the official website of Day &amp; Night Plumbing.">
+<meta property="og:title" content="Design sample for Day &amp; Night Plumbing, by CYR Technologies">
+<meta property="og:description" content="A website design sample. Not the official website of Day &amp; Night Plumbing.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232447a8'/%3E%3Cpath d='M16 6a10 10 0 0 0 0 20z' fill='%23ffd24a'/%3E%3Cpath d='M16 6a10 10 0 0 1 0 20z' fill='%23fff'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#16224f">
+<style>
+@font-face{font-family:'Rubik';font-weight:400;font-display:swap;src:url(fonts/rubik-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Rubik';font-weight:500;font-display:swap;src:url(fonts/rubik-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Rubik';font-weight:700;font-display:swap;src:url(fonts/rubik-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Rubik';font-weight:800;font-display:swap;src:url(fonts/rubik-latin-800-normal.woff2) format('woff2')}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+img,svg{display:block;max-width:100%}img{height:auto}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit}[hidden]{display:none!important}
+.sbar{font-size:14px;line-height:1.3;text-align:center;padding:8px 16px}
+.sbar a{white-space:nowrap;margin-left:8px}
+.dock{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[data-view]:focus{outline:0}
+@media(max-width:720px){body{padding-bottom:76px}.sbar{font-size:12.5px;padding:6px 12px}
+.dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.btn{white-space:nowrap}
+@media(max-width:720px){.row .btn{flex:1 1 auto!important}}
+
+:root{--blue:#2447a8;--deep:#16224f;--sun:#ffd24a;--sky:#bfe3f7;--bg:#fff;--ink:#16224f;--soft:#4a5680;--line:#d5dcef;--card:#eef4fc;--hero:#bfe3f7;--heroink:#16224f}
+.night{--bg:#101938;--ink:#f3f6ff;--soft:#b9c4e8;--line:#2c3a70;--card:#1a2650;--hero:#16224f;--heroink:#fff}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 Rubik,"Segoe UI",sans-serif;transition:background-color .5s,color .5s}
+h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.015em}
+h1{font-size:clamp(38px,4.9vw,68px)}h2{font-size:clamp(29px,3.6vw,46px)}h3{font-size:21px;font-weight:700;letter-spacing:0;line-height:1.25}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid #f08a24;outline-offset:3px;border-radius:6px}
+.sbar{background:var(--deep);color:#fff}.night .sbar{background:#0a1027}
+header{position:sticky;top:0;z-index:30}
+.bar{background:var(--bg);border-bottom:1px solid var(--line);transition:background-color .5s}
+.bar .wrap{display:flex;align-items:center;gap:26px;height:70px}
+.brand{font-weight:800;font-size:21px;line-height:1.05;text-decoration:none;margin-right:auto;white-space:nowrap;display:flex;gap:10px;align-items:center}
+.brand svg{width:34px;height:34px}
+nav{display:flex;gap:24px}nav a{text-decoration:none;font-weight:500;padding:12px 0;white-space:nowrap;border-bottom:3px solid transparent}
+nav a:hover{border-color:var(--sun)}nav a[aria-current]{border-color:#f08a24}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 24px;border-radius:12px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--blue);line-height:1.2;transition:transform .12s,background-color .2s}
+.btn:hover{background:#1a3788}.btn:active{transform:scale(.98)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:#16224f}.btn.sun:hover{background:#ffdf7c}
+.btn.line{background:transparent;color:inherit;border-color:currentColor}.btn.line:hover{background:#ffffff40}
+.bar .btn{min-height:46px;padding:8px 18px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.hero{position:relative;background:var(--hero);color:var(--heroink);overflow:clip;transition:background-color .7s,color .5s}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,.74fr) minmax(0,1.4fr);grid-template-rows:1fr auto;gap:20px;align-items:center;min-height:min(760px,calc(100vh - 108px));padding-block:26px 34px}
+.house{grid-area:1/2/3/3}.tip{grid-area:2/1/3/2;position:relative;z-index:2}
+.say{align-self:end;display:grid;gap:20px;justify-items:start;position:relative;z-index:2}
+.say p{font-size:19px;max-width:26em}
+.orb{position:absolute;width:190px;height:190px;border-radius:50%;background:var(--sun);right:3%;top:-52px;transition:transform .8s cubic-bezier(.3,.8,.3,1)}
+.night .orb{background:#fff4cf;transform:translate(-46vw,34px) scale(.62)}
+.orb::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--hero);transform:translate(110%,-60%);opacity:0;transition:.7s}
+.night .orb::after{transform:translate(28%,-14%);opacity:1}
+.stars{position:absolute;inset:0;opacity:0;transition:opacity .8s}.night .stars{opacity:.9}
+.house{position:relative;aspect-ratio:5/4;width:100%}
+.house img{position:absolute;inset:0;width:100%;height:100%;transition:opacity .7s}
+.house .n{opacity:0}.night .house .n{opacity:1}.night .house .d{opacity:0}
+.spot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border:0;background:none;padding:0;display:grid;place-items:center}
+.spot i{width:24px;height:24px;border-radius:50%;background:#fff;border:7px solid #f08a24;box-shadow:0 2px 10px #0006;transition:transform .2s}
+.spot:hover i,.spot[aria-pressed=true] i{transform:scale(1.35)}
+.spot[aria-pressed=true] i{background:#f08a24;border-color:#fff}
+.tip{background:var(--bg);color:var(--ink);border-radius:16px;padding:18px 20px;display:grid;gap:6px;width:100%;max-width:440px;min-height:148px;align-content:start;box-shadow:0 10px 30px #16224f22}
+.tip p{font-size:16.5px;color:var(--soft)}
+.tip a{font-weight:700}
+.sw{display:inline-flex;align-items:center;gap:0;border:0;border-radius:999px;background:#ffffff8c;padding:5px;color:#16224f;font-weight:500}
+.night .sw{background:#ffffff26;color:#fff}
+.sw span{padding:8px 16px;border-radius:999px;transition:.3s}
+.sw .a{background:#fff}.night .sw .a{background:none}.night .sw .b{background:#fff;color:#16224f}
+
+section.s{padding-block:clamp(56px,7.5vw,100px)}
+.tri{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:18px 40px;margin-top:34px}
+.ask{display:grid;gap:10px;align-content:start}
+.ask button{display:flex;justify-content:space-between;align-items:center;text-align:left;min-height:58px;padding:12px 20px;border-radius:12px;border:2px solid var(--line);background:transparent;font-weight:500;font-size:18px;transition:.15s}
+.ask button::after{content:"";width:10px;height:10px;border:solid currentColor;border-width:3px 3px 0 0;transform:rotate(45deg);opacity:.5}
+.ask button:hover{border-color:var(--blue)}.night .ask button:hover{border-color:var(--sun)}
+.ask button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#16224f}
+.do{background:var(--card);border-radius:20px;padding:clamp(22px,3vw,38px);display:grid;gap:18px;align-content:start;justify-items:start}
+.do ol{counter-reset:n;display:grid;gap:14px}.do li{counter-increment:n;display:grid;grid-template-columns:36px 1fr;gap:14px;font-size:18px}
+.do li::before{content:counter(n);width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;display:grid;place-items:center}
+.do.gas{background:#c92a20;color:#fff}.do.gas li::before{background:#fff;color:#c92a20}
+.do.gas .btn{background:#fff;border-color:#fff;color:#a51d14}
+
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:30px}
+.list a{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:22px 0;border-top:2px solid var(--line);text-decoration:none}
+.list a:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--sun);text-underline-offset:5px}
+.list svg,.det svg{width:52px;height:52px}
+.list p{color:var(--soft);margin-top:4px}
+svg .k{stroke:var(--ink)}svg .f{fill:var(--ink)}
+.band{background:var(--blue);color:#fff}
+.band .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(28px,5vw,72px)}
+.band h3{font-size:clamp(23px,2.2vw,29px);font-weight:800}.band p{margin-top:8px;color:#dfe7ff}
+.area{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:30px 64px;align-items:center}
+.towns{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:clamp(23px,2.7vw,35px);font-weight:700;line-height:1.35}
+.towns li:nth-child(3n+2){color:var(--blue)}.night .towns li:nth-child(3n+2){color:var(--sun)}
+.soft{color:var(--soft)}
+.ahead{background:var(--hero);color:var(--heroink);padding-block:clamp(44px,6vw,76px);transition:background-color .7s}
+.ahead p{font-size:19px;max-width:36em;margin-top:14px}
+.det{display:grid;grid-template-columns:72px minmax(0,1fr);gap:6px 22px;padding:34px 0;border-bottom:2px solid var(--line);scroll-margin-top:130px}
+.det:target,.det.on{background:linear-gradient(90deg,transparent,var(--card) 8% 92%,transparent)}
+.det>div{display:grid;gap:10px;justify-items:start;max-width:42em}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(28px,5vw,72px)}
+.two h2{font-size:28px;margin-bottom:14px}.two li{padding:11px 0;border-top:1px solid var(--line)}
+.co{background:var(--sun);color:#16224f;border-radius:22px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px 48px;margin-bottom:56px;scroll-margin-top:130px}
+.co ul{display:grid;gap:12px}.co li{padding-left:22px;position:relative}.co li::before{content:"";position:absolute;left:0;top:9px;width:10px;height:10px;border-radius:50%;background:#16224f}
+.prose{display:grid;gap:34px;padding-block:56px 80px}.prose section{max-width:44em}.prose h2{font-size:27px;margin-bottom:10px}.prose li{padding:6px 0 6px 20px;position:relative}.prose li::before{content:"";position:absolute;left:0;top:16px;width:8px;height:8px;border-radius:50%;background:#f08a24}
+footer{background:var(--deep);color:#fff;padding-block:52px}.night footer{background:#0a1027}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}footer p,footer li{color:#d5defa}footer li a,footer p a{display:inline-block;padding:5px 0}
+footer .fine{grid-column:1/-1;border-top:1px solid #3a4a86;padding-top:20px;font-size:15px}
+.dock{background:var(--bg);border-top:1px solid var(--line)}
+@media(max-width:980px){nav .x{display:none}.hero .wrap{display:flex;flex-direction:column;align-items:stretch;min-height:0}.tip{max-width:none}.house{max-width:720px;justify-self:center}.tri,.area,.co{grid-template-columns:minmax(0,1fr)}.band .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.bar .btn{display:none}.bar .wrap{height:58px;gap:16px}.brand{font-size:17px}.brand svg{width:28px;height:28px}nav{gap:16px;font-size:15.5px}
+.hero .wrap{padding-block:26px 24px}.say{gap:16px}.say p{font-size:17.5px}.orb{width:120px;height:120px;right:-62px;top:-78px}.night .orb{transform:translate(-30px,46px) scale(.6)}.house{width:calc(100% + 28px);margin-inline:-14px;max-width:none}
+.list,.two,footer .wrap{grid-template-columns:minmax(0,1fr)}.say .btn{flex:1 1 150px;padding-inline:12px;font-size:16px}.say .row{width:100%}.tip{max-width:none}
+.det{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="sbar">Design sample by CYR Technologies, not Day &amp; Night Plumbing's official website.<a href="#sample">About this sample</a></div>
+ <div class="bar"><div class="wrap">
+  <a class="brand" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#2447a8"/><path d="M16 5a11 11 0 0 0 0 22z" fill="#ffd24a"/><path d="M16 5a11 11 0 0 1 0 22z" fill="#fff"/></svg><span>Day &amp; Night<br>Plumbing</span></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#tips">Tips</a><a class="x" href="#about">About</a></nav>
+  <a class="btn" href="tel:+13617307011">Call (361) 730-7011</a>
+ </div></div>
+</header>
+<main>
+<div data-view="home">
+ <div class="hero">
+  <svg class="stars" aria-hidden="true" width="100%" height="100%"><g fill="#fff"><circle cx="6%" cy="12%" r="2"/><circle cx="17%" cy="6%" r="1.4"/><circle cx="29%" cy="14%" r="1.8"/><circle cx="44%" cy="7%" r="1.4"/><circle cx="58%" cy="4%" r="2"/><circle cx="72%" cy="9%" r="1.5"/><circle cx="88%" cy="5%" r="2"/><circle cx="96%" cy="18%" r="1.5"/><circle cx="3%" cy="44%" r="1.5"/><circle cx="95%" cy="42%" r="1.8"/><circle cx="38%" cy="28%" r="1.3"/></g></svg>
+  <div class="wrap">
+   <div class="orb" aria-hidden="true"></div>
+   <div class="say">
+    <h1 data-h>Plumbing help in Corpus Christi, day or night</h1>
+    <p>Our emergency team answers 24 hours a day, every day of the year. Tap a spot in the house to see what we fix.</p>
+    <div class="row"><a class="btn sun" href="tel:+13617307011">Call (361) 730-7011</a><a class="btn line" href="#home/now">What to do now</a></div>
+    <button class="sw" type="button" data-sw aria-label="Switch between day and night"><span class="a">Day</span><span class="b">Night</span></button>
+   </div>
+   <div class="house" data-house>
+    <img class="d" src="img/day.webp" width="1500" height="1200" alt="A house cut open to show its bathroom, kitchen, water heater and the pipes under the ground">
+    <img class="n" src="img/night.webp" width="1500" height="1200" alt="">
+   </div>
+   <div class="tip" data-tip aria-live="polite"></div>
+  </div>
+ </div>
+
+ <section class="s" id="now"><div class="wrap"><h2>What is happening?</h2>
+  <div class="tri"><div class="ask" role="group" aria-label="Pick the problem" data-ask></div><div class="do" data-do aria-live="polite"></div></div>
+ </div></section>
+
+ <section class="s" style="padding-top:0"><div class="wrap"><h2>What we do</h2><div class="list" data-list></div></div></section>
+
+ <section class="s band"><div class="wrap">
+  <div><h3>Licensed master plumber</h3><p>Tom Safranec is the Responsible Master Plumber, Texas license M-41775. The company was founded in 2017.</p></div>
+  <div><h3>Navien specialists</h3><p>We are certified Navien Service Specialists for tankless water heaters.</p></div>
+  <div><h3>Discounts</h3><p>For senior citizens, military families and first responders. Tell us when you call.</p></div>
+ </div></section>
+
+ <section class="s"><div class="wrap area"><div><h2>All over the Coastal Bend</h2><p class="soft" style="margin-top:14px;max-width:30em">Homes and businesses, from a single leaking faucet to a new building.</p></div>
+  <ul class="towns"><li>Corpus Christi</li><li>Rockport</li><li>Aransas Pass</li><li>North Padre Island</li><li>Port Aransas</li><li>Portland</li><li>Calallen</li></ul></div></section>
+</div>
+
+<div data-view="services" data-title="Services" hidden>
+ <div class="ahead"><div class="wrap"><h1>Services</h1><p>For homes and businesses. Call and describe the problem, and we will tell you which of these it is likely to be.</p></div></div>
+ <div class="wrap" data-det style="padding-bottom:70px"></div>
+</div>
+
+<div data-view="tips" data-title="Tips" hidden>
+ <div class="ahead"><div class="wrap"><h1>Good to know before you need us</h1><p>Small habits that keep water where it belongs.</p></div></div>
+ <section class="s"><div class="wrap">
+  <div class="co" id="co"><div><h2>Gas at home? Fit a carbon monoxide alarm</h2><p style="margin-top:14px">Carbon monoxide has no color and no smell. Water heaters, furnaces and stoves that burn gas can give it off when something is wrong.</p></div>
+   <ul><li>Put an alarm on every level of the home and outside the bedrooms.</li><li>Use a battery model, or one with battery backup.</li><li>If it sounds, go outside, call 911 and stay out until responders say it is safe.</li><li>Have gas appliances serviced by a qualified technician every year.</li>
+   <li>Sources: <a href="https://www.cdc.gov/carbon-monoxide/about/index.html" target="_blank" rel="noopener">CDC</a> and <a href="https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet" target="_blank" rel="noopener">US Consumer Product Safety Commission</a>.</li></ul></div>
+  <div class="two">
+   <div><h2>Around the house</h2><ul><li>Find your main water shut-off today. It sits on the main line where water enters the house.</li><li>Skip liquid drain cleaner. It can hurt skin and eyes and wear away pipes.</li><li>Try a plunger first on a slow sink. If it comes back, the line needs cleaning and a camera look.</li><li>A toilet that keeps running wastes water and adds to your bill.</li></ul></div>
+   <div><h2>Before cold weather</h2><ul><li>Check water lines for small cracks. Cold makes them worse.</li><li>Wrap any water line that is out in the open.</li><li>Have the water heater checked once a year. Sediment makes it work harder.</li></ul></div>
+   <div><h2>In the heat</h2><ul><li>Check that the AC drain line is clear, so it does not leak into the house.</li></ul></div>
+   <div><h2>Saving water</h2><ul><li>Turn the tap off while you brush your teeth.</li><li>Have drains cleaned before they block, not after.</li><li>Ask us about a tankless heater when the old one is due for replacement.</li></ul></div>
+  </div></div></section>
+</div>
+
+<div data-view="about" data-title="About" hidden>
+ <div class="ahead"><div class="wrap"><h1>Tom and the crew</h1><p>Tom Safranec, a Responsible Master Plumber, set up Day &amp; Night Plumbing in 2017 after years in the trade.</p></div></div>
+ <section class="s"><div class="wrap two">
+  <div><h2>How we work</h2><ul><li>We listen first, then find the cause before we repair anything.</li><li>Our technicians keep training, on old systems and new ones.</li><li>We take service calls, new custom homes and commercial projects.</li></ul></div>
+  <div><h2>Reach us</h2><ul><li>Phone, any hour: <a href="tel:+13617307011">(361) 730-7011</a></li><li>Email: <a href="mailto:daynightplumber@gmail.com">daynightplumber@gmail.com</a></li><li>10514 S Padre Island Dr Ste 17, Corpus Christi, TX 78418</li><li>Texas license M-41775</li></ul>
+  <p style="margin-top:22px"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Day+%26+Night+Plumbing+LLC+Corpus+Christi" target="_blank" rel="noopener">See us on Google Maps</a></p></div>
+ </div></section>
+</div>
+<div data-view="sample" data-title="About this sample" hidden>
+ <div class="ahead"><div class="wrap"><h1>About this sample</h1><p>CYR Technologies, a web and software team in Hyderabad, India, made this to show Day &amp; Night Plumbing what a new website could look like. Day &amp; Night Plumbing did not order it and has not approved it. This is not its official website.</p></div></div>
+ <div class="wrap prose">
+  <section><h2>What is real</h2><ul><li>Services, service area, license number M-41775, discounts and the Navien certification come from the company's own website, read on December 31, 2026.</li><li>The phone number and address come from its website and its Google Maps listing.</li><li>The first steps under "What is happening?" follow the advice on the company's own website, in our words.</li><li>The carbon monoxide advice comes from the CDC and the US Consumer Product Safety Commission, linked beside it.</li></ul></section>
+  <section><h2>What is a stand-in</h2><ul><li>The house is an original drawing by CYR Technologies. Photos of the crew, the truck and finished jobs would join it.</li><li>The name is set in plain type. The company's logo is not used here.</li></ul></section>
+  <section><h2>What the company would confirm</h2><ul><li>That every service listed is still offered.</li><li>The wording of the discounts.</li><li>Whether it wants an online booking request, and where those requests should go.</li></ul></section>
+  <section><h2>Nothing is collected</h2><p>This sample has no forms that send anything. It takes no bookings, orders or payments, and it sets no cookies.</p></section>
+  <section><h2>Talk to CYR Technologies</h2><p>Yeshwanth, <a href="tel:+918498984066">+91 84989 84066</a>, or <a href="https://cyrtechnologies.com" target="_blank" rel="noopener">cyrtechnologies.com</a>.</p></section>
+ </div>
+</div>
+</main>
+<footer><div class="wrap">
+ <div><p class="brand" style="color:#fff">Day &amp; Night Plumbing</p><p style="margin-top:12px">10514 S Padre Island Dr Ste 17<br>Corpus Christi, TX 78418</p></div>
+ <ul><li><a href="tel:+13617307011">(361) 730-7011</a></li><li><a href="mailto:daynightplumber@gmail.com">daynightplumber@gmail.com</a></li></ul>
+ <ul><li><a href="#services">Services</a></li><li><a href="#tips">Tips</a></li><li><a href="#about">About</a></li></ul>
+ <p class="fine">Design sample by CYR Technologies. Not Day &amp; Night Plumbing's official website. <a href="#sample">About this sample</a></p>
+</div></footer>
+<div class="dock"><a class="btn sun" href="tel:+13617307011">Call now</a><a class="btn" href="#home/now">What to do</a></div>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const T=document.title;
+function show(first){
+  let [v,id]=(location.hash.slice(1)||'home').split('/');
+  let el=$(`[data-view="${v}"]`);if(!el){v='home';el=$('[data-view="home"]')}
+  $$('[data-view]').forEach(x=>x.hidden=x!==el);
+  $$('nav a').forEach(a=>{const h=(a.getAttribute('href')||'').slice(1).split('/')[0];h===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  document.title=(el.dataset.title?el.dataset.title+' | ':'')+T;
+  document.body.dataset.at=v;
+  if(window.onview)onview(v,id);
+  const t=id&&document.getElementById(id);
+  if(t)t.scrollIntoView();else if(!first){scrollTo({top:0,behavior:'instant'});el.tabIndex=-1;el.focus({preventScroll:true})}
+}
+addEventListener('hashchange',()=>show());
+/* Corpus Christi clock. hours: {day:[[open,close],...]} in decimal hours */
+const DAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const ct=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+const clock=h=>{h=(h+24)%24;const m=Math.round(h%1*60),H=Math.floor(h);return (H%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(H<12?' AM':' PM')};
+function state(hours,d=ct()){
+  const n=d.getHours()+d.getMinutes()/60,w=d.getDay();
+  for(const [a,b] of hours[w]||[])if(n>=a&&n<b)return{open:true,text:'Open until '+clock(b)};
+  for(let i=0;i<8;i++){const k=(w+i)%7;for(const [a] of hours[k]||[])if(i||n<a)return{open:false,text:'Closed now. Opens '+(i==0?'today':i==1?'tomorrow':DAY[k])+' at '+clock(a)}}
+  return{open:false,text:'Closed now'}
+}
+
+const I={
+drain:'<path class="k" d="M8 14h36M14 14v8a12 12 0 0 0 24 0v-8" fill="none" stroke-width="4" stroke-linecap="round"/><path d="M26 34v12" stroke="#2f7be8" stroke-width="5" stroke-linecap="round"/>',
+hydro:'<path class="k" d="M4 18h22M4 34h22" fill="none" stroke-width="4" stroke-linecap="round"/><path d="M28 26h6M34 18l8-6M36 26h12M34 34l8 6" stroke="#2f7be8" stroke-width="4" stroke-linecap="round"/>',
+gas:'<path d="M26 5c3 9 13 13 13 25a13 13 0 0 1-26 0c0-6 4-8 5-13 4 2 5 5 5 8 3-5 4-12 3-20z" fill="#f2b61c"/><path d="M26 28c2 4 6 5 6 10a6 6 0 0 1-12 0c0-4 4-5 6-10z" fill="#fff"/>',
+heat:'<rect class="k" x="14" y="5" width="24" height="38" rx="8" fill="none" stroke-width="4"/><path d="M20 47v-4M32 47v-4" class="k" stroke-width="4"/><path d="M26 16c1 5 6 7 6 12a6 6 0 0 1-12 0c0-5 5-7 6-12z" fill="#e2442f"/>',
+fix:'<path class="k" d="M8 44l18-18" stroke-width="8" stroke-linecap="round"/><path d="M42 12l-7 7-5-1-1-5 7-7a13 13 0 0 0-14 17l7 7a13 13 0 0 0 13-18z" fill="#2f7be8"/>',
+soft:'<rect class="k" x="16" y="12" width="20" height="34" rx="10" fill="none" stroke-width="4"/><path class="k" d="M20 6h12" stroke-width="5" stroke-linecap="round"/><g fill="#2f7be8"><circle cx="26" cy="24" r="3"/><circle cx="23" cy="33" r="2.4"/><circle cx="30" cy="37" r="2.4"/></g>',
+reno:'<path class="k" d="M6 26h40v6a10 10 0 0 1-10 10H16A10 10 0 0 1 6 32zM12 26V13a6 6 0 0 1 12 0" fill="none" stroke-width="4" stroke-linecap="round"/><path d="M20 15h8" stroke="#2f7be8" stroke-width="4" stroke-linecap="round"/>',
+tap:'<path class="k" d="M6 22h26a8 8 0 0 1 8 8v3" fill="none" stroke-width="7"/><path class="k" d="M22 20v-9M14 10h16" stroke-width="4" stroke-linecap="round"/><path d="M40 38c1 3 3 4 3 6a3 3 0 0 1-6 0c0-2 2-3 3-6z" fill="#2f7be8"/>'};
+const S=[
+['drains','drain','Drains and sewers','Slow drains, blocked lines and sewer repair.','A slow drain can be the first sign of a bigger problem further down the line. We find out which it is, then clear or repair it.'],
+['hydro','hydro','Hydro cleaning and camera checks','High-pressure water clears the line.','High-pressure water clears the blockage without harsh chemicals. Every cleaning includes a free camera inspection of the line, so you see what we see.'],
+['gas','gas','Gas lines','Natural gas and propane, installed and repaired.','We install appliances and repair gas lines for natural gas and propane, and we are state certified for the work. Gas is not a job to do yourself.'],
+['heaters','heat','Water heaters','Tank or tankless, gas or electric.','We repair and replace electric and gas heaters, with a tank or without one. We are certified Navien Service Specialists.'],
+['repairs','fix','Repairs and new plumbing','Water piping, faults and full installations.','We trace the fault, explain the options and fix it to code, in homes and in businesses. We also plumb new buildings.'],
+['softeners','soft','Water softeners','New systems, and repairs to the one you have.','A softener takes out the minerals that make water hard. We fit new ones and repair existing ones.'],
+['kitchens','reno','Bathrooms and kitchens','Renovation, from pipes to fixtures.','We renovate bathrooms and kitchens, and take care of the plumbing behind them.'],
+['fixtures','tap','Faucets, toilets and fixtures','Leaks stopped, old parts replaced.','Faucets, toilets, shower valves and hose bibbs. We check whether a repair will do before we suggest a replacement.']];
+$('[data-list]').innerHTML=S.map(s=>`<a href="#services/${s[0]}"><svg viewBox="0 0 52 52" aria-hidden="true">${I[s[1]]}</svg><span><h3>${s[2]}</h3><p>${s[3]}</p></span></a>`).join('');
+$('[data-det]').innerHTML=S.map(s=>`<div class="det" id="${s[0]}"><svg viewBox="0 0 52 52" aria-hidden="true">${I[s[1]]}</svg><div><h2>${s[2]}</h2><p>${s[4]}</p><a class="btn" href="tel:+13617307011">Call about this</a></div></div>`).join('');
+const H=[['Shower and bath',23.8,30.4,'Low pressure, a dripping valve or a bath that drains slowly.','fixtures'],['Toilet',39.6,41,'Running, leaking or backing up. We repair it, or replace it if that makes more sense.','fixtures'],['Kitchen sink',32.3,56,'Leaking faucets, slow drains and new sinks.','fixtures'],['Gas stove',45.6,61,'Gas lines for stoves, heaters and other appliances, natural gas or propane.','gas'],['Water heater',57.8,57,'No hot water, rusty water or a tank past its best. Tank and tankless.','heaters'],['Water softener',71.4,61.5,'Fitted new, or repaired.','softeners'],['Sewer line',30,82.7,'Cleaned with high-pressure water, with a free camera inspection each time.','hydro'],['Main water line',88.8,71.5,'The shut-off for the whole house is on this line. Know where yours is.','repairs']];
+const tip=$('[data-tip]'),house=$('[data-house]');
+function pick(i){const h=H[i];$$('.spot').forEach((b,k)=>b.setAttribute('aria-pressed',k===i));tip.innerHTML=`<h3>${h[0]}</h3><p>${h[3]}</p><a href="#services/${h[4]}">Read more</a>`}
+H.forEach((h,i)=>{const b=document.createElement('button');b.type='button';b.className='spot';b.style.cssText=`left:${h[1]}%;top:${h[2]}%`;b.setAttribute('aria-label',h[0]);b.innerHTML='<i></i>';b.onclick=()=>pick(i);house.append(b)});pick(4);
+const Q=[
+['I smell gas',['Leave the house now. Leave the front door open behind you.','Call 911 from a safe distance.','Do not go back in until you are told it is safe. Then call us to repair the line.'],1],
+['Water will not stop',['Turn off the main water shut-off. It is on the main line where water enters the house.','Move what you can away from the water.','Call us, any hour.']],
+['The toilet is backing up',['Do not flush again.','Close the small valve on the wall behind the toilet.','Call us right away.']],
+['Drains gurgle',['A gurgling toilet can mean a blocked drain or main sewer.','Stop running water until someone has looked at it.','Call us right away.']],
+['No hot water',['Check that the heater has power, or that its gas is on.','Look for water around the tank.','Call us and tell us the make, and if it has a tank.']],
+['Water pressure is low',['See if it is one tap or the whole house.','It is usually an obstruction or a leak.','Call us to track it down.']]];
+const ask=$('[data-ask]'),out=$('[data-do]');
+function tell(i){const q=Q[i];$$('button',ask).forEach((b,k)=>b.setAttribute('aria-pressed',k===i));out.className='do'+(q[2]?' gas':'');out.innerHTML=`<h3 style="font-size:26px">${q[0]}</h3><ol>${q[1].map(x=>`<li><span>${x}</span></li>`).join('')}</ol>`+(q[2]?'<a class="btn" href="tel:911">Call 911</a>':'<a class="btn" href="tel:+13617307011">Call (361) 730-7011</a>')}
+Q.forEach((q,i)=>{const b=document.createElement('button');b.type='button';b.textContent=q[0];b.onclick=()=>{tell(i);if(innerWidth<981)out.scrollIntoView({block:'center'})};ask.append(b)});tell(1);
+const hr=ct().getHours(),night=hr<7||hr>=18;
+document.body.classList.toggle('night',night);
+$('[data-sw]').onclick=()=>document.body.classList.toggle('night');
+show(1);
+</script>
+</body>
+</html>

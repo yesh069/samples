@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design sample for Law Offices of Jacyr Q. Heil, by CYR Technologies</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="A website design sample by CYR Technologies. Not the official website of Law Offices of Jacyr Q. Heil.">
+<meta property="og:title" content="Design sample for Law Offices of Jacyr Q. Heil, by CYR Technologies">
+<meta property="og:description" content="A website design sample. Not the official website of Law Offices of Jacyr Q. Heil.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 8a3 3 0 0 1 3-3h7l3 4h10a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z' fill='%2317463d'/%3E%3Cpath d='M9 16h14M9 21h9' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#17463d">
+<style>
+@font-face{font-family:'Young Serif';font-weight:400;font-display:swap;src:url(fonts/young-serif-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Instrument Sans';font-weight:400;font-display:swap;src:url(fonts/instrument-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Instrument Sans';font-weight:500;font-display:swap;src:url(fonts/instrument-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Instrument Sans';font-weight:600;font-display:swap;src:url(fonts/instrument-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Instrument Sans';font-weight:700;font-display:swap;src:url(fonts/instrument-sans-latin-700-normal.woff2) format('woff2')}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+img,svg{display:block;max-width:100%}img{height:auto}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit}[hidden]{display:none!important}
+.sbar{font-size:14px;line-height:1.3;text-align:center;padding:8px 16px}
+.sbar a{white-space:nowrap;margin-left:8px}
+.dock{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[data-view]:focus{outline:0}
+@media(max-width:720px){body{padding-bottom:76px}.sbar{font-size:12.5px;padding:6px 12px}
+.dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.btn{white-space:nowrap}
+@media(max-width:720px){.row .btn{flex:1 1 auto!important}}
+
+:root{--green:#17463d;--deep:#0f332c;--sage:#dbe9e1;--clay:#b84d2e;--gold:#e2b04c;--ink:#14302a;--soft:#4b635c;--line:#c5d6cd;--paper:#fff}
+body{background:var(--paper);color:var(--ink);font:400 18px/1.6 "Instrument Sans","Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.12}
+h1{font-size:clamp(38px,4vw,62px)}h2{font-size:clamp(29px,3.3vw,44px)}h3{font-size:23px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.sbar{background:var(--deep);color:#fff}
+header{position:sticky;top:0;z-index:30}
+.bar{background:#fff;border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:28px;height:74px}
+.brand{font-family:"Young Serif",Georgia,serif;font-size:22px;line-height:1.1;text-decoration:none;margin-right:auto}
+.brand small{display:block;font:500 14px/1.3 "Instrument Sans",sans-serif;color:var(--soft)}
+nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:500;padding:12px 0;border-bottom:2px solid transparent;white-space:nowrap}nav a:hover,nav a[aria-current]{border-color:var(--clay)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border-radius:4px;background:var(--clay);border:1px solid var(--clay);color:#fff;font-weight:600;text-decoration:none;line-height:1.2;transition:background-color .2s,transform .12s}
+.btn:hover{background:#983c22}.btn:active{transform:translateY(1px)}
+.btn.line{background:transparent;border-color:currentColor;color:inherit}.btn.line:hover{background:#ffffff1f}
+.bar .btn{min-height:46px;padding:8px 18px}.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero{position:relative;background:#16332d;color:#fff;overflow:clip}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center}
+.hero .wrap{position:relative;min-height:min(680px,calc(100vh - 110px));display:grid;align-content:center;justify-items:start;gap:24px;padding-block:56px}
+.hero h1{max-width:9.4em}.hero p{font-size:20px;max-width:23em;color:#e4efe9}
+section.s{padding-block:clamp(60px,8vw,108px)}
+.sit{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr);gap:24px 72px}
+.sit ul{border-top:1px solid var(--line)}
+.sit li a{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;padding:19px 4px;border-bottom:1px solid var(--line);text-decoration:none;font-size:21px;line-height:1.35;transition:padding .25s,background-color .2s}
+.sit li a:hover{padding-left:16px;background:var(--sage)}
+.sit li span{color:var(--clay);font-weight:600;font-size:16px;white-space:nowrap}
+.files{background:var(--sage)}
+.tabs{display:flex;flex-wrap:wrap;gap:0 6px;margin-top:38px;position:relative;z-index:1}
+.tabs button{border:0;border-radius:12px 12px 0 0;padding:12px 18px 14px;font-weight:600;font-size:16.5px;background:#a9c6b8;margin-top:6px;transition:background-color .2s,transform .2s}
+.tabs button:nth-child(3n+2){background:#eccb86}.tabs button:nth-child(3n){background:#e0a690}
+.tabs button:hover{transform:translateY(-4px)}
+.tabs button[aria-selected=true]{background:#fff}
+.sheet{background:#fff;border-radius:0 10px 10px 10px;padding:clamp(26px,4.5vw,64px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:30px 64px;min-height:430px;align-items:start}
+.sheet p+p{margin-top:16px}.sheet h2{margin-bottom:20px}
+.sheet aside{border-left:3px solid var(--gold);padding-left:26px}
+.sheet aside h3{margin-bottom:12px}.sheet aside li{padding:9px 0;border-bottom:1px solid var(--line)}.sheet aside li:last-child{border:0}
+.sheet .btn{margin-top:28px}
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 80px;align-items:center}
+.steps{border-left:2px solid var(--gold);display:grid;gap:26px;padding-left:30px}
+.steps li{position:relative}.steps li::before{content:"";position:absolute;left:-38px;top:9px;width:14px;height:14px;border-radius:50%;background:var(--clay);border:3px solid #fff;box-sizing:content-box;margin-left:-3px}
+.steps b{display:block;font-family:"Young Serif",serif;font-weight:400;font-size:22px;line-height:1.25}.soft,.steps span{color:var(--soft)}
+.call{background:var(--clay);color:#fff}.call .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px 48px;flex-wrap:wrap;padding-block:52px}
+.call .btn{background:#fff;color:#8c3920;border-color:#fff}.call .btn:hover{background:#fbeae4}
+.ahead{background:var(--green);color:#fff;padding-block:clamp(48px,6vw,80px)}.ahead p{margin-top:16px;font-size:20px;max-width:35em;color:#e0ede6}
+.find{margin-top:26px;width:min(520px,100%);min-height:56px;border:0;border-radius:4px;padding:10px 18px;background:#fff;color:var(--ink);font-size:18px}
+.find::placeholder{color:#5d726b}
+.qa{padding-block:44px 80px;max-width:860px}
+.qa details{border-bottom:1px solid var(--line)}.qa summary{cursor:pointer;padding:22px 44px 22px 0;font-family:"Young Serif",serif;font-size:22px;line-height:1.3;list-style:none;position:relative}
+.qa summary::-webkit-details-marker{display:none}.qa summary::after{content:"";position:absolute;right:8px;top:31px;width:11px;height:11px;border:solid var(--clay);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .2s}
+.qa details[open] summary::after{transform:rotate(-135deg)}.qa details p{padding:0 44px 26px 0;color:var(--soft)}
+.qa h2{font-size:30px;margin:40px 0 6px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 80px}.two li{padding:11px 0;border-bottom:1px solid var(--line)}
+.prose{display:grid;gap:36px;padding-block:60px 84px}.prose section{max-width:44em}.prose h2{font-size:28px;margin-bottom:10px}.prose li{padding:9px 0;border-bottom:1px solid var(--line)}
+footer{background:var(--deep);color:#d8e7df;padding-block:54px}footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}footer a{display:inline-block;padding:4px 0}
+footer .fine{grid-column:1/-1;border-top:1px solid #35584f;padding-top:22px;font-size:15px;max-width:none}
+.dock{background:#fff;border-top:1px solid var(--line)}
+@media(max-width:980px){.sit,.sheet,.who{grid-template-columns:minmax(0,1fr)}nav{gap:18px}.sheet{border-radius:0 0 10px 10px}}
+@media(max-width:720px){body{font-size:17px}.bar .btn,nav .x{display:none}.bar .wrap{height:62px}.brand{font-size:18px}.brand small{font-size:12.5px}
+.hero{display:grid}.hero picture{grid-area:1/1}.hero picture img{position:static;height:auto;aspect-ratio:25/19}.hero .wrap{min-height:0;padding-block:6px 40px;gap:18px}.hero p{font-size:18px}
+.hero .btn{flex:1 1 150px;padding-inline:14px}.hero .row{width:100%}
+.sit li a{font-size:18px;grid-template-columns:1fr;gap:2px}.tabs{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}.tabs button{flex:none}
+.two,footer .wrap{grid-template-columns:minmax(0,1fr)}.sheet .btn{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="sbar">Design sample by CYR Technologies, not Law Offices of Jacyr Q. Heil's official website.<a href="#sample">About this sample</a></div>
+ <div class="bar"><div class="wrap">
+  <a class="brand" href="#home">Jacyr Q. Heil<small>Law Offices</small></a>
+  <nav aria-label="Main"><a href="#help">How we help</a><a href="#answers">Answers</a><a class="x" href="#firm">The firm</a></nav>
+  <a class="btn" href="tel:+13612881880">Call (361) 288-1880</a>
+ </div></div>
+</header>
+<main>
+<div data-view="home">
+ <div class="hero"><picture><source media="(max-width:720px)" srcset="img/desk-m.webp"><img src="img/desk.webp" width="2000" height="1160" alt="Folders, a signed document, a small wooden house and a ring of keys on a green desk"></picture>
+  <div class="wrap"><h1>Put your papers, home and family in order</h1><p>Wills, probate and real estate law for Corpus Christi and the area around it.</p>
+  <div class="row"><a class="btn" href="tel:+13612881880">Call (361) 288-1880</a><a class="btn line" href="#home/start">Find where to start</a></div></div></div>
+ <section class="s" id="start"><div class="wrap sit"><div><h2>Where are you now?</h2><p class="soft" style="margin-top:16px">Most people do not know the name of the document they need. Start with what is going on.</p></div>
+  <ul>
+   <li><a href="#help/wills">I want to say who gets what <span>Wills</span></a></li>
+   <li><a href="#help/powers">I want someone I trust to act for me if I cannot <span>Powers of attorney</span></a></li>
+   <li><a href="#help/directives">I want my medical wishes written down <span>Advance directives</span></a></li>
+   <li><a href="#help/care">A parent may need a nursing home <span>Long-term care</span></a></li>
+   <li><a href="#help/probate">Someone has died and I am handling the estate <span>Probate</span></a></li>
+   <li><a href="#help/heirship">Someone died without a will and left a house <span>Heirship</span></a></li>
+   <li><a href="#help/deeds">I am transferring property <span>Deeds</span></a></li>
+   <li><a href="#help/finance">I want to sell and let the buyer pay me over time <span>Owner finance</span></a></li>
+  </ul></div></section>
+ <section class="s" style="background:var(--sage)"><div class="wrap who"><div><h2>Jacyr Q. Heil</h2><p style="margin-top:18px">The firm takes time to learn what a client wants before it drafts anything. No two families need the same papers.</p><p style="margin-top:26px"><a class="btn line" href="#firm">About the firm</a></p></div>
+  <ol class="steps" style="border-color:var(--clay)"><li><b>Ray High School</b><span>Corpus Christi, 1995</span></li><li><b>University of Texas at Austin</b><span>Bachelor of Arts, 2000</span></li><li><b>Baylor Law School</b><span>Law degree, 2004</span></li></ol></div></section>
+ <div class="call"><div class="wrap"><h2>Talk it through first</h2><div class="row"><a class="btn" href="tel:+13612881880">Call (361) 288-1880</a><a class="btn" href="mailto:jheil@estateplanningcc.com">Email the office</a></div></div></div>
+</div>
+
+<div data-view="help" data-title="How we help" hidden>
+ <section class="s files" style="padding-top:clamp(40px,5vw,64px)"><div class="wrap"><h1>How we help</h1>
+  <div class="tabs" role="tablist" aria-label="Areas of law" data-tabs></div>
+  <div class="sheet" role="tabpanel" data-sheet tabindex="0"></div>
+  <p class="soft" style="margin-top:22px;font-size:16px">General information, not legal advice for your situation. Reading it does not make you a client of the firm.</p></div></section>
+</div>
+
+<div data-view="answers" data-title="Answers" hidden>
+ <div class="ahead"><div class="wrap"><h1>Questions people ask</h1><p>Short answers in plain words. Every family is different, so call before you act on one.</p>
+  <label class="sr" for="q">Search the questions</label><input class="find" id="q" type="search" placeholder="Search, like executor or guardian" autocomplete="off"></div></div>
+ <div class="wrap"><div class="qa" data-qa></div></div>
+</div>
+
+<div data-view="firm" data-title="The firm" hidden>
+ <div class="ahead"><div class="wrap"><h1>The firm</h1><p>Estate planning, probate and real estate law, near Staples and Williams in Corpus Christi.</p></div></div>
+ <section class="s"><div class="wrap two">
+  <div><h2>Jacyr Q. Heil</h2><ul style="margin-top:16px"><li>Ray High School, Corpus Christi, 1995</li><li>Bachelor of Arts, University of Texas at Austin, 2000</li><li>Law degree, Baylor Law School, 2004</li><li>Active member of the Rotary Club</li></ul></div>
+  <div><h2>Visit or call</h2><ul style="margin-top:16px"><li>5350 S. Staples St, Suite 407<br>Corpus Christi, TX 78411</li><li><a href="tel:+13612881880">(361) 288-1880</a></li><li><a href="mailto:jheil@estateplanningcc.com">jheil@estateplanningcc.com</a></li></ul>
+  <p style="margin-top:26px"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Law+Offices+of+Jacyr+Q.+Heil+5350+S+Staples+St+Corpus+Christi" target="_blank" rel="noopener">Get directions</a></p></div>
+ </div></section>
+</div>
+<div data-view="sample" data-title="About this sample" hidden>
+ <div class="ahead"><div class="wrap"><h1>About this sample</h1><p>CYR Technologies, a web and software team in Hyderabad, India, made this to show Law Offices of Jacyr Q. Heil what a new website could look like. Law Offices of Jacyr Q. Heil did not order it and has not approved it. This is not its official website.</p></div></div>
+ <div class="wrap prose">
+  <section><h2>What is real</h2><ul><li>The practice areas, the explanations and the answers follow the firm's own website, read on December 31, 2026, in shorter words.</li><li>Jacyr Q. Heil's schooling and Rotary Club membership come from the firm's own overview page.</li><li>The address, phone number and email come from its website and its Google Maps listing.</li></ul></section>
+  <section><h2>What is a stand-in</h2><ul><li>The picture of the folders, house and keys is original artwork by CYR Technologies. A photo of the attorney and the office would join it.</li><li>The name is set in plain type. The firm's logo is not used here.</li></ul></section>
+  <section><h2>What the firm would confirm</h2><ul><li>Every legal explanation. A lawyer at the firm should read each one before it goes online.</li><li>Office hours, parking and whether a first consultation is free. None of these are on its current site, so they are left out here.</li><li>Whether the client portal should be linked.</li></ul></section>
+  <section><h2>Nothing is collected</h2><p>This sample has no forms that send anything. It takes no bookings, orders or payments, and it sets no cookies.</p></section>
+  <section><h2>Talk to CYR Technologies</h2><p>Yeshwanth, <a href="tel:+918498984066">+91 84989 84066</a>, or <a href="https://cyrtechnologies.com" target="_blank" rel="noopener">cyrtechnologies.com</a>.</p></section>
+ </div>
+</div>
+</main>
+<footer><div class="wrap">
+ <div><p class="brand" style="color:#fff">Law Offices of Jacyr Q. Heil</p><p style="margin-top:12px">5350 S. Staples St, Suite 407<br>Corpus Christi, TX 78411</p></div>
+ <ul><li><a href="tel:+13612881880">(361) 288-1880</a></li><li><a href="mailto:jheil@estateplanningcc.com">jheil@estateplanningcc.com</a></li></ul>
+ <ul><li><a href="#help">How we help</a></li><li><a href="#answers">Answers</a></li><li><a href="#firm">The firm</a></li></ul>
+ <p class="fine">General information only, not legal advice. Reading this page does not create an attorney-client relationship.<br>Design sample by CYR Technologies. Not the firm's official website. <a href="#sample">About this sample</a></p>
+</div></footer>
+<div class="dock"><a class="btn" href="tel:+13612881880">Call</a><a class="btn" style="background:var(--green);border-color:var(--green)" href="#home/start">Where to start</a></div>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const T=document.title;
+function show(first){
+  let [v,id]=(location.hash.slice(1)||'home').split('/');
+  let el=$(`[data-view="${v}"]`);if(!el){v='home';el=$('[data-view="home"]')}
+  $$('[data-view]').forEach(x=>x.hidden=x!==el);
+  $$('nav a').forEach(a=>{const h=(a.getAttribute('href')||'').slice(1).split('/')[0];h===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  document.title=(el.dataset.title?el.dataset.title+' | ':'')+T;
+  document.body.dataset.at=v;
+  if(window.onview)onview(v,id);
+  const t=id&&document.getElementById(id);
+  if(t)t.scrollIntoView();else if(!first){scrollTo({top:0,behavior:'instant'});el.tabIndex=-1;el.focus({preventScroll:true})}
+}
+addEventListener('hashchange',()=>show());
+/* Corpus Christi clock. hours: {day:[[open,close],...]} in decimal hours */
+const DAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const ct=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+const clock=h=>{h=(h+24)%24;const m=Math.round(h%1*60),H=Math.floor(h);return (H%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(H<12?' AM':' PM')};
+function state(hours,d=ct()){
+  const n=d.getHours()+d.getMinutes()/60,w=d.getDay();
+  for(const [a,b] of hours[w]||[])if(n>=a&&n<b)return{open:true,text:'Open until '+clock(b)};
+  for(let i=0;i<8;i++){const k=(w+i)%7;for(const [a] of hours[k]||[])if(i||n<a)return{open:false,text:'Closed now. Opens '+(i==0?'today':i==1?'tomorrow':DAY[k])+' at '+clock(a)}}
+  return{open:false,text:'Closed now'}
+}
+
+const A={
+wills:['Wills','Your will speaks for you',['A will tells your family and the court how to share out what you own, and who should care for your children.','Without one, the court divides your property under state rules. Those rules look only at who is related to you, not at what you wanted.'],'A will can set out',['What property you own','Who should care for your children','Where each thing should go','How you want it carried out']],
+powers:['Powers of attorney','Someone you choose, not someone the state picks',['A power of attorney lets a person you trust help with decisions, and make them for you if you become unable to.','If there is none, a guardian may be appointed to decide for you, and it may not be the person you would have chosen.'],'The main kinds in Texas',['General: every part of your affairs','Financial: money matters only','Medical: treatment and end-of-life care','Limited: only the areas you name']],
+directives:['Advance directives','Your medical wishes, in writing',['An advance directive tells your family and doctors what care you want if you cannot say it yourself. Anyone 18 or older can make one.','It spares the people you love from guessing at a hard moment.'],'Texas recognizes four',['Medical power of attorney','Directive to physicians, also called a living will','Out-of-hospital do-not-resuscitate order','Declaration for mental health treatment']],
+care:['Long-term care','Plan for care before it is needed',['Long-term care is expensive, and most older people will need some. The bills can use up a family\'s savings within a few years.','The firm can help you understand Medicaid eligibility, plan ahead and apply.'],'Ways families pay',['From their own savings','With long-term care insurance, if they qualify','Through Medicaid, the largest payer of nursing home bills']],
+probate:['Probate','Help for the person left in charge',['When someone dies, the executor or administrator has to deal with the court, the debts and the property. The firm guides and represents them, so it is done properly and on time.','It can also represent people with an interest in an estate.'],'The firm can help with',['Probate applications and court papers','Lists of assets and notices to creditors','Keeping property insured until it passes on','Paying debts and closing accounts']],
+heirship:['Affidavits of heirship','When there is no will, and there is a house',['If someone died without a will and left mainly real estate, the heirs may not need full probate.','An affidavit of heirship, filed in the deed records of the county, connects the property to the heirs. It generally fits only when there are no debts other than those secured by the property.'],'What it needs',['Two witnesses who knew the person and the family','Witnesses who gain nothing from the estate','Their statements, sworn under oath']],
+deeds:['Deeds','The paper that moves a property',['A deed names the old owner and the new one, describes the property and is signed by the person giving it up.','The kind of deed decides who carries the risk if a problem with the title turns up later.'],'Kinds of deed',['General warranty: the seller answers for the whole history','Special warranty: only for the seller\'s own time','Deed without warranty: transfers, with no guarantee','Quitclaim: gives up any interest, promises nothing']],
+finance:['Owner finance','Selling with payments over time',['A seller in Texas can let the buyer pay over time. It works when the property is paid off, or as a wraparound when a loan is still in place.','State and federal lending laws apply to many of these sales, so have the papers drawn up properly.'],'The usual three documents',['A deed that transfers the title','A promissory note that sets the payments','A deed of trust that secures the debt']]};
+const K=Object.keys(A),tb=$('[data-tabs]'),sh=$('[data-sheet]');
+tb.innerHTML=K.map(k=>`<button type="button" role="tab" data-k="${k}">${A[k][0]}</button>`).join('');
+function open_(k){const a=A[k];$$('button',tb).forEach(b=>{const on=b.dataset.k===k;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&b.scrollIntoView&&innerWidth<721)tb.scrollTo&&tb.scrollTo({left:b.offsetLeft-30})});
+ sh.innerHTML=`<div><h2>${a[1]}</h2>${a[2].map(p=>`<p>${p}</p>`).join('')}<a class="btn" href="tel:+13612881880">Ask about this: (361) 288-1880</a></div><aside><h3>${a[3]}</h3><ul>${a[4].map(p=>`<li>${p}</li>`).join('')}</ul></aside>`}
+tb.onclick=e=>{const k=e.target.dataset.k;if(k)history.replaceState(null,'','#help/'+k),open_(k)};
+tb.onkeydown=e=>{const i=K.indexOf(document.activeElement.dataset.k),n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;if(n!==null){const k=K[(n+K.length)%K.length];open_(k);$(`[data-k="${k}"]`).focus()}};
+window.onview=(v,id)=>{if(v==='help')open_(A[id]?id:'wills')};
+const Q=[['Planning ahead',[
+['Is a handwritten will legal?','It can be, if it is entirely in your own handwriting and meets the other requirements for a will.'],
+['What does not pass under my will?','Life insurance, retirement benefits and joint accounts with right of survivorship go straight to the person named on them. Check those names so that they match your will.'],
+['Who will raise my children if I die?','Usually the other parent. If that parent has died too, you can name a guardian in your will. If you do not, a judge decides.'],
+['What is an independent executor?','The person your will names to settle your estate: find what you owned and owed, file an inventory, pay the debts and taxes, and pass on the rest.'],
+['What is a living trust?','A trust you set up while you are alive, for yourself or for others. It can suit people who own property in another state or want their affairs kept private.'],
+['What is community property?','Texas is a community property state. What you owned before marriage, or received as a gift or inheritance, is separate. Most of the rest belongs to both spouses.'],
+['How often should I review my plan?','About every four to five years, and after a divorce, a large inheritance or a change in the law.']]],
+['After a death',[
+['What happens if there is no will?','State law decides who inherits. The result can be a surprise, and often not what the person would have wanted.'],
+['How long is there to probate a will?','Generally four years from the date of death. It may still be possible later, but it is harder.'],
+['What are letters testamentary?','A court document that names the executor and gives that person authority to deal with banks, property and creditors.'],
+['What is a muniment of title?','A Texas procedure that uses the will to transfer real estate to the people named in it, without a full administration.'],
+['Can I do it without a lawyer?','Generally no, because an executor acts for other people, and only a licensed attorney may represent others in court. There are a few exceptions.'],
+['Why does the court appoint another attorney when there is no will?','To speak for heirs who are unknown or cannot speak for themselves. Most courts require it.']]],
+['Property',[
+['Should I search the title before I buy land?','Yes. A title search shows whether anyone has a claim or lien on the property.'],
+['Do I have to tell a buyer about defects?','Known defects should be disclosed before the contract is signed. Talk to an attorney if you are unsure about one.'],
+['Who pays for repairs in an as-is sale?','Typically the buyer.']]]];
+const qa=$('[data-qa]');
+function draw(t=''){t=t.trim().toLowerCase();const h=Q.map(([g,l])=>{const m=l.filter(x=>!t||(x[0]+' '+x[1]).toLowerCase().includes(t));return m.length?`<h2>${g}</h2>`+m.map(x=>`<details${t?' open':''}><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join(''):''}).join('');
+ qa.innerHTML=h||'<h2>No answer matches that word</h2><p class="soft">Call the office and ask: <a href="tel:+13612881880">(361) 288-1880</a></p>'}
+draw();$('#q').oninput=e=>draw(e.target.value);
+show(1);
+</script>
+</body>
+</html>

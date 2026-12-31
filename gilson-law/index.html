@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Design sample for Law Office of Gay E. Gilson, by CYR Technologies</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="A website design sample by CYR Technologies. Not the official website of Law Office of Gay E. Gilson.">
+<meta property="og:title" content="Design sample for Law Office of Gay E. Gilson, by CYR Technologies">
+<meta property="og:description" content="A website design sample. Not the official website of Law Office of Gay E. Gilson.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffc928'/%3E%3Cpath d='M6 13l10-5 10 5v11H6z' fill='%2314161f'/%3E%3Cpath d='M6 13l10 4 10-4' stroke='%23ffc928' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#14161f">
+<style>
+@font-face{font-family:'Schibsted Grotesk';font-weight:400;font-display:swap;src:url(fonts/schibsted-grotesk-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-weight:500;font-display:swap;src:url(fonts/schibsted-grotesk-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-weight:700;font-display:swap;src:url(fonts/schibsted-grotesk-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-weight:900;font-display:swap;src:url(fonts/schibsted-grotesk-latin-900-normal.woff2) format('woff2')}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+img,svg{display:block;max-width:100%}img{height:auto}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+a{color:inherit}[hidden]{display:none!important}
+.sbar{font-size:14px;line-height:1.3;text-align:center;padding:8px 16px}
+.sbar a{white-space:nowrap;margin-left:8px}
+.dock{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[data-view]:focus{outline:0}
+@media(max-width:720px){body{padding-bottom:76px}.sbar{font-size:12.5px;padding:6px 12px}
+.dock{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.btn{white-space:nowrap}
+@media(max-width:720px){.row .btn{flex:1 1 auto!important}}
+
+:root{--y:#ffc928;--k:#14161f;--b:#2347e8;--r:#d93f1f;--soft:#4b4f60;--line:#d9dbe4;--w:#fff}
+body{background:var(--w);color:var(--k);font:400 18px/1.55 "Schibsted Grotesk","Segoe UI",sans-serif}
+h1,h2,h3{font-weight:900;line-height:1;letter-spacing:-.03em}
+h1{font-size:clamp(46px,7.6vw,112px)}h2{font-size:clamp(34px,4.8vw,68px)}h3{font-size:24px;letter-spacing:-.015em;line-height:1.15}
+.wrap{width:min(1260px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:4px solid var(--b);outline-offset:3px}
+.sbar{background:var(--k);color:#fff}
+header{position:sticky;top:0;z-index:30}
+.bar{background:var(--y);border-bottom:3px solid var(--k)}
+.bar .wrap{display:flex;align-items:center;gap:26px;height:68px}
+.brand{font-weight:900;font-size:23px;letter-spacing:-.03em;text-decoration:none;margin-right:auto;white-space:nowrap}
+nav{display:flex;gap:24px}nav a{font-weight:700;text-decoration:none;padding:12px 0;white-space:nowrap}nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 26px;background:var(--k);color:#fff;border:3px solid var(--k);font-weight:700;text-decoration:none;line-height:1.15;transition:.15s}
+.btn:hover{background:var(--b);border-color:var(--b)}.btn:active{transform:translate(2px,2px)}
+.btn.line{background:transparent;color:var(--k)}.btn.line:hover{background:var(--k);color:#fff}
+.quick{min-height:44px;padding:6px 16px;background:#fff;color:var(--k);border:3px solid var(--k);font-weight:700;white-space:nowrap}.quick:hover{background:var(--r);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero{background:var(--y);overflow:clip}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:center;min-height:min(720px,calc(100vh - 104px));gap:10px 30px;padding-block:36px 0}
+.hero .t{display:grid;gap:26px;justify-items:start;padding-bottom:44px}
+.hero p{font-size:21px;max-width:25em}
+.hero img{width:118%;max-width:none;margin:-10px -9% -34px;align-self:end}
+.warn{background:var(--k);color:#fff}
+.warn .wrap{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding-block:22px}
+.warn svg{width:46px;height:46px}.warn b{color:var(--y)}
+section.s{padding-block:clamp(60px,8vw,112px)}
+.what{display:grid;margin-top:40px;border-top:3px solid var(--k)}
+.what a{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 6px;border-bottom:3px solid var(--k);text-decoration:none;font-weight:900;font-size:clamp(23px,3vw,42px);letter-spacing:-.025em;line-height:1.08;transition:padding .25s cubic-bezier(.2,.8,.2,1),background-color .2s}
+.what a svg{flex:none;width:36px;height:36px;transition:transform .25s}.what a:hover{background:var(--y);padding-left:24px}.what a:hover svg{transform:translateX(-10px)}
+.clock{background:var(--b);color:#fff}
+.clock .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(30px,6vw,90px);margin-top:44px}
+.clock b{display:block;font-weight:900;font-size:clamp(84px,13vw,190px);line-height:.85;letter-spacing:-.05em;color:var(--y)}
+.clock span{display:block;font-weight:700;font-size:24px;margin:10px 0 12px}.clock p{max-width:26em}
+.free{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:34px 80px;align-items:end}
+.free ul li,.pl li{padding:13px 0;border-top:1px solid var(--line)}
+.ahead{background:var(--y);padding-block:clamp(44px,6vw,80px);border-bottom:3px solid var(--k)}.ahead h1{font-size:clamp(42px,6vw,88px)}.ahead p{font-size:20px;max-width:34em;margin-top:18px}
+.case{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:20px 70px;padding:56px 0;border-bottom:3px solid var(--k);scroll-margin-top:110px}
+.case h2{font-size:clamp(30px,3.4vw,46px)}.case .x{display:grid;gap:18px;justify-items:start}
+.case ul{display:flex;flex-wrap:wrap;gap:8px}.case li{background:#eceef5;padding:7px 14px;font-weight:500;font-size:16.5px}
+.case .who{border-left:6px solid var(--y);padding-left:18px;color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 80px}.two h2{font-size:36px;margin-bottom:18px}
+.prose{display:grid;gap:36px;padding-block:60px 84px}.prose section{max-width:44em}.prose h2{font-size:32px;margin-bottom:12px}.prose li{padding:10px 0;border-top:1px solid var(--line)}
+footer{background:var(--k);color:#dfe1ea;padding-block:56px}footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}footer a{display:inline-block;padding:4px 0}footer .fine{grid-column:1/-1;border-top:1px solid #3a3e50;padding-top:22px;font-size:15.5px}
+.dock{background:#fff;border-top:3px solid var(--k)}
+@media(max-width:980px){.hero .wrap,.free,.case,.clock .g{grid-template-columns:minmax(0,1fr)}.hero .t{padding-bottom:0}.hero img{width:min(620px,112%);justify-self:center;margin:-30px -6% -20px}.case{gap:18px}}
+@media(max-width:720px){body{font-size:17px}.bar .wrap{height:60px;gap:14px}.brand{font-size:19px}nav{gap:14px;font-size:15.5px}nav .x{display:none}.quick{min-height:40px;padding:4px 10px;font-size:14.5px}
+.hero .wrap{padding-top:30px}.hero p{font-size:18px}.hero .t{gap:20px}.warn .wrap{align-items:start}.two,footer .wrap{grid-template-columns:minmax(0,1fr)}.what a svg{width:26px}}
+</style>
+</head>
+<body>
+<header><div class="sbar">Design sample by CYR Technologies, not Law Office of Gay E. Gilson's official website.<a href="#sample">About this sample</a></div>
+ <div class="bar"><div class="wrap">
+  <a class="brand" href="#home">Gay E. Gilson</a>
+  <nav aria-label="Main"><a href="#cases">Your situation</a><a class="x" href="#about">About</a><a class="x" href="#contact">Contact</a></nav>
+  <button class="quick" type="button" data-quick>Leave fast</button>
+ </div></div>
+</header>
+<main>
+<div data-view="home">
+ <div class="hero"><div class="wrap"><div class="t"><h1>Wronged at work?</h1><p>Gay E. Gilson represents employees in Corpus Christi and across south and central Texas. Phone consultations are free.</p>
+  <div class="row"><a class="btn" href="tel:+13618870552">Call (361) 887-0552</a><a class="btn line" href="#home/what">What happened?</a></div></div>
+  <img src="img/box.webp" width="1300" height="1161" alt="A cardboard box packed with things from a desk: a plant, a mug, books, a framed picture and a staff badge"></div></div>
+ <div class="warn"><div class="wrap"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="40" height="26" rx="3" fill="none" stroke="#ffc928" stroke-width="4"/><path d="M16 42h16" stroke="#ffc928" stroke-width="4"/><path d="M17 14l14 14M31 14L17 28" stroke="#ffc928" stroke-width="4"/></svg><p><b>Reading this at work?</b> Do not contact a lawyer from a work computer or a work email account. Use your own phone.</p></div></div>
+ <section class="s" id="what"><div class="wrap"><h2>What happened?</h2><div class="what" data-what></div></div></section>
+ <section class="s clock"><div class="wrap"><h2>Some clocks are short</h2><div class="g">
+  <div><b>45</b><span>days, for federal employees</span><p>Federal workers follow their own process for discrimination claims, and it starts within 45 days of what happened.</p></div>
+  <div><b>180</b><span>days, for unpaid wages</span><p>A wage claim with the Texas Workforce Commission has to be filed within 180 days of the day the pay was due.</p></div></div>
+  <p style="margin-top:40px;font-size:20px;max-width:34em">Other claims have their own deadlines, and missing one can cost you your rights. Call and ask which applies to you.</p></div></section>
+ <section class="s"><div class="wrap free"><div><h2>One lawyer. Employment law.</h2><p style="margin-top:20px;font-size:20px;max-width:28em">Admitted to the State Bar of Texas in 1992. Running a private firm since 1996.</p><p style="margin-top:26px"><a class="btn" href="#about">About Gay E. Gilson</a></p></div>
+  <ul><li>State and county courts in south and central Texas</li><li>US District Court, Southern District of Texas</li><li>Merit Systems Protection Board, for federal employees</li><li>Equal Employment Opportunity Commission, for federal employees</li></ul></div></section>
+</div>
+
+<div data-view="cases" data-title="Your situation" hidden>
+ <div class="ahead"><div class="wrap"><h1>Your situation</h1><p>What the law covers, in plain words. This is general information, not legal advice, and reading it does not make you a client.</p></div></div>
+ <div class="wrap" data-cases style="padding-bottom:60px"></div>
+</div>
+
+<div data-view="about" data-title="About" hidden>
+ <div class="ahead"><div class="wrap"><h1>Gay E. Gilson</h1><p>Employment lawyer in Corpus Christi, running a private firm since 1996.</p></div></div>
+ <section class="s"><div class="wrap two pl">
+  <div><h2>Admitted to practice</h2><ul><li>State Bar of Texas, 1992</li><li>US District Court, Southern District of Texas, 1993</li><li>Fifth Circuit Court of Appeals, 2003</li><li>Federal Circuit Court of Appeals, 2003</li></ul></div>
+  <div><h2>Education</h2><ul><li>Law degree, St. Mary's University, San Antonio, 1992</li><li>Bachelor of Arts, Baylor University, Waco, 1988</li></ul></div>
+  <div><h2>Member of</h2><ul><li>Labor and Employment Law Section, State Bar of Texas</li><li>National Employment Lawyers Association</li><li>Texas Employment Lawyers Association</li></ul></div>
+  <div><h2>Recognition</h2><ul><li>Outstanding Young Lawyer of the Year, 1994, from the Corpus Christi Young Lawyers Association</li></ul></div>
+ </div></section>
+</div>
+
+<div data-view="contact" data-title="Contact" hidden>
+ <div class="ahead"><div class="wrap"><h1>Talk to the office</h1><p>Phone consultations are free. Meetings at the office are by appointment only.</p></div></div>
+ <section class="s"><div class="wrap two pl">
+  <div><h2>Call or write</h2><ul><li>Phone: <a href="tel:+13618870552">(361) 887-0552</a></li><li>Email: <a href="mailto:gegilson@gilsonlaw.com">gegilson@gilsonlaw.com</a></li><li>Fax: (361) 887-0554</li></ul><p style="margin-top:20px"><strong>Use a personal phone and a personal email account,</strong> never one that belongs to your employer.</p></div>
+  <div><h2>Find us</h2><ul><li>The Enclave, 5525 S. Staples St, Suite B3<br>Corpus Christi, TX 78411</li><li>From Staples, turn onto Cain Drive at A's Cleaners. Look for the American flag. The office is the last building on the right.</li></ul><p style="margin-top:24px"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Law+Office+of+Gay+E.+Gilson+5525+S+Staples+St+Corpus+Christi" target="_blank" rel="noopener">Get directions</a></p></div>
+ </div></section>
+</div>
+<div data-view="sample" data-title="About this sample" hidden>
+ <div class="ahead"><div class="wrap"><h1>About this sample</h1><p>CYR Technologies, a web and software team in Hyderabad, India, made this to show Law Office of Gay E. Gilson what a new website could look like. Law Office of Gay E. Gilson did not order it and has not approved it. This is not its official website.</p></div></div>
+ <div class="wrap prose">
+  <section><h2>What is real</h2><ul><li>The kinds of case, the explanations and both time limits follow the office's own website, read on December 31, 2026, in shorter words.</li><li>Gay E. Gilson's schooling, court admissions, memberships and award come from the office's own About page.</li><li>The address, phone number, fax and email, the free phone consultation and the advice on work computers come from its website.</li></ul></section>
+  <section><h2>What is a stand-in</h2><ul><li>The box of desk things is original artwork by CYR Technologies. A photo of the attorney would join it.</li></ul></section>
+  <section><h2>What the office would confirm</h2><ul><li>Every legal explanation and time limit. The attorney should read each one before it goes online.</li><li>Whether it wants a private enquiry form, and who reads what comes in. This sample only offers the phone and email.</li><li>Which towns to list. The current site names about fifty.</li></ul></section>
+  <section><h2>Nothing is collected</h2><p>This sample has no forms that send anything. It takes no bookings, orders or payments, and it sets no cookies.</p></section>
+  <section><h2>Talk to CYR Technologies</h2><p>Yeshwanth, <a href="tel:+918498984066">+91 84989 84066</a>, or <a href="https://cyrtechnologies.com" target="_blank" rel="noopener">cyrtechnologies.com</a>.</p></section>
+ </div>
+</div>
+</main>
+<footer><div class="wrap">
+ <div><p class="brand" style="color:#fff">Law Office of Gay E. Gilson</p><p style="margin-top:12px">The Enclave, 5525 S. Staples St, Suite B3<br>Corpus Christi, TX 78411</p></div>
+ <ul><li><a href="tel:+13618870552">(361) 887-0552</a></li><li><a href="mailto:gegilson@gilsonlaw.com">gegilson@gilsonlaw.com</a></li></ul>
+ <ul><li><a href="#cases">Your situation</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+ <p class="fine">General information only, not legal advice. Reading this page does not create an attorney-client relationship.<br>Design sample by CYR Technologies. Not the office's official website. <a href="#sample">About this sample</a></p>
+</div></footer>
+<div class="dock"><a class="btn" href="tel:+13618870552">Call free</a><a class="btn line" href="#home/what">What happened?</a></div>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const T=document.title;
+function show(first){
+  let [v,id]=(location.hash.slice(1)||'home').split('/');
+  let el=$(`[data-view="${v}"]`);if(!el){v='home';el=$('[data-view="home"]')}
+  $$('[data-view]').forEach(x=>x.hidden=x!==el);
+  $$('nav a').forEach(a=>{const h=(a.getAttribute('href')||'').slice(1).split('/')[0];h===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  document.title=(el.dataset.title?el.dataset.title+' | ':'')+T;
+  document.body.dataset.at=v;
+  if(window.onview)onview(v,id);
+  const t=id&&document.getElementById(id);
+  if(t)t.scrollIntoView();else if(!first){scrollTo({top:0,behavior:'instant'});el.tabIndex=-1;el.focus({preventScroll:true})}
+}
+addEventListener('hashchange',()=>show());
+/* Corpus Christi clock. hours: {day:[[open,close],...]} in decimal hours */
+const DAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const ct=()=>new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+const clock=h=>{h=(h+24)%24;const m=Math.round(h%1*60),H=Math.floor(h);return (H%12||12)+(m?':'+String(m).padStart(2,'0'):'')+(H<12?' AM':' PM')};
+function state(hours,d=ct()){
+  const n=d.getHours()+d.getMinutes()/60,w=d.getDay();
+  for(const [a,b] of hours[w]||[])if(n>=a&&n<b)return{open:true,text:'Open until '+clock(b)};
+  for(let i=0;i<8;i++){const k=(w+i)%7;for(const [a] of hours[k]||[])if(i||n<a)return{open:false,text:'Closed now. Opens '+(i==0?'today':i==1?'tomorrow':DAY[k])+' at '+clock(a)}}
+  return{open:false,text:'Closed now'}
+}
+
+const C=[
+['treated','I was treated worse because of who I am','Discrimination',['The law bars employers from treating you worse in hiring, firing, pay, assignments, promotion, training or benefits because of who you are. It also covers being treated worse because of who you are married to or associate with.'],['Race and color','National origin','Sex','Pregnancy','Age, 40 and over','Disability','Religion','Genetic information','Sexual orientation','Transgender status'],'Charges go to the Equal Employment Opportunity Commission. Texas has similar protections in Chapter 21 of its Labor Code.'],
+['harassed','I am being harassed','Harassment',['Harassment is against the law when it is frequent or severe enough to make work hostile, or when it ends in something like firing or demotion. Teasing or a single minor incident usually is not enough.','The harasser can be a boss, a coworker, or a client or customer. The victim and the harasser can be of any sex.'],['Sexual harassment','Race','Religion','Age','National origin'],'Charges can be filed with the Equal Employment Opportunity Commission or the Texas Workforce Commission\'s Civil Rights Division.'],
+['spoke','I spoke up, and they punished me','Retaliation and whistleblowing',['State and federal laws protect people who file a discrimination charge, take part in an investigation or testify about one.','The office also takes whistleblower claims, False Claims Act cases and retaliation over workers\' compensation.'],['Whistleblower claims','Qui tam and the False Claims Act','Workers\' compensation retaliation'],'Federal employees can also complain to the Office of Special Counsel.'],
+['pay','I was not paid what I am owed','Wages, hours and benefits',['Federal law sets the rules on minimum wage and overtime. In Texas, the Payday Law lets a worker file a wage claim with the Texas Workforce Commission.','A claim has to be filed within 180 days of the day the pay was due.'],['Minimum wage and overtime','Unpaid wages','Health cover after a job ends (COBRA)','Pension and health plans (ERISA)'],'The Payday Law does not cover public employers.'],
+['leave','I need time off for family or my health','Leave and accommodation',['The office handles issues under the Family and Medical Leave Act, and disability cases where a change at work would let someone do the job.'],['Family and Medical Leave Act','Workplace accommodation'],'For ideas on accommodations, see the <a href="https://askjan.org" target="_blank" rel="noopener">Job Accommodation Network</a>.'],
+['federal','I work for the federal government','Federal employees',['The office helps federal employees answer proposed discipline or performance actions, and appeals them to the Merit Systems Protection Board.','It also handles discrimination claims, and complaints to the Office of Special Counsel, including whistleblower retaliation.'],['Merit Systems Protection Board','EEO complaints','Office of Special Counsel'],'Discrimination claims follow a separate process with a very short window: 45 days.'],
+['service','I serve, or I have served','Veterans and service members',['An employer may not refuse to hire, keep or promote you because of your service. If you left a civilian job to serve, you may have the right to it back.','That usually means you gave notice, served five years or less in total while with that employer, came back promptly and left the service on acceptable terms.'],['Reemployment','Discrimination over service','Service-connected disability'],'The main law is the Uniformed Services Employment and Reemployment Rights Act.']];
+const ar='<svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 18h26M20 7l11 11-11 11" fill="none" stroke="#14161f" stroke-width="5"/></svg>';
+$('[data-what]').innerHTML=C.map(c=>`<a href="#cases/${c[0]}">${c[1]}${ar}</a>`).join('');
+$('[data-cases]').innerHTML=C.map(c=>`<section class="case" id="${c[0]}"><div><h2>${c[1]}</h2></div><div class="x"><h3>${c[2]}</h3>${c[3].map(p=>`<p>${p}</p>`).join('')}<ul>${c[4].map(p=>`<li>${p}</li>`).join('')}</ul><p class="who">${c[5]}</p><a class="btn" href="tel:+13618870552">Call (361) 887-0552</a></div></section>`).join('');
+$('[data-quick]').onclick=()=>location.replace('https://www.google.com/search?q=weather+corpus+christi');
+show(1);
+</script>
+</body>
+</html>
